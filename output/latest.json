@@ -703,8 +703,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 9,
-    "avg_magnitude": 5.51,
+    "earthquake_count": 8,
+    "avg_magnitude": 5.58,
     "strongest_earthquake": {
       "magnitude": 6.7,
       "date": "2026-11-21",
@@ -723,21 +723,8 @@
         "latitude": -12.0219,
         "longitude": -77.114305,
         "municipality": "Lima",
-        "closest_quake_distance_km": 170.7,
+        "closest_quake_distance_km": 177.6,
         "nearby_quakes": [
-          {
-            "earthquake_id": "us6000uchd",
-            "magnitude": 5,
-            "latitude": -10.913,
-            "longitude": -76.0308,
-            "depth_km": 110.928,
-            "time_ms": 1795237924898,
-            "place": "0 km NE of Carhuamayo, Peru",
-            "distance_km": 170.7,
-            "exposure_contribution": 0.29,
-            "pga_g": null,
-            "mmi": null
-          },
           {
             "earthquake_id": "us6000ucfm",
             "magnitude": 6.7,
@@ -778,7 +765,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 2.8
+        "exposure_score": 2.51
       },
       {
         "name": "Captain Renán Elías Olivera International Airport",
@@ -786,18 +773,18 @@
         "latitude": -13.7449,
         "longitude": -76.220299,
         "municipality": "Pisco",
-        "closest_quake_distance_km": 143.6,
+        "closest_quake_distance_km": 144.2,
         "nearby_quakes": [
           {
             "earthquake_id": "us7000ty1a",
             "magnitude": 5.8,
-            "latitude": -14.9934,
-            "longitude": -75.8807,
-            "depth_km": 10,
-            "time_ms": 1794588182131,
-            "place": "79 km WSW of Changuillo, Peru",
-            "distance_km": 143.6,
-            "exposure_contribution": 1.32,
+            "latitude": -15.016,
+            "longitude": -75.9527,
+            "depth_km": 14,
+            "time_ms": 1794588182810,
+            "place": "87 km WSW of Changuillo, Peru",
+            "distance_km": 144.2,
+            "exposure_contribution": 1.3,
             "pga_g": null,
             "mmi": null
           },
@@ -828,7 +815,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 3.37
+        "exposure_score": 3.36
       }
     ],
     "earthquakes": [
@@ -851,17 +838,6 @@
         "depth_km": 108.134,
         "time_ms": 1795326718624,
         "place": "15 km NNE of Carhuamayo, Peru",
-        "country_code": "PE",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uchd",
-        "magnitude": 5,
-        "latitude": -10.913,
-        "longitude": -76.0308,
-        "depth_km": 110.928,
-        "time_ms": 1795237924898,
-        "place": "0 km NE of Carhuamayo, Peru",
         "country_code": "PE",
         "shakemap_available": false
       },
@@ -901,11 +877,11 @@
       {
         "id": "us7000ty1a",
         "magnitude": 5.8,
-        "latitude": -14.9934,
-        "longitude": -75.8807,
-        "depth_km": 10,
-        "time_ms": 1794588182131,
-        "place": "79 km WSW of Changuillo, Peru",
+        "latitude": -15.016,
+        "longitude": -75.9527,
+        "depth_km": 14,
+        "time_ms": 1794588182810,
+        "place": "87 km WSW of Changuillo, Peru",
         "country_code": "PE",
         "shakemap_available": true
       },
@@ -932,7 +908,142 @@
         "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 6.17
+    "seismic_hub_risk_score": 5.87
+  },
+  {
+    "country": "",
+    "iso_alpha2": "CN",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 5,
+    "avg_magnitude": 5.32,
+    "strongest_earthquake": {
+      "magnitude": 5.9,
+      "date": "2026-11-21",
+      "depth_km": 10,
+      "latitude": 37.1958,
+      "longitude": 96.6398
+    },
+    "highest_pager_alert": "yellow",
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 1,
+    "exposed_airports": [
+      {
+        "name": "Xishuangbanna Gasa International Airport",
+        "iata_code": "JHG",
+        "latitude": 21.974648,
+        "longitude": 100.762224,
+        "municipality": "Jinghong (Gasa)",
+        "closest_quake_distance_km": 106.0,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ue1b",
+            "magnitude": 5.1,
+            "latitude": 22.2546,
+            "longitude": 101.7463,
+            "depth_km": 10,
+            "time_ms": 1795828662722,
+            "place": "73 km NNW of Phôngsali, Laos",
+            "distance_km": 106.0,
+            "exposure_contribution": 0.94,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.94
+      },
+      {
+        "name": "Ürümqi Tianshan International Airport",
+        "iata_code": "URC",
+        "latitude": 43.913584,
+        "longitude": 87.479372,
+        "municipality": "Ürümqi",
+        "closest_quake_distance_km": 68.3,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ucrp",
+            "magnitude": 5,
+            "latitude": 43.4195,
+            "longitude": 87.9841,
+            "depth_km": 10,
+            "time_ms": 1795338507855,
+            "place": "52 km SE of Ürümqi, China",
+            "distance_km": 68.3,
+            "exposure_contribution": 1.57,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 1.57
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us6000ue1b",
+        "magnitude": 5.1,
+        "latitude": 22.2546,
+        "longitude": 101.7463,
+        "depth_km": 10,
+        "time_ms": 1795828662722,
+        "place": "73 km NNW of Phôngsali, Laos",
+        "country_code": "CN",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ud3i",
+        "magnitude": 5.3,
+        "latitude": 27.8328,
+        "longitude": 87.9467,
+        "depth_km": 10,
+        "time_ms": 1795483962417,
+        "place": "67 km WNW of Mangan, India",
+        "country_code": "CN",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ucrp",
+        "magnitude": 5,
+        "latitude": 43.4195,
+        "longitude": 87.9841,
+        "depth_km": 10,
+        "time_ms": 1795338507855,
+        "place": "52 km SE of Ürümqi, China",
+        "country_code": "CN",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ucly",
+        "magnitude": 5.9,
+        "latitude": 37.1958,
+        "longitude": 96.6398,
+        "depth_km": 10,
+        "time_ms": 1795257933230,
+        "place": "238 km SW of Yanglong, China",
+        "country_code": "CN",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000ty14",
+        "magnitude": 5.3,
+        "latitude": 42.1941,
+        "longitude": 83.6903,
+        "depth_km": 10,
+        "time_ms": 1794586671762,
+        "place": "82 km NE of Kuqa, China",
+        "country_code": "CN",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 2.51
   },
   {
     "country": "",
@@ -947,14 +1058,14 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 9,
-    "avg_magnitude": 5.3,
+    "earthquake_count": 8,
+    "avg_magnitude": 5.25,
     "strongest_earthquake": {
       "magnitude": 5.8,
       "date": "2026-11-18",
-      "depth_km": 52.3,
-      "latitude": -5.7009,
-      "longitude": 146.5479
+      "depth_km": 60.3,
+      "latitude": -5.682,
+      "longitude": 146.5465
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -967,23 +1078,23 @@
         "latitude": -6.567995,
         "longitude": 146.726544,
         "municipality": "Lae",
-        "closest_quake_distance_km": 98.4,
+        "closest_quake_distance_km": 100.5,
         "nearby_quakes": [
           {
             "earthquake_id": "us7000tyx2",
             "magnitude": 5.8,
-            "latitude": -5.7009,
-            "longitude": 146.5479,
-            "depth_km": 52.291,
-            "time_ms": 1794973354269,
-            "place": "99 km ESE of Madang, Papua New Guinea",
-            "distance_km": 98.4,
-            "exposure_contribution": 1.97,
+            "latitude": -5.682,
+            "longitude": 146.5465,
+            "depth_km": 60.273,
+            "time_ms": 1794973354807,
+            "place": "98 km ESE of Madang, Papua New Guinea",
+            "distance_km": 100.5,
+            "exposure_contribution": 1.82,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 1.97
+        "exposure_score": 1.82
       },
       {
         "name": "Port Moresby Jacksons International Airport",
@@ -1047,11 +1158,11 @@
       {
         "id": "us7000tyx2",
         "magnitude": 5.8,
-        "latitude": -5.7009,
-        "longitude": 146.5479,
-        "depth_km": 52.291,
-        "time_ms": 1794973354269,
-        "place": "99 km ESE of Madang, Papua New Guinea",
+        "latitude": -5.682,
+        "longitude": 146.5465,
+        "depth_km": 60.273,
+        "time_ms": 1794973354807,
+        "place": "98 km ESE of Madang, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": true
       },
@@ -1098,20 +1209,9 @@
         "place": "21 km WNW of Popondetta, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
-      },
-      {
-        "id": "us7000ttw5",
-        "magnitude": 5.7,
-        "latitude": -5.6555,
-        "longitude": 141.9767,
-        "depth_km": 10,
-        "time_ms": 1793244401929,
-        "place": "91 km NE of Kiunga, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 2.45
+    "seismic_hub_risk_score": 2.3
   },
   {
     "country": "",
@@ -1132,8 +1232,8 @@
       "magnitude": 5.8,
       "date": "2026-11-18",
       "depth_km": 10,
-      "latitude": 12.1387,
-      "longitude": 143.8866
+      "latitude": 12.1099,
+      "longitude": 143.9295
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -1177,12 +1277,12 @@
           {
             "earthquake_id": "us7000tywi",
             "magnitude": 5.8,
-            "latitude": 12.1387,
-            "longitude": 143.8866,
+            "latitude": 12.1099,
+            "longitude": 143.9295,
             "depth_km": 10,
-            "time_ms": 1794968576671,
-            "place": "150 km SW of Merizo Village, Guam",
-            "distance_km": 179.3,
+            "time_ms": 1794968576742,
+            "place": "151 km SSW of Merizo Village, Guam",
+            "distance_km": 179.5,
             "exposure_contribution": 0.91,
             "pga_g": null,
             "mmi": null
@@ -1217,116 +1317,16 @@
       {
         "id": "us7000tywi",
         "magnitude": 5.8,
-        "latitude": 12.1387,
-        "longitude": 143.8866,
+        "latitude": 12.1099,
+        "longitude": 143.9295,
         "depth_km": 10,
-        "time_ms": 1794968576671,
-        "place": "150 km SW of Merizo Village, Guam",
+        "time_ms": 1794968576742,
+        "place": "151 km SSW of Merizo Village, Guam",
         "country_code": "GU",
         "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 2.19
-  },
-  {
-    "country": "",
-    "iso_alpha2": "CN",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 4,
-    "avg_magnitude": 5.38,
-    "strongest_earthquake": {
-      "magnitude": 5.9,
-      "date": "2026-11-21",
-      "depth_km": 10,
-      "latitude": 37.1958,
-      "longitude": 96.6398
-    },
-    "highest_pager_alert": "yellow",
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 1,
-    "exposed_airports": [
-      {
-        "name": "Ürümqi Tianshan International Airport",
-        "iata_code": "URC",
-        "latitude": 43.913584,
-        "longitude": 87.479372,
-        "municipality": "Ürümqi",
-        "closest_quake_distance_km": 61.2,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ucrp",
-            "magnitude": 5.1,
-            "latitude": 43.4743,
-            "longitude": 87.9381,
-            "depth_km": 10,
-            "time_ms": 1795338508009,
-            "place": "45 km SE of Ürümqi, China",
-            "distance_km": 61.2,
-            "exposure_contribution": 2.04,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 2.04
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us6000ud3i",
-        "magnitude": 5.3,
-        "latitude": 27.8328,
-        "longitude": 87.9467,
-        "depth_km": 10,
-        "time_ms": 1795483962417,
-        "place": "67 km WNW of Mangan, India",
-        "country_code": "CN",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ucrp",
-        "magnitude": 5.1,
-        "latitude": 43.4743,
-        "longitude": 87.9381,
-        "depth_km": 10,
-        "time_ms": 1795338508009,
-        "place": "45 km SE of Ürümqi, China",
-        "country_code": "CN",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ucly",
-        "magnitude": 5.9,
-        "latitude": 37.1958,
-        "longitude": 96.6398,
-        "depth_km": 10,
-        "time_ms": 1795257933230,
-        "place": "238 km SW of Yanglong, China",
-        "country_code": "CN",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000ty14",
-        "magnitude": 5.2,
-        "latitude": 42.1734,
-        "longitude": 83.6657,
-        "depth_km": 10,
-        "time_ms": 1794586671680,
-        "place": "79 km NE of Kuqa, China",
-        "country_code": "CN",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 2.04
   },
   {
     "country": "",
@@ -1341,14 +1341,14 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 6,
-    "avg_magnitude": 5.37,
+    "earthquake_count": 3,
+    "avg_magnitude": 5.2,
     "strongest_earthquake": {
-      "magnitude": 5.8,
-      "date": "2026-10-29",
-      "depth_km": 10,
-      "latitude": 8.4197,
-      "longitude": 127.3958
+      "magnitude": 5.5,
+      "date": "2026-11-15",
+      "depth_km": 10.0,
+      "latitude": 9.7595,
+      "longitude": 126.2
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -1450,241 +1450,9 @@
         "place": "9 km E of Union, Philippines",
         "country_code": "PH",
         "shakemap_available": true
-      },
-      {
-        "id": "us7000ttxn",
-        "magnitude": 5.4,
-        "latitude": 8.4379,
-        "longitude": 127.3621,
-        "depth_km": 10,
-        "time_ms": 1793259090384,
-        "place": "106 km ENE of Barcelona, Philippines",
-        "country_code": "PH",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000ttw3",
-        "magnitude": 5.8,
-        "latitude": 8.4197,
-        "longitude": 127.3958,
-        "depth_km": 10,
-        "time_ms": 1793243944825,
-        "place": "109 km ENE of Barcelona, Philippines",
-        "country_code": "PH",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000ttw2",
-        "magnitude": 5.4,
-        "latitude": 8.3792,
-        "longitude": 127.376,
-        "depth_km": 10,
-        "time_ms": 1793243874280,
-        "place": "106 km ENE of Barcelona, Philippines",
-        "country_code": "PH",
-        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 1.82
-  },
-  {
-    "country": "",
-    "iso_alpha2": "VU",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 13,
-    "avg_magnitude": 5.38,
-    "strongest_earthquake": {
-      "magnitude": 6.5,
-      "date": "2026-11-23",
-      "depth_km": 598,
-      "latitude": -13.5846,
-      "longitude": 172.2672
-    },
-    "highest_pager_alert": "green",
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": true,
-    "significant_events_count": 1,
-    "exposed_airports": [
-      {
-        "name": "Bauerfield International Airport",
-        "iata_code": "VLI",
-        "latitude": -17.699301,
-        "longitude": 168.320007,
-        "municipality": "Port Vila",
-        "closest_quake_distance_km": 104.7,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000ttyd",
-            "magnitude": 5,
-            "latitude": -18.3917,
-            "longitude": 167.6489,
-            "depth_km": 10,
-            "time_ms": 1793270000772,
-            "place": "101 km SW of Port-Vila, Vanuatu",
-            "distance_km": 104.7,
-            "exposure_contribution": 0.85,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.85
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us6000udtu",
-        "magnitude": 5,
-        "latitude": -14.6253,
-        "longitude": 167.8571,
-        "depth_km": 8.982,
-        "time_ms": 1795745601018,
-        "place": "89 km SSE of Sola, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ucvm",
-        "magnitude": 6.5,
-        "latitude": -13.5846,
-        "longitude": 172.2672,
-        "depth_km": 598,
-        "time_ms": 1795401658052,
-        "place": "Vanuatu region",
-        "country_code": "VU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ucd6",
-        "magnitude": 5.1,
-        "latitude": -14.835,
-        "longitude": 167.29,
-        "depth_km": 94.53,
-        "time_ms": 1795197195442,
-        "place": "32 km NE of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000txea",
-        "magnitude": 5,
-        "latitude": -13.9505,
-        "longitude": 165.5792,
-        "depth_km": 12.316,
-        "time_ms": 1794340458234,
-        "place": "201 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000txcq",
-        "magnitude": 5.1,
-        "latitude": -14.1749,
-        "longitude": 165.8514,
-        "depth_km": 10,
-        "time_ms": 1793533841218,
-        "place": "162 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tupl",
-        "magnitude": 6,
-        "latitude": -14.1881,
-        "longitude": 165.8237,
-        "depth_km": 12,
-        "time_ms": 1793533624007,
-        "place": "164 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000tund",
-        "magnitude": 5.1,
-        "latitude": -13.8856,
-        "longitude": 165.6138,
-        "depth_km": 10,
-        "time_ms": 1793516454231,
-        "place": "202 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tun8",
-        "magnitude": 5.4,
-        "latitude": -13.8538,
-        "longitude": 165.6971,
-        "depth_km": 10,
-        "time_ms": 1793514401928,
-        "place": "198 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000tuky",
-        "magnitude": 5.1,
-        "latitude": -13.8581,
-        "longitude": 165.5984,
-        "depth_km": 10,
-        "time_ms": 1793486559878,
-        "place": "205 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tuif",
-        "magnitude": 5,
-        "latitude": -13.8985,
-        "longitude": 165.606,
-        "depth_km": 10,
-        "time_ms": 1793446272432,
-        "place": "202 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tu4f",
-        "magnitude": 6.2,
-        "latitude": -15.1666,
-        "longitude": 167.4203,
-        "depth_km": 121,
-        "time_ms": 1793310403108,
-        "place": "39 km ESE of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000ttyd",
-        "magnitude": 5,
-        "latitude": -18.3917,
-        "longitude": 167.6489,
-        "depth_km": 10,
-        "time_ms": 1793270000772,
-        "place": "101 km SW of Port-Vila, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000ttvf",
-        "magnitude": 5.4,
-        "latitude": -15.1067,
-        "longitude": 168.1757,
-        "depth_km": 10,
-        "time_ms": 1793232500270,
-        "place": "118 km ENE of Luganville, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": true
-      }
-    ],
-    "seismic_hub_risk_score": 0.85
   },
   {
     "country": "",
@@ -1799,8 +1567,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 16,
-    "avg_magnitude": 5.29,
+    "earthquake_count": 18,
+    "avg_magnitude": 5.27,
     "strongest_earthquake": {
       "magnitude": 6.6,
       "date": "2026-11-16",
@@ -1839,6 +1607,39 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000ue77",
+        "magnitude": 5.1,
+        "latitude": 2.7907,
+        "longitude": 126.6526,
+        "depth_km": 31.172,
+        "time_ms": 1795900465196,
+        "place": "191 km NW of Tobelo, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ue76",
+        "magnitude": 5,
+        "latitude": 2.8818,
+        "longitude": 126.934,
+        "depth_km": 35.716,
+        "time_ms": 1795900366768,
+        "place": "174 km NW of Tobelo, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ue72",
+        "magnitude": 5.2,
+        "latitude": 2.8645,
+        "longitude": 126.9632,
+        "depth_km": 33.526,
+        "time_ms": 1795899806866,
+        "place": "171 km NW of Tobelo, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
       {
         "id": "us6000udm8",
         "magnitude": 5.5,
@@ -1886,22 +1687,22 @@
       {
         "id": "us7000tyxi",
         "magnitude": 5.8,
-        "latitude": -8.2501,
-        "longitude": 120.5285,
+        "latitude": -8.2391,
+        "longitude": 120.5408,
         "depth_km": 10,
-        "time_ms": 1794976892015,
-        "place": "40 km N of Ruteng, Indonesia",
+        "time_ms": 1794976891922,
+        "place": "42 km NNE of Ruteng, Indonesia",
         "country_code": "ID",
         "shakemap_available": true
       },
       {
         "id": "us7000tyxc",
-        "magnitude": 5.2,
-        "latitude": -8.151,
-        "longitude": 120.6489,
+        "magnitude": 5.1,
+        "latitude": -8.0962,
+        "longitude": 120.6128,
         "depth_km": 10,
-        "time_ms": 1794975695658,
-        "place": "54 km NNE of Ruteng, Indonesia",
+        "time_ms": 1794975695761,
+        "place": "59 km NNE of Ruteng, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
       },
@@ -2003,152 +1804,8 @@
         "place": "Banda Sea",
         "country_code": "ID",
         "shakemap_available": false
-      },
-      {
-        "id": "us7000tu3u",
-        "magnitude": 5,
-        "latitude": -4.4622,
-        "longitude": 132.5656,
-        "depth_km": 10,
-        "time_ms": 1793305931498,
-        "place": "130 km N of Tual, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 0.42
-  },
-  {
-    "country": "",
-    "iso_alpha2": "CL",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 7,
-    "avg_magnitude": 5.26,
-    "strongest_earthquake": {
-      "magnitude": 6.4,
-      "date": "2026-10-29",
-      "depth_km": 10,
-      "latitude": -36.4649,
-      "longitude": -98.0105
-    },
-    "highest_pager_alert": null,
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 0,
-    "exposed_airports": [
-      {
-        "name": "Andrés Sabella Gálvez International Airport",
-        "iata_code": "ANF",
-        "latitude": -23.445274,
-        "longitude": -70.445232,
-        "municipality": "Antofagasta",
-        "closest_quake_distance_km": 164.7,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000txis",
-            "magnitude": 5.1,
-            "latitude": -22.5427,
-            "longitude": -69.1693,
-            "depth_km": 91.309,
-            "time_ms": 1794397011281,
-            "place": "27 km WSW of Calama, Chile",
-            "distance_km": 164.7,
-            "exposure_contribution": 0.37,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.37
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us6000udua",
-        "magnitude": 5,
-        "latitude": -44.568,
-        "longitude": -79.7614,
-        "depth_km": 10,
-        "time_ms": 1795754676196,
-        "place": "Off the coast of Aisen, Chile",
-        "country_code": "CL",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uc2t",
-        "magnitude": 5,
-        "latitude": -9.1894,
-        "longitude": -109.9127,
-        "depth_km": 10,
-        "time_ms": 1795118829754,
-        "place": "central East Pacific Rise",
-        "country_code": "CL",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uc1x",
-        "magnitude": 5.1,
-        "latitude": -31.8465,
-        "longitude": -72.1843,
-        "depth_km": 10,
-        "time_ms": 1795111786530,
-        "place": "99 km WSW of Illapel, Chile",
-        "country_code": "CL",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000ty7b",
-        "magnitude": 5,
-        "latitude": -36.4683,
-        "longitude": -97.8866,
-        "depth_km": 10,
-        "time_ms": 1794637999258,
-        "place": "West Chile Rise",
-        "country_code": "CL",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000ty0s",
-        "magnitude": 5.2,
-        "latitude": -36.4434,
-        "longitude": -97.9785,
-        "depth_km": 10,
-        "time_ms": 1794579167843,
-        "place": "West Chile Rise",
-        "country_code": "CL",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000txis",
-        "magnitude": 5.1,
-        "latitude": -22.5427,
-        "longitude": -69.1693,
-        "depth_km": 91.309,
-        "time_ms": 1794397011281,
-        "place": "27 km WSW of Calama, Chile",
-        "country_code": "CL",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000ttxz",
-        "magnitude": 6.4,
-        "latitude": -36.4649,
-        "longitude": -98.0105,
-        "depth_km": 10,
-        "time_ms": 1793260190096,
-        "place": "southeast of Easter Island",
-        "country_code": "CL",
-        "shakemap_available": true
-      }
-    ],
-    "seismic_hub_risk_score": 0.37
   }
 ]

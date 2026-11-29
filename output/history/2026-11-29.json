@@ -1,0 +1,310 @@
+{
+  "date": "2026-11-29",
+  "scoring_method": "shakemap",
+  "countries": [
+    {
+      "iso_alpha3": "",
+      "country": "",
+      "score": 27.59,
+      "earthquake_count": 11,
+      "exposed_airport_count": 17,
+      "avg_magnitude": 5.45,
+      "airports": [
+        {
+          "iata_code": "NRT",
+          "name": "Narita International Airport",
+          "exposure_score": 4.22,
+          "nearby_quake_count": 4,
+          "closest_quake_km": 107.9,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "IBR",
+          "name": "Ibaraki Airport",
+          "exposure_score": 3.1,
+          "nearby_quake_count": 2,
+          "closest_quake_km": 93.1,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "KIX",
+          "name": "Kansai International Airport",
+          "exposure_score": 0.24,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 180.1,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "UKB",
+          "name": "Kobe Airport",
+          "exposure_score": 0.23,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 191.9,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "FUK",
+          "name": "Fukuoka Airport",
+          "exposure_score": 0.73,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 145.2,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "KOJ",
+          "name": "Kagoshima Airport",
+          "exposure_score": 2.76,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 58.1,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "KMI",
+          "name": "Miyazaki Airport",
+          "exposure_score": 1.24,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 102.8,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "KKJ",
+          "name": "Kitakyushu Airport",
+          "exposure_score": 0.5,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 182.0,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "HSG",
+          "name": "Kyushu Saga International Airport",
+          "exposure_score": 1.33,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 97.9,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "KMJ",
+          "name": "Kumamoto Airport",
+          "exposure_score": 2.07,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 71.9,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "NGS",
+          "name": "Nagasaki Airport",
+          "exposure_score": 1.56,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 87.7,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "NGO",
+          "name": "Chubu Centrair International Airport",
+          "exposure_score": 2.41,
+          "nearby_quake_count": 2,
+          "closest_quake_km": 73.5,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "KMQ",
+          "name": "Komatsu Airport / JASDF Komatsu Air Base",
+          "exposure_score": 0.74,
+          "nearby_quake_count": 2,
+          "closest_quake_km": 112.3,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "FSZ",
+          "name": "Mount Fuji Shizuoka Airport",
+          "exposure_score": 3.15,
+          "nearby_quake_count": 2,
+          "closest_quake_km": 54.4,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "ITM",
+          "name": "Osaka Itami International Airport",
+          "exposure_score": 0.76,
+          "nearby_quake_count": 2,
+          "closest_quake_km": 184.2,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "KIJ",
+          "name": "Niigata Airport",
+          "exposure_score": 0.71,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 137.6,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "HND",
+          "name": "Tokyo Haneda International Airport",
+          "exposure_score": 1.84,
+          "nearby_quake_count": 3,
+          "closest_quake_km": 167.4,
+          "max_pga_g": null
+        }
+      ]
+    },
+    {
+      "iso_alpha3": "",
+      "country": "",
+      "score": 5.87,
+      "earthquake_count": 8,
+      "exposed_airport_count": 2,
+      "avg_magnitude": 5.58,
+      "airports": [
+        {
+          "iata_code": "LIM",
+          "name": "Jorge Ch\u00e1vez International Airport",
+          "exposure_score": 2.51,
+          "nearby_quake_count": 3,
+          "closest_quake_km": 177.6,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "PIO",
+          "name": "Captain Ren\u00e1n El\u00edas Olivera International Airport",
+          "exposure_score": 3.36,
+          "nearby_quake_count": 3,
+          "closest_quake_km": 144.2,
+          "max_pga_g": null
+        }
+      ]
+    },
+    {
+      "iso_alpha3": "",
+      "country": "",
+      "score": 2.51,
+      "earthquake_count": 5,
+      "exposed_airport_count": 2,
+      "avg_magnitude": 5.32,
+      "airports": [
+        {
+          "iata_code": "JHG",
+          "name": "Xishuangbanna Gasa International Airport",
+          "exposure_score": 0.94,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 106.0,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "URC",
+          "name": "\u00dcr\u00fcmqi Tianshan International Airport",
+          "exposure_score": 1.57,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 68.3,
+          "max_pga_g": null
+        }
+      ]
+    },
+    {
+      "iso_alpha3": "",
+      "country": "",
+      "score": 2.3,
+      "earthquake_count": 8,
+      "exposed_airport_count": 2,
+      "avg_magnitude": 5.25,
+      "airports": [
+        {
+          "iata_code": "LAE",
+          "name": "Nadzab Tomodachi International Airport",
+          "exposure_score": 1.82,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 100.5,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "POM",
+          "name": "Port Moresby Jacksons International Airport",
+          "exposure_score": 0.48,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 120.9,
+          "max_pga_g": null
+        }
+      ]
+    },
+    {
+      "iso_alpha3": "",
+      "country": "",
+      "score": 2.19,
+      "earthquake_count": 3,
+      "exposed_airport_count": 1,
+      "avg_magnitude": 5.37,
+      "airports": [
+        {
+          "iata_code": "GUM",
+          "name": "Antonio B. Won Pat International Airport",
+          "exposure_score": 2.19,
+          "nearby_quake_count": 3,
+          "closest_quake_km": 33.8,
+          "max_pga_g": null
+        }
+      ]
+    },
+    {
+      "iso_alpha3": "",
+      "country": "",
+      "score": 1.82,
+      "earthquake_count": 3,
+      "exposed_airport_count": 2,
+      "avg_magnitude": 5.2,
+      "airports": [
+        {
+          "iata_code": "DVO",
+          "name": "Francisco Bangoy International Airport",
+          "exposure_score": 0.32,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 190.9,
+          "max_pga_g": null
+        },
+        {
+          "iata_code": "GES",
+          "name": "General Santos International Airport",
+          "exposure_score": 1.5,
+          "nearby_quake_count": 2,
+          "closest_quake_km": 71.8,
+          "max_pga_g": null
+        }
+      ]
+    },
+    {
+      "iso_alpha3": "",
+      "country": "",
+      "score": 0.55,
+      "earthquake_count": 4,
+      "exposed_airport_count": 1,
+      "avg_magnitude": 5.42,
+      "airports": [
+        {
+          "iata_code": "HIR",
+          "name": "Honiara International Airport",
+          "exposure_score": 0.55,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 130.6,
+          "max_pga_g": null
+        }
+      ]
+    },
+    {
+      "iso_alpha3": "",
+      "country": "",
+      "score": 0.42,
+      "earthquake_count": 18,
+      "exposed_airport_count": 1,
+      "avg_magnitude": 5.27,
+      "airports": [
+        {
+          "iata_code": "MDC",
+          "name": "Sam Ratulangi International Airport",
+          "exposure_score": 0.42,
+          "nearby_quake_count": 1,
+          "closest_quake_km": 42.0,
+          "max_pga_g": null
+        }
+      ]
+    }
+  ]
+}
