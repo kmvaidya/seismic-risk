@@ -12,8 +12,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 11,
-    "avg_magnitude": 5.45,
+    "earthquake_count": 12,
+    "avg_magnitude": 5.42,
     "strongest_earthquake": {
       "magnitude": 6.1,
       "date": "2026-11-06",
@@ -563,9 +563,68 @@
           }
         ],
         "exposure_score": 1.84
+      },
+      {
+        "name": "Naha International Airport",
+        "iata_code": "OKA",
+        "latitude": 26.192437,
+        "longitude": 127.639804,
+        "municipality": "Naha",
+        "closest_quake_distance_km": 33.7,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ue97",
+            "magnitude": 5,
+            "latitude": 26.3381,
+            "longitude": 127.3433,
+            "depth_km": 38.294,
+            "time_ms": 1795925831625,
+            "place": "36 km WNW of Naha, Japan",
+            "distance_km": 33.7,
+            "exposure_contribution": 2.37,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 2.37
+      },
+      {
+        "name": "Kadena Air Base",
+        "iata_code": "DNA",
+        "latitude": 26.351667,
+        "longitude": 127.769444,
+        "municipality": "Okinawa",
+        "closest_quake_distance_km": 42.5,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ue97",
+            "magnitude": 5,
+            "latitude": 26.3381,
+            "longitude": 127.3433,
+            "depth_km": 38.294,
+            "time_ms": 1795925831625,
+            "place": "36 km WNW of Naha, Japan",
+            "distance_km": 42.5,
+            "exposure_contribution": 2.03,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 2.03
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000ue97",
+        "magnitude": 5,
+        "latitude": 26.3381,
+        "longitude": 127.3433,
+        "depth_km": 38.294,
+        "time_ms": 1795925831625,
+        "place": "36 km WNW of Naha, Japan",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
       {
         "id": "us6000udry",
         "magnitude": 5.1,
@@ -688,7 +747,7 @@
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 27.59
+    "seismic_hub_risk_score": 31.99
   },
   {
     "country": "",
@@ -1102,17 +1161,17 @@
         "latitude": -9.44338,
         "longitude": 147.220001,
         "municipality": "Port Moresby",
-        "closest_quake_distance_km": 120.9,
+        "closest_quake_distance_km": 117.8,
         "nearby_quakes": [
           {
             "earthquake_id": "us7000txc0",
             "magnitude": 5.2,
-            "latitude": -8.7206,
-            "longitude": 148.0429,
-            "depth_km": 124.245,
-            "time_ms": 1794332209391,
-            "place": "21 km WNW of Popondetta, Papua New Guinea",
-            "distance_km": 120.9,
+            "latitude": -8.7268,
+            "longitude": 148.0098,
+            "depth_km": 126.846,
+            "time_ms": 1794332209522,
+            "place": "24 km W of Popondetta, Papua New Guinea",
+            "distance_km": 117.8,
             "exposure_contribution": 0.48,
             "pga_g": null,
             "mmi": null
@@ -1202,11 +1261,11 @@
       {
         "id": "us7000txc0",
         "magnitude": 5.2,
-        "latitude": -8.7206,
-        "longitude": 148.0429,
-        "depth_km": 124.245,
-        "time_ms": 1794332209391,
-        "place": "21 km WNW of Popondetta, Papua New Guinea",
+        "latitude": -8.7268,
+        "longitude": 148.0098,
+        "depth_km": 126.846,
+        "time_ms": 1794332209522,
+        "place": "24 km W of Popondetta, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
       }
@@ -1467,8 +1526,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 4,
-    "avg_magnitude": 5.42,
+    "earthquake_count": 5,
+    "avg_magnitude": 5.34,
     "strongest_earthquake": {
       "magnitude": 6.4,
       "date": "2026-11-09",
@@ -1541,6 +1600,17 @@
         "shakemap_available": false
       },
       {
+        "id": "us7000tx6j",
+        "magnitude": 5,
+        "latitude": -10.5357,
+        "longitude": 163.8143,
+        "depth_km": 10,
+        "time_ms": 1794250305469,
+        "place": "207 km E of Kirakira, Solomon Islands",
+        "country_code": "SB",
+        "shakemap_available": false
+      },
+      {
         "id": "us7000tx16",
         "magnitude": 6.4,
         "latitude": -10.8669,
@@ -1556,6 +1626,205 @@
   },
   {
     "country": "",
+    "iso_alpha2": "VU",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 13,
+    "avg_magnitude": 5.28,
+    "strongest_earthquake": {
+      "magnitude": 6.5,
+      "date": "2026-11-23",
+      "depth_km": 598,
+      "latitude": -13.5846,
+      "longitude": 172.2672
+    },
+    "highest_pager_alert": "green",
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": true,
+    "significant_events_count": 1,
+    "exposed_airports": [
+      {
+        "name": "Bauerfield International Airport",
+        "iata_code": "VLI",
+        "latitude": -17.699301,
+        "longitude": 168.320007,
+        "municipality": "Port Vila",
+        "closest_quake_distance_km": 159.2,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ue96",
+            "magnitude": 5.1,
+            "latitude": -16.7684,
+            "longitude": 167.1811,
+            "depth_km": 10,
+            "time_ms": 1795925650013,
+            "place": "78 km SSW of Lakatoro, Vanuatu",
+            "distance_km": 159.2,
+            "exposure_contribution": 0.5,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.5
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us6000uecw",
+        "magnitude": 5.2,
+        "latitude": -12.8423,
+        "longitude": 166.345,
+        "depth_km": 10,
+        "time_ms": 1795984147811,
+        "place": "173 km NW of Sola, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ue96",
+        "magnitude": 5.1,
+        "latitude": -16.7684,
+        "longitude": 167.1811,
+        "depth_km": 10,
+        "time_ms": 1795925650013,
+        "place": "78 km SSW of Lakatoro, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000udtu",
+        "magnitude": 5,
+        "latitude": -14.6253,
+        "longitude": 167.8571,
+        "depth_km": 8.982,
+        "time_ms": 1795745601018,
+        "place": "89 km SSE of Sola, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ucvm",
+        "magnitude": 6.5,
+        "latitude": -13.5846,
+        "longitude": 172.2672,
+        "depth_km": 598,
+        "time_ms": 1795401658052,
+        "place": "Vanuatu region",
+        "country_code": "VU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ucd6",
+        "magnitude": 5.1,
+        "latitude": -14.835,
+        "longitude": 167.29,
+        "depth_km": 94.53,
+        "time_ms": 1795197195442,
+        "place": "32 km NE of Port-Olry, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000txea",
+        "magnitude": 5,
+        "latitude": -13.9505,
+        "longitude": 165.5792,
+        "depth_km": 12.316,
+        "time_ms": 1794340458234,
+        "place": "201 km NW of Port-Olry, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000tx6m",
+        "magnitude": 5,
+        "latitude": -14.2041,
+        "longitude": 166.0047,
+        "depth_km": 10,
+        "time_ms": 1794252474142,
+        "place": "147 km NW of Port-Olry, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000txcq",
+        "magnitude": 5.1,
+        "latitude": -14.1749,
+        "longitude": 165.8514,
+        "depth_km": 10,
+        "time_ms": 1793533841218,
+        "place": "162 km NW of Port-Olry, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000tupl",
+        "magnitude": 6,
+        "latitude": -14.1881,
+        "longitude": 165.8237,
+        "depth_km": 12,
+        "time_ms": 1793533624007,
+        "place": "164 km NW of Port-Olry, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000tund",
+        "magnitude": 5.1,
+        "latitude": -13.8856,
+        "longitude": 165.6138,
+        "depth_km": 10,
+        "time_ms": 1793516454231,
+        "place": "202 km NW of Port-Olry, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000tun8",
+        "magnitude": 5.4,
+        "latitude": -13.8538,
+        "longitude": 165.6971,
+        "depth_km": 10,
+        "time_ms": 1793514401928,
+        "place": "198 km NW of Port-Olry, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000tuky",
+        "magnitude": 5.1,
+        "latitude": -13.8581,
+        "longitude": 165.5984,
+        "depth_km": 10,
+        "time_ms": 1793486559878,
+        "place": "205 km NW of Port-Olry, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000tuif",
+        "magnitude": 5,
+        "latitude": -13.8985,
+        "longitude": 165.606,
+        "depth_km": 10,
+        "time_ms": 1793446272432,
+        "place": "202 km NW of Port-Olry, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 0.5
+  },
+  {
+    "country": "",
     "iso_alpha2": "ID",
     "iso_alpha3": "",
     "capital": "",
@@ -1567,7 +1836,7 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 18,
+    "earthquake_count": 19,
     "avg_magnitude": 5.27,
     "strongest_earthquake": {
       "magnitude": 6.6,
@@ -1607,6 +1876,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000ue8i",
+        "magnitude": 5.4,
+        "latitude": 2.734,
+        "longitude": 126.851,
+        "depth_km": 35,
+        "time_ms": 1795915850463,
+        "place": "170 km NW of Tobelo, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": true
+      },
       {
         "id": "us6000ue77",
         "magnitude": 5.1,
