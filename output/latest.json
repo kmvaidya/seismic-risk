@@ -12,8 +12,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 12,
-    "avg_magnitude": 5.42,
+    "earthquake_count": 11,
+    "avg_magnitude": 5.36,
     "strongest_earthquake": {
       "magnitude": 6.1,
       "date": "2026-11-06",
@@ -50,13 +50,13 @@
           {
             "earthquake_id": "us7000tx1f",
             "magnitude": 5.7,
-            "latitude": 36.2471,
-            "longitude": 141.8299,
-            "depth_km": 24.173,
-            "time_ms": 1794199971519,
-            "place": "106 km ENE of Hasaki, Japan",
-            "distance_km": 140.1,
-            "exposure_contribution": 1.2,
+            "latitude": 36.3,
+            "longitude": 141.6462,
+            "depth_km": 24.328,
+            "time_ms": 1794199973022,
+            "place": "95 km ESE of Takahagi, Japan",
+            "distance_km": 127.6,
+            "exposure_contribution": 1.38,
             "pga_g": null,
             "mmi": null
           },
@@ -87,7 +87,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 4.22
+        "exposure_score": 4.41
       },
       {
         "name": "Ibaraki Airport",
@@ -113,66 +113,18 @@
           {
             "earthquake_id": "us7000tx1f",
             "magnitude": 5.7,
-            "latitude": 36.2471,
-            "longitude": 141.8299,
-            "depth_km": 24.173,
-            "time_ms": 1794199971519,
-            "place": "106 km ENE of Hasaki, Japan",
-            "distance_km": 127.2,
-            "exposure_contribution": 1.39,
+            "latitude": 36.3,
+            "longitude": 141.6462,
+            "depth_km": 24.328,
+            "time_ms": 1794199973022,
+            "place": "95 km ESE of Takahagi, Japan",
+            "distance_km": 111.3,
+            "exposure_contribution": 1.7,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 3.1
-      },
-      {
-        "name": "Kansai International Airport",
-        "iata_code": "KIX",
-        "latitude": 34.427299,
-        "longitude": 135.244003,
-        "municipality": "Osaka",
-        "closest_quake_distance_km": 180.1,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tuku",
-            "magnitude": 6,
-            "latitude": 33.7792,
-            "longitude": 137.0372,
-            "depth_km": 348,
-            "time_ms": 1793484902653,
-            "place": "64 km SSE of Shima, Japan",
-            "distance_km": 180.1,
-            "exposure_contribution": 0.24,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.24
-      },
-      {
-        "name": "Kobe Airport",
-        "iata_code": "UKB",
-        "latitude": 34.632801,
-        "longitude": 135.223999,
-        "municipality": "Kobe",
-        "closest_quake_distance_km": 191.9,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tuku",
-            "magnitude": 6,
-            "latitude": 33.7792,
-            "longitude": 137.0372,
-            "depth_km": 348,
-            "time_ms": 1793484902653,
-            "place": "64 km SSE of Shima, Japan",
-            "distance_km": 191.9,
-            "exposure_contribution": 0.23,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.23
+        "exposure_score": 3.4
       },
       {
         "name": "Fukuoka Airport",
@@ -362,22 +314,9 @@
             "exposure_contribution": 2.13,
             "pga_g": null,
             "mmi": null
-          },
-          {
-            "earthquake_id": "us7000tuku",
-            "magnitude": 6,
-            "latitude": 33.7792,
-            "longitude": 137.0372,
-            "depth_km": 348,
-            "time_ms": 1793484902653,
-            "place": "64 km SSE of Shima, Japan",
-            "distance_km": 121.9,
-            "exposure_contribution": 0.27,
-            "pga_g": null,
-            "mmi": null
           }
         ],
-        "exposure_score": 2.41
+        "exposure_score": 2.13
       },
       {
         "name": "Komatsu Airport / JASDF Komatsu Air Base",
@@ -436,22 +375,9 @@
             "exposure_contribution": 2.9,
             "pga_g": null,
             "mmi": null
-          },
-          {
-            "earthquake_id": "us7000tuku",
-            "magnitude": 6,
-            "latitude": 33.7792,
-            "longitude": 137.0372,
-            "depth_km": 348,
-            "time_ms": 1793484902653,
-            "place": "64 km SSE of Shima, Japan",
-            "distance_km": 154.9,
-            "exposure_contribution": 0.25,
-            "pga_g": null,
-            "mmi": null
           }
         ],
-        "exposure_score": 3.15
+        "exposure_score": 2.9
       },
       {
         "name": "Osaka Itami International Airport",
@@ -459,21 +385,8 @@
         "latitude": 34.780853,
         "longitude": 135.440829,
         "municipality": "Osaka",
-        "closest_quake_distance_km": 184.2,
+        "closest_quake_distance_km": 198.3,
         "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tuku",
-            "magnitude": 6,
-            "latitude": 33.7792,
-            "longitude": 137.0372,
-            "depth_km": 348,
-            "time_ms": 1793484902653,
-            "place": "64 km SSE of Shima, Japan",
-            "distance_km": 184.2,
-            "exposure_contribution": 0.24,
-            "pga_g": null,
-            "mmi": null
-          },
           {
             "earthquake_id": "us7000twt0",
             "magnitude": 5.5,
@@ -488,7 +401,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 0.76
+        "exposure_score": 0.52
       },
       {
         "name": "Niigata Airport",
@@ -551,18 +464,18 @@
           {
             "earthquake_id": "us7000tx1f",
             "magnitude": 5.7,
-            "latitude": 36.2471,
-            "longitude": 141.8299,
-            "depth_km": 24.173,
-            "time_ms": 1794199971519,
-            "place": "106 km ENE of Hasaki, Japan",
-            "distance_km": 199.7,
-            "exposure_contribution": 0.66,
+            "latitude": 36.3,
+            "longitude": 141.6462,
+            "depth_km": 24.328,
+            "time_ms": 1794199973022,
+            "place": "95 km ESE of Takahagi, Japan",
+            "distance_km": 187.0,
+            "exposure_contribution": 0.74,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 1.84
+        "exposure_score": 1.92
       },
       {
         "name": "Naha International Airport",
@@ -694,11 +607,11 @@
       {
         "id": "us7000tx1f",
         "magnitude": 5.7,
-        "latitude": 36.2471,
-        "longitude": 141.8299,
-        "depth_km": 24.173,
-        "time_ms": 1794199971519,
-        "place": "106 km ENE of Hasaki, Japan",
+        "latitude": 36.3,
+        "longitude": 141.6462,
+        "depth_km": 24.328,
+        "time_ms": 1794199973022,
+        "place": "95 km ESE of Takahagi, Japan",
         "country_code": "JP",
         "shakemap_available": true
       },
@@ -734,20 +647,9 @@
         "place": "144 km SE of Hasaki, Japan",
         "country_code": "JP",
         "shakemap_available": true
-      },
-      {
-        "id": "us7000tuku",
-        "magnitude": 6,
-        "latitude": 33.7792,
-        "longitude": 137.0372,
-        "depth_km": 348,
-        "time_ms": 1793484902653,
-        "place": "64 km SSE of Shima, Japan",
-        "country_code": "JP",
-        "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 31.99
+    "seismic_hub_risk_score": 31.32
   },
   {
     "country": "",
@@ -782,8 +684,21 @@
         "latitude": -12.0219,
         "longitude": -77.114305,
         "municipality": "Lima",
-        "closest_quake_distance_km": 177.6,
+        "closest_quake_distance_km": 174.0,
         "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ucuf",
+            "magnitude": 5.4,
+            "latitude": -10.9016,
+            "longitude": -75.9992,
+            "depth_km": 113.747,
+            "time_ms": 1795383330985,
+            "place": "4 km ENE of Carhuamayo, Peru",
+            "distance_km": 174.0,
+            "exposure_contribution": 0.44,
+            "pga_g": null,
+            "mmi": null
+          },
           {
             "earthquake_id": "us6000ucfm",
             "magnitude": 6.7,
@@ -794,19 +709,6 @@
             "place": "7 km ENE of Carhuamayo, Peru",
             "distance_km": 177.6,
             "exposure_contribution": 1.82,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000ucuf",
-            "magnitude": 5.4,
-            "latitude": -10.8345,
-            "longitude": -76.0169,
-            "depth_km": 117.396,
-            "time_ms": 1795383331763,
-            "place": "9 km N of Carhuamayo, Peru",
-            "distance_km": 178.2,
-            "exposure_contribution": 0.42,
             "pga_g": null,
             "mmi": null
           },
@@ -824,7 +726,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 2.51
+        "exposure_score": 2.53
       },
       {
         "name": "Captain Renán Elías Olivera International Airport",
@@ -881,11 +783,11 @@
       {
         "id": "us6000ucuf",
         "magnitude": 5.4,
-        "latitude": -10.8345,
-        "longitude": -76.0169,
-        "depth_km": 117.396,
-        "time_ms": 1795383331763,
-        "place": "9 km N of Carhuamayo, Peru",
+        "latitude": -10.9016,
+        "longitude": -75.9992,
+        "depth_km": 113.747,
+        "time_ms": 1795383330985,
+        "place": "4 km ENE of Carhuamayo, Peru",
         "country_code": "PE",
         "shakemap_available": true
       },
@@ -967,7 +869,206 @@
         "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 5.87
+    "seismic_hub_risk_score": 5.89
+  },
+  {
+    "country": "",
+    "iso_alpha2": "RU",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 13,
+    "avg_magnitude": 5.57,
+    "strongest_earthquake": {
+      "magnitude": 7.4,
+      "date": "2026-11-30",
+      "depth_km": 10,
+      "latitude": 51.7693,
+      "longitude": 177.1494
+    },
+    "highest_pager_alert": "green",
+    "max_felt_reports": 16,
+    "tsunami_warning_issued": true,
+    "significant_events_count": 2,
+    "exposed_airports": [
+      {
+        "name": "Yelizovo Airport",
+        "iata_code": "PKC",
+        "latitude": 53.168716,
+        "longitude": 158.451068,
+        "municipality": "Petropavlovsk-Kamchatsky",
+        "closest_quake_distance_km": 66.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ue3p",
+            "magnitude": 6.7,
+            "latitude": 53.7048,
+            "longitude": 157.9928,
+            "depth_km": 191,
+            "time_ms": 1795871707475,
+            "place": "62 km NNW of Yelizovo, Russia",
+            "distance_km": 66.9,
+            "exposure_contribution": 5.19,
+            "pga_g": 0.051896,
+            "mmi": 4.2
+          }
+        ],
+        "exposure_score": 5.19
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us6000ueli",
+        "magnitude": 5.2,
+        "latitude": 51.668,
+        "longitude": 176.6398,
+        "depth_km": 10,
+        "time_ms": 1796070258219,
+        "place": "269 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uei0",
+        "magnitude": 5,
+        "latitude": 52.1757,
+        "longitude": 177.0991,
+        "depth_km": 10,
+        "time_ms": 1796043600599,
+        "place": "275 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uehy",
+        "magnitude": 5.2,
+        "latitude": 51.7523,
+        "longitude": 176.5827,
+        "depth_km": 10,
+        "time_ms": 1796043196359,
+        "place": "261 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ueg6",
+        "magnitude": 5.4,
+        "latitude": 52.178,
+        "longitude": 177.278,
+        "depth_km": 10,
+        "time_ms": 1796021574844,
+        "place": "287 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uefc",
+        "magnitude": 5.3,
+        "latitude": 51.6339,
+        "longitude": 176.7996,
+        "depth_km": 10,
+        "time_ms": 1796016119417,
+        "place": "281 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uef8",
+        "magnitude": 5,
+        "latitude": 51.7009,
+        "longitude": 177.2714,
+        "depth_km": 10,
+        "time_ms": 1796015905936,
+        "place": "Rat Islands, Aleutian Islands, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ueee",
+        "magnitude": 5.6,
+        "latitude": 51.7667,
+        "longitude": 177.0082,
+        "depth_km": 10,
+        "time_ms": 1796009707213,
+        "place": "287 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ueea",
+        "magnitude": 5.4,
+        "latitude": 51.5397,
+        "longitude": 176.7658,
+        "depth_km": 19.348,
+        "time_ms": 1796008691468,
+        "place": "284 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uee7",
+        "magnitude": 6,
+        "latitude": 51.9239,
+        "longitude": 177.1265,
+        "depth_km": 10,
+        "time_ms": 1796008370907,
+        "place": "287 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uee5",
+        "magnitude": 7.4,
+        "latitude": 51.7693,
+        "longitude": 177.1494,
+        "depth_km": 10,
+        "time_ms": 1796008061480,
+        "place": "295 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ue3p",
+        "magnitude": 6.7,
+        "latitude": 53.7048,
+        "longitude": 157.9928,
+        "depth_km": 191,
+        "time_ms": 1795871707475,
+        "place": "62 km NNW of Yelizovo, Russia",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ubw3",
+        "magnitude": 5.2,
+        "latitude": 51.4093,
+        "longitude": 172.8506,
+        "depth_km": 10,
+        "time_ms": 1795037327391,
+        "place": "161 km S of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000tx8i",
+        "magnitude": 5,
+        "latitude": 86.6204,
+        "longitude": 69.6169,
+        "depth_km": 10,
+        "time_ms": 1794276002841,
+        "place": "north of Franz Josef Land",
+        "country_code": "RU",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 5.19
   },
   {
     "country": "",
@@ -1183,12 +1284,12 @@
     "earthquakes": [
       {
         "id": "us6000udbn",
-        "magnitude": 5,
-        "latitude": -5.6002,
-        "longitude": 153.6843,
+        "magnitude": 5.1,
+        "latitude": -5.6575,
+        "longitude": 153.7057,
         "depth_km": 10,
-        "time_ms": 1795554701618,
-        "place": "209 km SE of Kokopo, Papua New Guinea",
+        "time_ms": 1795554701069,
+        "place": "210 km WNW of Panguna, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
       },
@@ -1227,23 +1328,23 @@
       },
       {
         "id": "us7000ty56",
-        "magnitude": 5.1,
-        "latitude": -1.5038,
-        "longitude": 149.92,
+        "magnitude": 5,
+        "latitude": -1.5189,
+        "longitude": 149.8827,
         "depth_km": 10,
-        "time_ms": 1794612638320,
-        "place": "153 km NW of Kavieng, Papua New Guinea",
+        "time_ms": 1794612638779,
+        "place": "154 km NW of Kavieng, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
       },
       {
         "id": "us7000txwp",
         "magnitude": 5.8,
-        "latitude": -1.5882,
-        "longitude": 149.8877,
+        "latitude": -1.6067,
+        "longitude": 149.8538,
         "depth_km": 10,
-        "time_ms": 1794521046729,
-        "place": "148 km NW of Kavieng, Papua New Guinea",
+        "time_ms": 1794521047203,
+        "place": "149 km NW of Kavieng, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": true
       },
@@ -1515,6 +1616,95 @@
   },
   {
     "country": "",
+    "iso_alpha2": "MX",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 3,
+    "avg_magnitude": 5.9,
+    "strongest_earthquake": {
+      "magnitude": 6.8,
+      "date": "2026-11-30",
+      "depth_km": 138.6,
+      "latitude": 16.475,
+      "longitude": -93.598
+    },
+    "highest_pager_alert": "green",
+    "max_felt_reports": 173,
+    "tsunami_warning_issued": true,
+    "significant_events_count": 1,
+    "exposed_airports": [
+      {
+        "name": "Carlos Rovirosa Pérez International Airport",
+        "iata_code": "VSA",
+        "latitude": 17.994283,
+        "longitude": -92.818199,
+        "municipality": "Villahermosa",
+        "closest_quake_distance_km": 188.1,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000uei4",
+            "magnitude": 6.8,
+            "latitude": 16.475,
+            "longitude": -93.598,
+            "depth_km": 138.61,
+            "time_ms": 1796045761024,
+            "place": "4 km ESE of Nueva Palestina, Mexico",
+            "distance_km": 188.1,
+            "exposure_contribution": 1.78,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 1.78
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us6000uei4",
+        "magnitude": 6.8,
+        "latitude": 16.475,
+        "longitude": -93.598,
+        "depth_km": 138.61,
+        "time_ms": 1796045761024,
+        "place": "4 km ESE of Nueva Palestina, Mexico",
+        "country_code": "MX",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000udq5",
+        "magnitude": 5.7,
+        "latitude": 19.8135,
+        "longitude": -109.2958,
+        "depth_km": 10,
+        "time_ms": 1795706804294,
+        "place": "Revilla Gigedo Islands region",
+        "country_code": "MX",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ud6z",
+        "magnitude": 5.2,
+        "latitude": 14.442,
+        "longitude": -93.2417,
+        "depth_km": 35,
+        "time_ms": 1795521104702,
+        "place": "93 km WSW of Puerto Madero, Mexico",
+        "country_code": "MX",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 1.78
+  },
+  {
+    "country": "",
     "iso_alpha2": "SB",
     "iso_alpha3": "",
     "capital": "",
@@ -1527,13 +1717,13 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 5,
-    "avg_magnitude": 5.34,
+    "avg_magnitude": 5.36,
     "strongest_earthquake": {
       "magnitude": 6.4,
       "date": "2026-11-09",
       "depth_km": 17,
-      "latitude": -10.8669,
-      "longitude": 165.5616
+      "latitude": -10.8479,
+      "longitude": 165.6834
     },
     "highest_pager_alert": "green",
     "max_felt_reports": 2,
@@ -1590,12 +1780,12 @@
       },
       {
         "id": "us7000tx8s",
-        "magnitude": 5.2,
-        "latitude": -10.7818,
-        "longitude": 165.6239,
+        "magnitude": 5.3,
+        "latitude": -10.8555,
+        "longitude": 165.6428,
         "depth_km": 10,
-        "time_ms": 1794281866152,
-        "place": "19 km WSW of Lata, Solomon Islands",
+        "time_ms": 1794281866173,
+        "place": "22 km SW of Lata, Solomon Islands",
         "country_code": "SB",
         "shakemap_available": false
       },
@@ -1613,11 +1803,11 @@
       {
         "id": "us7000tx16",
         "magnitude": 6.4,
-        "latitude": -10.8669,
-        "longitude": 165.5616,
+        "latitude": -10.8479,
+        "longitude": 165.6834,
         "depth_km": 17,
-        "time_ms": 1794195299466,
-        "place": "30 km WSW of Lata, Solomon Islands",
+        "time_ms": 1794195298676,
+        "place": "18 km SW of Lata, Solomon Islands",
         "country_code": "SB",
         "shakemap_available": true
       }
@@ -1637,8 +1827,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 13,
-    "avg_magnitude": 5.28,
+    "earthquake_count": 8,
+    "avg_magnitude": 5.24,
     "strongest_earthquake": {
       "magnitude": 6.5,
       "date": "2026-11-23",
@@ -1677,6 +1867,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000uehf",
+        "magnitude": 5,
+        "latitude": -19.0523,
+        "longitude": 169.5922,
+        "depth_km": 294.788,
+        "time_ms": 1796034740269,
+        "place": "63 km NNE of Isangel, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
       {
         "id": "us6000uecw",
         "magnitude": 5.2,
@@ -1753,72 +1954,6 @@
         "place": "147 km NW of Port-Olry, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
-      },
-      {
-        "id": "us7000txcq",
-        "magnitude": 5.1,
-        "latitude": -14.1749,
-        "longitude": 165.8514,
-        "depth_km": 10,
-        "time_ms": 1793533841218,
-        "place": "162 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tupl",
-        "magnitude": 6,
-        "latitude": -14.1881,
-        "longitude": 165.8237,
-        "depth_km": 12,
-        "time_ms": 1793533624007,
-        "place": "164 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000tund",
-        "magnitude": 5.1,
-        "latitude": -13.8856,
-        "longitude": 165.6138,
-        "depth_km": 10,
-        "time_ms": 1793516454231,
-        "place": "202 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tun8",
-        "magnitude": 5.4,
-        "latitude": -13.8538,
-        "longitude": 165.6971,
-        "depth_km": 10,
-        "time_ms": 1793514401928,
-        "place": "198 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000tuky",
-        "magnitude": 5.1,
-        "latitude": -13.8581,
-        "longitude": 165.5984,
-        "depth_km": 10,
-        "time_ms": 1793486559878,
-        "place": "205 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tuif",
-        "magnitude": 5,
-        "latitude": -13.8985,
-        "longitude": 165.606,
-        "depth_km": 10,
-        "time_ms": 1793446272432,
-        "place": "202 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 0.5
@@ -1836,8 +1971,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 19,
-    "avg_magnitude": 5.27,
+    "earthquake_count": 20,
+    "avg_magnitude": 5.28,
     "strongest_earthquake": {
       "magnitude": 6.6,
       "date": "2026-11-16",
@@ -2051,6 +2186,17 @@
         "place": "58 km NE of Fef, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
+      },
+      {
+        "id": "us7000tx8d",
+        "magnitude": 5.3,
+        "latitude": -7.8462,
+        "longitude": 130.309,
+        "depth_km": 10,
+        "time_ms": 1794275604493,
+        "place": "Pulau Pulau Tanimbar, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": true
       },
       {
         "id": "us7000tx32",
