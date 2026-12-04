@@ -18,8 +18,8 @@
       "magnitude": 6.1,
       "date": "2026-11-06",
       "depth_km": 29,
-      "latitude": 34.9677,
-      "longitude": 142.1175
+      "latitude": 34.979,
+      "longitude": 142.2111
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -63,13 +63,13 @@
           {
             "earthquake_id": "us7000twg9",
             "magnitude": 6.1,
-            "latitude": 34.9677,
-            "longitude": 142.1175,
+            "latitude": 34.979,
+            "longitude": 142.2111,
             "depth_km": 29,
-            "time_ms": 1793961567869,
-            "place": "144 km SE of Hasaki, Japan",
-            "distance_km": 180.3,
-            "exposure_contribution": 1.25,
+            "time_ms": 1793961568051,
+            "place": "150 km SE of Hasaki, Japan",
+            "distance_km": 187.1,
+            "exposure_contribution": 1.17,
             "pga_g": null,
             "mmi": null
           },
@@ -87,7 +87,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 4.41
+        "exposure_score": 4.33
       },
       {
         "name": "Ibaraki Airport",
@@ -300,23 +300,23 @@
         "latitude": 34.858398,
         "longitude": 136.804993,
         "municipality": "Tokoname",
-        "closest_quake_distance_km": 73.5,
+        "closest_quake_distance_km": 73.6,
         "nearby_quakes": [
           {
             "earthquake_id": "us7000twt0",
             "magnitude": 5.5,
-            "latitude": 34.8997,
-            "longitude": 137.6091,
-            "depth_km": 39.53,
-            "time_ms": 1794067475556,
-            "place": "9 km E of Shinshiro, Japan",
-            "distance_km": 73.5,
-            "exposure_contribution": 2.13,
+            "latitude": 34.902,
+            "longitude": 137.6103,
+            "depth_km": 42.904,
+            "time_ms": 1794067475901,
+            "place": "10 km E of Shinshiro, Japan",
+            "distance_km": 73.6,
+            "exposure_contribution": 2.07,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 2.13
+        "exposure_score": 2.07
       },
       {
         "name": "Komatsu Airport / JASDF Komatsu Air Base",
@@ -342,12 +342,12 @@
           {
             "earthquake_id": "us7000twt0",
             "magnitude": 5.5,
-            "latitude": 34.8997,
-            "longitude": 137.6091,
-            "depth_km": 39.53,
-            "time_ms": 1794067475556,
-            "place": "9 km E of Shinshiro, Japan",
-            "distance_km": 198.5,
+            "latitude": 34.902,
+            "longitude": 137.6103,
+            "depth_km": 42.904,
+            "time_ms": 1794067475901,
+            "place": "10 km E of Shinshiro, Japan",
+            "distance_km": 198.3,
             "exposure_contribution": 0.52,
             "pga_g": null,
             "mmi": null
@@ -361,23 +361,23 @@
         "latitude": 34.795022,
         "longitude": 138.190976,
         "municipality": "Makinohara / Shimada",
-        "closest_quake_distance_km": 54.4,
+        "closest_quake_distance_km": 54.3,
         "nearby_quakes": [
           {
             "earthquake_id": "us7000twt0",
             "magnitude": 5.5,
-            "latitude": 34.8997,
-            "longitude": 137.6091,
-            "depth_km": 39.53,
-            "time_ms": 1794067475556,
-            "place": "9 km E of Shinshiro, Japan",
-            "distance_km": 54.4,
-            "exposure_contribution": 2.9,
+            "latitude": 34.902,
+            "longitude": 137.6103,
+            "depth_km": 42.904,
+            "time_ms": 1794067475901,
+            "place": "10 km E of Shinshiro, Japan",
+            "distance_km": 54.3,
+            "exposure_contribution": 2.78,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 2.9
+        "exposure_score": 2.78
       },
       {
         "name": "Osaka Itami International Airport",
@@ -385,17 +385,17 @@
         "latitude": 34.780853,
         "longitude": 135.440829,
         "municipality": "Osaka",
-        "closest_quake_distance_km": 198.3,
+        "closest_quake_distance_km": 198.4,
         "nearby_quakes": [
           {
             "earthquake_id": "us7000twt0",
             "magnitude": 5.5,
-            "latitude": 34.8997,
-            "longitude": 137.6091,
-            "depth_km": 39.53,
-            "time_ms": 1794067475556,
-            "place": "9 km E of Shinshiro, Japan",
-            "distance_km": 198.3,
+            "latitude": 34.902,
+            "longitude": 137.6103,
+            "depth_km": 42.904,
+            "time_ms": 1794067475901,
+            "place": "10 km E of Shinshiro, Japan",
+            "distance_km": 198.4,
             "exposure_contribution": 0.52,
             "pga_g": null,
             "mmi": null
@@ -607,11 +607,11 @@
       {
         "id": "us7000txgv",
         "magnitude": 5,
-        "latitude": 44.3915,
-        "longitude": 149.4063,
-        "depth_km": 30.338,
-        "time_ms": 1794374788222,
-        "place": "152 km SE of Kuril’sk, Russia",
+        "latitude": 44.2773,
+        "longitude": 149.4757,
+        "depth_km": 10,
+        "time_ms": 1794374784510,
+        "place": "164 km SE of Kuril’sk, Russia",
         "country_code": "JP",
         "shakemap_available": false
       },
@@ -629,11 +629,11 @@
       {
         "id": "us7000twt0",
         "magnitude": 5.5,
-        "latitude": 34.8997,
-        "longitude": 137.6091,
-        "depth_km": 39.53,
-        "time_ms": 1794067475556,
-        "place": "9 km E of Shinshiro, Japan",
+        "latitude": 34.902,
+        "longitude": 137.6103,
+        "depth_km": 42.904,
+        "time_ms": 1794067475901,
+        "place": "10 km E of Shinshiro, Japan",
         "country_code": "JP",
         "shakemap_available": true
       },
@@ -651,16 +651,16 @@
       {
         "id": "us7000twg9",
         "magnitude": 6.1,
-        "latitude": 34.9677,
-        "longitude": 142.1175,
+        "latitude": 34.979,
+        "longitude": 142.2111,
         "depth_km": 29,
-        "time_ms": 1793961567869,
-        "place": "144 km SE of Hasaki, Japan",
+        "time_ms": 1793961568051,
+        "place": "150 km SE of Hasaki, Japan",
         "country_code": "JP",
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 31.32
+    "seismic_hub_risk_score": 31.06
   },
   {
     "country": "",
@@ -884,8 +884,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 15,
-    "avg_magnitude": 5.51,
+    "earthquake_count": 16,
+    "avg_magnitude": 5.53,
     "strongest_earthquake": {
       "magnitude": 7.4,
       "date": "2026-11-30",
@@ -924,6 +924,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000ufaf",
+        "magnitude": 5.7,
+        "latitude": 51.1625,
+        "longitude": 179.7645,
+        "depth_km": 17.966,
+        "time_ms": 1796295588966,
+        "place": "262 km WSW of Adak, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
       {
         "id": "us6000uf17",
         "magnitude": 5.2,
@@ -1125,23 +1136,23 @@
         "latitude": 21.974648,
         "longitude": 100.762224,
         "municipality": "Jinghong (Gasa)",
-        "closest_quake_distance_km": 106.0,
+        "closest_quake_distance_km": 102.4,
         "nearby_quakes": [
           {
             "earthquake_id": "us6000ue1b",
             "magnitude": 5.1,
-            "latitude": 22.2546,
-            "longitude": 101.7463,
+            "latitude": 22.2597,
+            "longitude": 101.707,
             "depth_km": 10,
-            "time_ms": 1795828662722,
-            "place": "73 km NNW of Phôngsali, Laos",
-            "distance_km": 106.0,
-            "exposure_contribution": 0.94,
+            "time_ms": 1795828662815,
+            "place": "75 km NNW of Phôngsali, Laos",
+            "distance_km": 102.4,
+            "exposure_contribution": 0.99,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 0.94
+        "exposure_score": 0.99
       },
       {
         "name": "Ürümqi Tianshan International Airport",
@@ -1172,11 +1183,11 @@
       {
         "id": "us6000ue1b",
         "magnitude": 5.1,
-        "latitude": 22.2546,
-        "longitude": 101.7463,
+        "latitude": 22.2597,
+        "longitude": 101.707,
         "depth_km": 10,
-        "time_ms": 1795828662722,
-        "place": "73 km NNW of Phôngsali, Laos",
+        "time_ms": 1795828662815,
+        "place": "75 km NNW of Phôngsali, Laos",
         "country_code": "CN",
         "shakemap_available": false
       },
@@ -1225,7 +1236,7 @@
         "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 2.51
+    "seismic_hub_risk_score": 2.56
   },
   {
     "country": "",
@@ -1738,7 +1749,7 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 21,
+    "earthquake_count": 23,
     "avg_magnitude": 5.28,
     "strongest_earthquake": {
       "magnitude": 6.6,
@@ -1778,6 +1789,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000ufaj",
+        "magnitude": 5.3,
+        "latitude": -8.3127,
+        "longitude": 121.4202,
+        "depth_km": 10,
+        "time_ms": 1796297528646,
+        "place": "64 km NNW of Ende, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
       {
         "id": "us6000uf62",
         "magnitude": 5.4,
@@ -1966,24 +1988,35 @@
         "shakemap_available": false
       },
       {
+        "id": "us7000txir",
+        "magnitude": 5.1,
+        "latitude": -7.9482,
+        "longitude": 130.3919,
+        "depth_km": 10,
+        "time_ms": 1794396744020,
+        "place": "Pulau Pulau Tanimbar, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
+      {
         "id": "us7000txbi",
         "magnitude": 5.1,
-        "latitude": -0.9034,
-        "longitude": 128.701,
+        "latitude": -0.9299,
+        "longitude": 128.6455,
         "depth_km": 10,
-        "time_ms": 1794325895658,
-        "place": "139 km ESE of Labuha, Indonesia",
+        "time_ms": 1794325895656,
+        "place": "134 km ESE of Labuha, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
       },
       {
         "id": "us7000tx9z",
-        "magnitude": 5,
-        "latitude": -0.4928,
-        "longitude": 132.859,
-        "depth_km": 35,
-        "time_ms": 1794299647131,
-        "place": "58 km NE of Fef, Indonesia",
+        "magnitude": 5.1,
+        "latitude": -0.4844,
+        "longitude": 133.0177,
+        "depth_km": 10,
+        "time_ms": 1794299643196,
+        "place": "74 km ENE of Fef, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
       },
