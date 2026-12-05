@@ -13,7 +13,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 12,
-    "avg_magnitude": 5.34,
+    "avg_magnitude": 5.33,
     "strongest_earthquake": {
       "magnitude": 6.1,
       "date": "2026-11-06",
@@ -61,6 +61,19 @@
             "mmi": null
           },
           {
+            "earthquake_id": "us6000ucky",
+            "magnitude": 5.1,
+            "latitude": 34.1053,
+            "longitude": 140.2973,
+            "depth_km": 10,
+            "time_ms": 1795255745846,
+            "place": "105 km SSE of Tateyama, Japan",
+            "distance_km": 185.1,
+            "exposure_contribution": 0.38,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
             "earthquake_id": "us7000twg9",
             "magnitude": 6.1,
             "latitude": 34.979,
@@ -70,19 +83,6 @@
             "place": "150 km SE of Hasaki, Japan",
             "distance_km": 187.1,
             "exposure_contribution": 1.17,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000ucky",
-            "magnitude": 5.2,
-            "latitude": 34.0109,
-            "longitude": 140.2109,
-            "depth_km": 10,
-            "time_ms": 1795255745474,
-            "place": "112 km SSE of Tateyama, Japan",
-            "distance_km": 196.1,
-            "exposure_contribution": 0.39,
             "pga_g": null,
             "mmi": null
           }
@@ -433,8 +433,21 @@
         "latitude": 35.549678,
         "longitude": 139.786958,
         "municipality": "Tokyo",
-        "closest_quake_distance_km": 167.4,
+        "closest_quake_distance_km": 167.2,
         "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ucky",
+            "magnitude": 5.1,
+            "latitude": 34.1053,
+            "longitude": 140.2973,
+            "depth_km": 10,
+            "time_ms": 1795255745846,
+            "place": "105 km SSE of Tateyama, Japan",
+            "distance_km": 167.2,
+            "exposure_contribution": 0.46,
+            "pga_g": null,
+            "mmi": null
+          },
           {
             "earthquake_id": "us7000twrq",
             "magnitude": 5.5,
@@ -445,19 +458,6 @@
             "place": "77 km NE of Hasaki, Japan",
             "distance_km": 167.4,
             "exposure_contribution": 0.71,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000ucky",
-            "magnitude": 5.2,
-            "latitude": 34.0109,
-            "longitude": 140.2109,
-            "depth_km": 10,
-            "time_ms": 1795255745474,
-            "place": "112 km SSE of Tateyama, Japan",
-            "distance_km": 175.4,
-            "exposure_contribution": 0.47,
             "pga_g": null,
             "mmi": null
           },
@@ -475,7 +475,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 1.92
+        "exposure_score": 1.91
       },
       {
         "name": "Naha International Airport",
@@ -562,12 +562,12 @@
       },
       {
         "id": "us6000ucky",
-        "magnitude": 5.2,
-        "latitude": 34.0109,
-        "longitude": 140.2109,
+        "magnitude": 5.1,
+        "latitude": 34.1053,
+        "longitude": 140.2973,
         "depth_km": 10,
-        "time_ms": 1795255745474,
-        "place": "112 km SSE of Tateyama, Japan",
+        "time_ms": 1795255745846,
+        "place": "105 km SSE of Tateyama, Japan",
         "country_code": "JP",
         "shakemap_available": false
       },
@@ -660,7 +660,264 @@
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 31.06
+    "seismic_hub_risk_score": 31.05
+  },
+  {
+    "country": "",
+    "iso_alpha2": "US",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 3,
+    "avg_magnitude": 5.2,
+    "strongest_earthquake": {
+      "magnitude": 5.4,
+      "date": "2026-12-04",
+      "depth_km": 17.5,
+      "latitude": 52.7821,
+      "longitude": -166.6302
+    },
+    "highest_pager_alert": "green",
+    "max_felt_reports": 29110,
+    "tsunami_warning_issued": true,
+    "significant_events_count": 2,
+    "exposed_airports": [
+      {
+        "name": "Hollywood Burbank/Bob Hope Airport",
+        "iata_code": "BUR",
+        "latitude": 34.202834,
+        "longitude": -118.35805,
+        "municipality": "Burbank",
+        "closest_quake_distance_km": 39.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "ci41581136",
+            "magnitude": 5.01,
+            "latitude": 33.85717,
+            "longitude": -118.45983,
+            "depth_km": 12.82,
+            "time_ms": 1795887029730,
+            "place": "5 km SW of Manhattan Beach, CA",
+            "distance_km": 39.6,
+            "exposure_contribution": 1.51,
+            "pga_g": 0.01512,
+            "mmi": 3.5
+          }
+        ],
+        "exposure_score": 1.51
+      },
+      {
+        "name": "Los Angeles International Airport",
+        "iata_code": "LAX",
+        "latitude": 33.942501,
+        "longitude": -118.407997,
+        "municipality": "Los Angeles",
+        "closest_quake_distance_km": 10.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "ci41581136",
+            "magnitude": 5.01,
+            "latitude": 33.85717,
+            "longitude": -118.45983,
+            "depth_km": 12.82,
+            "time_ms": 1795887029730,
+            "place": "5 km SW of Manhattan Beach, CA",
+            "distance_km": 10.6,
+            "exposure_contribution": 11.67,
+            "pga_g": 0.116655,
+            "mmi": 5.2
+          }
+        ],
+        "exposure_score": 11.67
+      },
+      {
+        "name": "Long Beach International Airport",
+        "iata_code": "LGB",
+        "latitude": 33.816523,
+        "longitude": -118.149891,
+        "municipality": "Long Beach",
+        "closest_quake_distance_km": 29.0,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "ci41581136",
+            "magnitude": 5.01,
+            "latitude": 33.85717,
+            "longitude": -118.45983,
+            "depth_km": 12.82,
+            "time_ms": 1795887029730,
+            "place": "5 km SW of Manhattan Beach, CA",
+            "distance_km": 29.0,
+            "exposure_contribution": 2.08,
+            "pga_g": 0.020765,
+            "mmi": 3.4
+          }
+        ],
+        "exposure_score": 2.08
+      },
+      {
+        "name": "Ontario International Airport",
+        "iata_code": "ONT",
+        "latitude": 34.056,
+        "longitude": -117.600998,
+        "municipality": "Ontario",
+        "closest_quake_distance_km": 82.2,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "ci41581136",
+            "magnitude": 5.01,
+            "latitude": 33.85717,
+            "longitude": -118.45983,
+            "depth_km": 12.82,
+            "time_ms": 1795887029730,
+            "place": "5 km SW of Manhattan Beach, CA",
+            "distance_km": 82.2,
+            "exposure_contribution": 0.66,
+            "pga_g": 0.006582,
+            "mmi": 2.7
+          }
+        ],
+        "exposure_score": 0.66
+      },
+      {
+        "name": "Palm Springs International Airport",
+        "iata_code": "PSP",
+        "latitude": 33.8297,
+        "longitude": -116.507004,
+        "municipality": "Palm Springs",
+        "closest_quake_distance_km": 180.4,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "ci41581136",
+            "magnitude": 5.01,
+            "latitude": 33.85717,
+            "longitude": -118.45983,
+            "depth_km": 12.82,
+            "time_ms": 1795887029730,
+            "place": "5 km SW of Manhattan Beach, CA",
+            "distance_km": 180.4,
+            "exposure_contribution": 0.13,
+            "pga_g": 0.001336,
+            "mmi": 2.3
+          }
+        ],
+        "exposure_score": 0.13
+      },
+      {
+        "name": "San Diego International Airport",
+        "iata_code": "SAN",
+        "latitude": 32.733601,
+        "longitude": -117.190002,
+        "municipality": "San Diego",
+        "closest_quake_distance_km": 171.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "ci41581136",
+            "magnitude": 5.01,
+            "latitude": 33.85717,
+            "longitude": -118.45983,
+            "depth_km": 12.82,
+            "time_ms": 1795887029730,
+            "place": "5 km SW of Manhattan Beach, CA",
+            "distance_km": 171.9,
+            "exposure_contribution": 0.11,
+            "pga_g": 0.001096,
+            "mmi": 2.2
+          }
+        ],
+        "exposure_score": 0.11
+      },
+      {
+        "name": "San Bernardino International Airport",
+        "iata_code": "SBD",
+        "latitude": 34.096717,
+        "longitude": -117.236596,
+        "municipality": "San Bernardino",
+        "closest_quake_distance_km": 115.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "ci41581136",
+            "magnitude": 5.01,
+            "latitude": 33.85717,
+            "longitude": -118.45983,
+            "depth_km": 12.82,
+            "time_ms": 1795887029730,
+            "place": "5 km SW of Manhattan Beach, CA",
+            "distance_km": 115.9,
+            "exposure_contribution": 0.48,
+            "pga_g": 0.004782,
+            "mmi": 2.8
+          }
+        ],
+        "exposure_score": 0.48
+      },
+      {
+        "name": "John Wayne Orange County International Airport",
+        "iata_code": "SNA",
+        "latitude": 33.675063,
+        "longitude": -117.869281,
+        "municipality": "Santa Ana",
+        "closest_quake_distance_km": 58.2,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "ci41581136",
+            "magnitude": 5.01,
+            "latitude": 33.85717,
+            "longitude": -118.45983,
+            "depth_km": 12.82,
+            "time_ms": 1795887029730,
+            "place": "5 km SW of Manhattan Beach, CA",
+            "distance_km": 58.2,
+            "exposure_contribution": 1.24,
+            "pga_g": 0.012418,
+            "mmi": 3.2
+          }
+        ],
+        "exposure_score": 1.24
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us6000ufjc",
+        "magnitude": 5.4,
+        "latitude": 52.7821,
+        "longitude": -166.6302,
+        "depth_km": 17.493,
+        "time_ms": 1796354601690,
+        "place": "121 km S of Unalaska, Alaska",
+        "country_code": "US",
+        "shakemap_available": true
+      },
+      {
+        "id": "aka2026xuzgkh",
+        "magnitude": 5.2,
+        "latitude": 59.243,
+        "longitude": -152.47,
+        "depth_km": 69.7,
+        "time_ms": 1796180245806,
+        "place": "33 km WSW of Nanwalek, Alaska",
+        "country_code": "US",
+        "shakemap_available": true
+      },
+      {
+        "id": "ci41581136",
+        "magnitude": 5.01,
+        "latitude": 33.85717,
+        "longitude": -118.45983,
+        "depth_km": 12.82,
+        "time_ms": 1795887029730,
+        "place": "5 km SW of Manhattan Beach, CA",
+        "country_code": "US",
+        "shakemap_available": true
+      }
+    ],
+    "seismic_hub_risk_score": 17.88
   },
   {
     "country": "",
@@ -726,18 +983,18 @@
           {
             "earthquake_id": "us6000ucqu",
             "magnitude": 5,
-            "latitude": -10.7957,
-            "longitude": -75.9635,
-            "depth_km": 108.134,
-            "time_ms": 1795326718624,
-            "place": "15 km NNE of Carhuamayo, Peru",
-            "distance_km": 185.3,
+            "latitude": -10.8158,
+            "longitude": -75.9789,
+            "depth_km": 118.021,
+            "time_ms": 1795326719601,
+            "place": "12 km NNE of Carhuamayo, Peru",
+            "distance_km": 182.5,
             "exposure_contribution": 0.26,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 2.53
+        "exposure_score": 2.52
       },
       {
         "name": "Captain Renán Elías Olivera International Airport",
@@ -805,11 +1062,11 @@
       {
         "id": "us6000ucqu",
         "magnitude": 5,
-        "latitude": -10.7957,
-        "longitude": -75.9635,
-        "depth_km": 108.134,
-        "time_ms": 1795326718624,
-        "place": "15 km NNE of Carhuamayo, Peru",
+        "latitude": -10.8158,
+        "longitude": -75.9789,
+        "depth_km": 118.021,
+        "time_ms": 1795326719601,
+        "place": "12 km NNE of Carhuamayo, Peru",
         "country_code": "PE",
         "shakemap_available": false
       },
@@ -869,7 +1126,7 @@
         "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 5.89
+    "seismic_hub_risk_score": 5.88
   },
   {
     "country": "",
@@ -1384,11 +1641,11 @@
       {
         "id": "us7000txm8",
         "magnitude": 5.1,
-        "latitude": -6.3292,
-        "longitude": 154.7513,
-        "depth_km": 74.384,
-        "time_ms": 1794418704225,
-        "place": "81 km W of Panguna, Papua New Guinea",
+        "latitude": -6.3394,
+        "longitude": 154.76,
+        "depth_km": 73.743,
+        "time_ms": 1794418704140,
+        "place": "80 km W of Panguna, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
       },
@@ -1534,14 +1791,14 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 3,
-    "avg_magnitude": 5.2,
+    "earthquake_count": 4,
+    "avg_magnitude": 5.28,
     "strongest_earthquake": {
       "magnitude": 5.5,
       "date": "2026-11-15",
-      "depth_km": 10.0,
-      "latitude": 9.7595,
-      "longitude": 126.2
+      "depth_km": 35,
+      "latitude": 9.6799,
+      "longitude": 126.11
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -1634,13 +1891,24 @@
         "shakemap_available": false
       },
       {
+        "id": "us6000ud0r",
+        "magnitude": 5.5,
+        "latitude": 9.6799,
+        "longitude": 126.11,
+        "depth_km": 35,
+        "time_ms": 1794750135042,
+        "place": "8 km S of Union, Philippines",
+        "country_code": "PH",
+        "shakemap_available": true
+      },
+      {
         "id": "us7000tyek",
         "magnitude": 5.5,
-        "latitude": 9.7595,
-        "longitude": 126.2,
-        "depth_km": 9.971,
-        "time_ms": 1794750095701,
-        "place": "9 km E of Union, Philippines",
+        "latitude": 9.8669,
+        "longitude": 126.2599,
+        "depth_km": 35,
+        "time_ms": 1794750099470,
+        "place": "17 km E of Pilar, Philippines",
         "country_code": "PH",
         "shakemap_available": true
       }
@@ -1670,7 +1938,7 @@
       "longitude": -93.598
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 174,
+    "max_felt_reports": 175,
     "tsunami_warning_issued": true,
     "significant_events_count": 1,
     "exposed_airports": [
@@ -1902,11 +2170,11 @@
       {
         "id": "us6000ucrb",
         "magnitude": 5.4,
-        "latitude": 3.0314,
-        "longitude": 126.3861,
-        "depth_km": 43.705,
-        "time_ms": 1795334080056,
-        "place": "224 km NE of Bitung, Indonesia",
+        "latitude": 3.0706,
+        "longitude": 126.4866,
+        "depth_km": 40.977,
+        "time_ms": 1795334079757,
+        "place": "225 km NW of Tobelo, Indonesia",
         "country_code": "ID",
         "shakemap_available": true
       },
@@ -1968,11 +2236,11 @@
       {
         "id": "us7000tyf4",
         "magnitude": 5.1,
-        "latitude": 1.7527,
-        "longitude": 122.1345,
-        "depth_km": 487.384,
-        "time_ms": 1794757274978,
-        "place": "169 km NW of Gorontalo, Indonesia",
+        "latitude": 1.7296,
+        "longitude": 122.1839,
+        "depth_km": 484.486,
+        "time_ms": 1794757274666,
+        "place": "164 km NW of Gorontalo, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
       },
@@ -2226,8 +2494,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 5,
-    "avg_magnitude": 5.36,
+    "earthquake_count": 6,
+    "avg_magnitude": 5.35,
     "strongest_earthquake": {
       "magnitude": 6.4,
       "date": "2026-11-09",
@@ -2266,6 +2534,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000uflx",
+        "magnitude": 5.3,
+        "latitude": -10.5212,
+        "longitude": 164.7775,
+        "depth_km": 10,
+        "time_ms": 1796388444141,
+        "place": "113 km WNW of Lata, Solomon Islands",
+        "country_code": "SB",
+        "shakemap_available": false
+      },
       {
         "id": "us6000udt9",
         "magnitude": 5.1,
@@ -2337,19 +2616,19 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 8,
-    "avg_magnitude": 5.35,
+    "earthquake_count": 9,
+    "avg_magnitude": 5.47,
     "strongest_earthquake": {
-      "magnitude": 6.1,
-      "date": "2026-11-05",
-      "depth_km": 535,
-      "latitude": -21.1407,
-      "longitude": -178.6552
+      "magnitude": 6.4,
+      "date": "2026-12-04",
+      "depth_km": 571,
+      "latitude": -21.8333,
+      "longitude": -179.6413
     },
-    "highest_pager_alert": null,
+    "highest_pager_alert": "green",
     "max_felt_reports": 0,
     "tsunami_warning_issued": false,
-    "significant_events_count": 0,
+    "significant_events_count": 1,
     "exposed_airports": [
       {
         "name": "Fua'amotu International Airport",
@@ -2377,6 +2656,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000ufsm",
+        "magnitude": 6.4,
+        "latitude": -21.8333,
+        "longitude": -179.6413,
+        "depth_km": 571,
+        "time_ms": 1796422557515,
+        "place": "Fiji region",
+        "country_code": "TO",
+        "shakemap_available": true
+      },
       {
         "id": "us6000uf5f",
         "magnitude": 5.1,
