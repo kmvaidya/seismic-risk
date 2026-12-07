@@ -12,14 +12,14 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 12,
-    "avg_magnitude": 5.33,
+    "earthquake_count": 11,
+    "avg_magnitude": 5.26,
     "strongest_earthquake": {
-      "magnitude": 6.1,
-      "date": "2026-11-06",
-      "depth_km": 29,
-      "latitude": 34.979,
-      "longitude": 142.2111
+      "magnitude": 5.7,
+      "date": "2026-11-09",
+      "depth_km": 24.3,
+      "latitude": 36.3,
+      "longitude": 141.6462
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -72,22 +72,9 @@
             "exposure_contribution": 0.38,
             "pga_g": null,
             "mmi": null
-          },
-          {
-            "earthquake_id": "us7000twg9",
-            "magnitude": 6.1,
-            "latitude": 34.979,
-            "longitude": 142.2111,
-            "depth_km": 29,
-            "time_ms": 1793961568051,
-            "place": "150 km SE of Hasaki, Japan",
-            "distance_km": 187.1,
-            "exposure_contribution": 1.17,
-            "pga_g": null,
-            "mmi": null
           }
         ],
-        "exposure_score": 4.33
+        "exposure_score": 3.16
       },
       {
         "name": "Ibaraki Airport",
@@ -647,20 +634,9 @@
         "place": "77 km NE of Hasaki, Japan",
         "country_code": "JP",
         "shakemap_available": true
-      },
-      {
-        "id": "us7000twg9",
-        "magnitude": 6.1,
-        "latitude": 34.979,
-        "longitude": 142.2111,
-        "depth_km": 29,
-        "time_ms": 1793961568051,
-        "place": "150 km SE of Hasaki, Japan",
-        "country_code": "JP",
-        "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 30.97
+    "seismic_hub_risk_score": 29.8
   },
   {
     "country": "",
@@ -685,7 +661,7 @@
       "longitude": -166.6302
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 29118,
+    "max_felt_reports": 29123,
     "tsunami_warning_issued": true,
     "significant_events_count": 2,
     "exposed_airports": [
@@ -938,11 +914,11 @@
       "magnitude": 6.7,
       "date": "2026-11-21",
       "depth_km": 125,
-      "latitude": -10.8889,
-      "longitude": -75.966
+      "latitude": -10.8924,
+      "longitude": -75.9648
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 150,
+    "max_felt_reports": 151,
     "tsunami_warning_issued": true,
     "significant_events_count": 1,
     "exposed_airports": [
@@ -970,12 +946,12 @@
           {
             "earthquake_id": "us6000ucfm",
             "magnitude": 6.7,
-            "latitude": -10.8889,
-            "longitude": -75.966,
+            "latitude": -10.8924,
+            "longitude": -75.9648,
             "depth_km": 125,
-            "time_ms": 1795219761810,
+            "time_ms": 1795219761812,
             "place": "7 km ENE of Carhuamayo, Peru",
-            "distance_km": 177.6,
+            "distance_km": 177.4,
             "exposure_contribution": 1.82,
             "pga_g": null,
             "mmi": null
@@ -1033,18 +1009,18 @@
           {
             "earthquake_id": "us7000tyy8",
             "magnitude": 5.9,
-            "latitude": -15.1438,
-            "longitude": -75.9238,
-            "depth_km": 21.895,
-            "time_ms": 1794982062780,
-            "place": "85 km WNW of San Juan, Peru",
-            "distance_km": 158.8,
-            "exposure_contribution": 1.24,
+            "latitude": -15.1217,
+            "longitude": -75.9582,
+            "depth_km": 13,
+            "time_ms": 1794982061331,
+            "place": "89 km WNW of San Juan, Peru",
+            "distance_km": 155.7,
+            "exposure_contribution": 1.29,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 3.43
+        "exposure_score": 3.49
       }
     ],
     "earthquakes": [
@@ -1073,10 +1049,10 @@
       {
         "id": "us6000ucfm",
         "magnitude": 6.7,
-        "latitude": -10.8889,
-        "longitude": -75.966,
+        "latitude": -10.8924,
+        "longitude": -75.9648,
         "depth_km": 125,
-        "time_ms": 1795219761810,
+        "time_ms": 1795219761812,
         "place": "7 km ENE of Carhuamayo, Peru",
         "country_code": "PE",
         "shakemap_available": true
@@ -1084,11 +1060,11 @@
       {
         "id": "us7000tyy8",
         "magnitude": 5.9,
-        "latitude": -15.1438,
-        "longitude": -75.9238,
-        "depth_km": 21.895,
-        "time_ms": 1794982062780,
-        "place": "85 km WNW of San Juan, Peru",
+        "latitude": -15.1217,
+        "longitude": -75.9582,
+        "depth_km": 13,
+        "time_ms": 1794982061331,
+        "place": "89 km WNW of San Juan, Peru",
         "country_code": "PE",
         "shakemap_available": true
       },
@@ -1126,7 +1102,7 @@
         "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 5.95
+    "seismic_hub_risk_score": 6.01
   },
   {
     "country": "",
@@ -1792,7 +1768,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 4,
-    "avg_magnitude": 5.28,
+    "avg_magnitude": 5.3,
     "strongest_earthquake": {
       "magnitude": 5.5,
       "date": "2026-11-15",
@@ -1811,23 +1787,23 @@
         "latitude": 7.12552,
         "longitude": 125.646004,
         "municipality": "Davao",
-        "closest_quake_distance_km": 190.9,
+        "closest_quake_distance_km": 193.8,
         "nearby_quakes": [
           {
             "earthquake_id": "us6000uc96",
-            "magnitude": 5.1,
-            "latitude": 5.4441,
-            "longitude": 125.2986,
-            "depth_km": 73.392,
-            "time_ms": 1795180144057,
-            "place": "15 km SSW of Balangonan, Philippines",
-            "distance_km": 190.9,
-            "exposure_contribution": 0.32,
+            "magnitude": 5.2,
+            "latitude": 5.4146,
+            "longitude": 125.3096,
+            "depth_km": 83.124,
+            "time_ms": 1795180144811,
+            "place": "17 km W of Sarangani, Philippines",
+            "distance_km": 193.8,
+            "exposure_contribution": 0.34,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 0.32
+        "exposure_score": 0.34
       },
       {
         "name": "General Santos International Airport",
@@ -1835,18 +1811,18 @@
         "latitude": 6.057208,
         "longitude": 125.096243,
         "municipality": "General Santos",
-        "closest_quake_distance_km": 71.8,
+        "closest_quake_distance_km": 75.3,
         "nearby_quakes": [
           {
             "earthquake_id": "us6000uc96",
-            "magnitude": 5.1,
-            "latitude": 5.4441,
-            "longitude": 125.2986,
-            "depth_km": 73.392,
-            "time_ms": 1795180144057,
-            "place": "15 km SSW of Balangonan, Philippines",
-            "distance_km": 71.8,
-            "exposure_contribution": 0.99,
+            "magnitude": 5.2,
+            "latitude": 5.4146,
+            "longitude": 125.3096,
+            "depth_km": 83.124,
+            "time_ms": 1795180144811,
+            "place": "17 km W of Sarangani, Philippines",
+            "distance_km": 75.3,
+            "exposure_contribution": 0.98,
             "pga_g": null,
             "mmi": null
           },
@@ -1864,18 +1840,18 @@
             "mmi": null
           }
         ],
-        "exposure_score": 1.5
+        "exposure_score": 1.48
       }
     ],
     "earthquakes": [
       {
         "id": "us6000uc96",
-        "magnitude": 5.1,
-        "latitude": 5.4441,
-        "longitude": 125.2986,
-        "depth_km": 73.392,
-        "time_ms": 1795180144057,
-        "place": "15 km SSW of Balangonan, Philippines",
+        "magnitude": 5.2,
+        "latitude": 5.4146,
+        "longitude": 125.3096,
+        "depth_km": 83.124,
+        "time_ms": 1795180144811,
+        "place": "17 km W of Sarangani, Philippines",
         "country_code": "PH",
         "shakemap_available": false
       },
@@ -2017,8 +1993,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 23,
-    "avg_magnitude": 5.28,
+    "earthquake_count": 25,
+    "avg_magnitude": 5.29,
     "strongest_earthquake": {
       "magnitude": 6.6,
       "date": "2026-11-16",
@@ -2031,6 +2007,30 @@
     "tsunami_warning_issued": false,
     "significant_events_count": 1,
     "exposed_airports": [
+      {
+        "name": "Juanda International Airport",
+        "iata_code": "SUB",
+        "latitude": -7.37983,
+        "longitude": 112.787003,
+        "municipality": "Surabaya",
+        "closest_quake_distance_km": 143.2,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ug1q",
+            "magnitude": 5.6,
+            "latitude": -6.1264,
+            "longitude": 113.084,
+            "depth_km": 588.668,
+            "time_ms": 1796536999431,
+            "place": "108 km NNE of Bangkalan, Indonesia",
+            "distance_km": 143.2,
+            "exposure_contribution": 0.05,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.05
+      },
       {
         "name": "Minangkabau International Airport",
         "iata_code": "PDG",
@@ -2057,6 +2057,28 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000ug4r",
+        "magnitude": 5.2,
+        "latitude": -10.3308,
+        "longitude": 122.7149,
+        "depth_km": 55.58,
+        "time_ms": 1796578437347,
+        "place": "57 km NW of Baa, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ug1q",
+        "magnitude": 5.6,
+        "latitude": -6.1264,
+        "longitude": 113.084,
+        "depth_km": 588.668,
+        "time_ms": 1796536999431,
+        "place": "108 km NNE of Bangkalan, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": true
+      },
       {
         "id": "us6000ufaj",
         "magnitude": 5.3,
@@ -2311,7 +2333,7 @@
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 0.7
+    "seismic_hub_risk_score": 0.75
   },
   {
     "country": "",
@@ -2494,8 +2516,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 6,
-    "avg_magnitude": 5.35,
+    "earthquake_count": 7,
+    "avg_magnitude": 5.39,
     "strongest_earthquake": {
       "magnitude": 6.4,
       "date": "2026-11-09",
@@ -2534,6 +2556,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000ug3j",
+        "magnitude": 5.6,
+        "latitude": -9.8918,
+        "longitude": 154.1799,
+        "depth_km": 10,
+        "time_ms": 1796559693670,
+        "place": "D'Entrecasteaux Islands region",
+        "country_code": "SB",
+        "shakemap_available": true
+      },
       {
         "id": "us6000uflx",
         "magnitude": 5.3,
