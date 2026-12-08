@@ -12,8 +12,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 11,
-    "avg_magnitude": 5.26,
+    "earthquake_count": 9,
+    "avg_magnitude": 5.21,
     "strongest_earthquake": {
       "magnitude": 5.7,
       "date": "2026-11-09",
@@ -32,21 +32,8 @@
         "latitude": 35.76858,
         "longitude": 140.388714,
         "municipality": "Narita",
-        "closest_quake_distance_km": 107.9,
+        "closest_quake_distance_km": 127.6,
         "nearby_quakes": [
-          {
-            "earthquake_id": "us7000twrq",
-            "magnitude": 5.5,
-            "latitude": 36.2184,
-            "longitude": 141.4515,
-            "depth_km": 28,
-            "time_ms": 1794049662734,
-            "place": "77 km NE of Hasaki, Japan",
-            "distance_km": 107.9,
-            "exposure_contribution": 1.39,
-            "pga_g": null,
-            "mmi": null
-          },
           {
             "earthquake_id": "us7000tx1f",
             "magnitude": 5.7,
@@ -74,7 +61,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 3.16
+        "exposure_score": 1.77
       },
       {
         "name": "Ibaraki Airport",
@@ -82,21 +69,8 @@
         "latitude": 36.181456,
         "longitude": 140.414434,
         "municipality": "Omitama",
-        "closest_quake_distance_km": 93.1,
+        "closest_quake_distance_km": 111.3,
         "nearby_quakes": [
-          {
-            "earthquake_id": "us7000twrq",
-            "magnitude": 5.5,
-            "latitude": 36.2184,
-            "longitude": 141.4515,
-            "depth_km": 28,
-            "time_ms": 1794049662734,
-            "place": "77 km NE of Hasaki, Japan",
-            "distance_km": 93.1,
-            "exposure_contribution": 1.71,
-            "pga_g": null,
-            "mmi": null
-          },
           {
             "earthquake_id": "us7000tx1f",
             "magnitude": 5.7,
@@ -111,7 +85,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 3.4
+        "exposure_score": 1.7
       },
       {
         "name": "Fukuoka Airport",
@@ -282,113 +256,28 @@
         "exposure_score": 1.65
       },
       {
-        "name": "Chubu Centrair International Airport",
-        "iata_code": "NGO",
-        "latitude": 34.858398,
-        "longitude": 136.804993,
-        "municipality": "Tokoname",
-        "closest_quake_distance_km": 73.6,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000twt0",
-            "magnitude": 5.5,
-            "latitude": 34.902,
-            "longitude": 137.6103,
-            "depth_km": 42.904,
-            "time_ms": 1794067475901,
-            "place": "10 km E of Shinshiro, Japan",
-            "distance_km": 73.6,
-            "exposure_contribution": 2.07,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 2.07
-      },
-      {
         "name": "Komatsu Airport / JASDF Komatsu Air Base",
         "iata_code": "KMQ",
         "latitude": 36.393407,
         "longitude": 136.406895,
         "municipality": "Kanazawa",
-        "closest_quake_distance_km": 112.3,
+        "closest_quake_distance_km": 112.6,
         "nearby_quakes": [
           {
             "earthquake_id": "us7000tyhr",
             "magnitude": 5.4,
-            "latitude": 37.3664,
-            "longitude": 136.7444,
-            "depth_km": 273.644,
-            "time_ms": 1794803051718,
-            "place": "20 km NW of Anamizu, Japan",
-            "distance_km": 112.3,
+            "latitude": 37.3776,
+            "longitude": 136.705,
+            "depth_km": 274.425,
+            "time_ms": 1794803051942,
+            "place": "23 km NW of Anamizu, Japan",
+            "distance_km": 112.6,
             "exposure_contribution": 0.22,
             "pga_g": null,
             "mmi": null
-          },
-          {
-            "earthquake_id": "us7000twt0",
-            "magnitude": 5.5,
-            "latitude": 34.902,
-            "longitude": 137.6103,
-            "depth_km": 42.904,
-            "time_ms": 1794067475901,
-            "place": "10 km E of Shinshiro, Japan",
-            "distance_km": 198.3,
-            "exposure_contribution": 0.52,
-            "pga_g": null,
-            "mmi": null
           }
         ],
-        "exposure_score": 0.74
-      },
-      {
-        "name": "Mount Fuji Shizuoka Airport",
-        "iata_code": "FSZ",
-        "latitude": 34.795022,
-        "longitude": 138.190976,
-        "municipality": "Makinohara / Shimada",
-        "closest_quake_distance_km": 54.3,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000twt0",
-            "magnitude": 5.5,
-            "latitude": 34.902,
-            "longitude": 137.6103,
-            "depth_km": 42.904,
-            "time_ms": 1794067475901,
-            "place": "10 km E of Shinshiro, Japan",
-            "distance_km": 54.3,
-            "exposure_contribution": 2.78,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 2.78
-      },
-      {
-        "name": "Osaka Itami International Airport",
-        "iata_code": "ITM",
-        "latitude": 34.780853,
-        "longitude": 135.440829,
-        "municipality": "Osaka",
-        "closest_quake_distance_km": 198.4,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000twt0",
-            "magnitude": 5.5,
-            "latitude": 34.902,
-            "longitude": 137.6103,
-            "depth_km": 42.904,
-            "time_ms": 1794067475901,
-            "place": "10 km E of Shinshiro, Japan",
-            "distance_km": 198.4,
-            "exposure_contribution": 0.52,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.52
+        "exposure_score": 0.22
       },
       {
         "name": "Niigata Airport",
@@ -436,19 +325,6 @@
             "mmi": null
           },
           {
-            "earthquake_id": "us7000twrq",
-            "magnitude": 5.5,
-            "latitude": 36.2184,
-            "longitude": 141.4515,
-            "depth_km": 28,
-            "time_ms": 1794049662734,
-            "place": "77 km NE of Hasaki, Japan",
-            "distance_km": 167.4,
-            "exposure_contribution": 0.71,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
             "earthquake_id": "us7000tx1f",
             "magnitude": 5.7,
             "latitude": 36.3,
@@ -462,7 +338,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 1.91
+        "exposure_score": 1.2
       },
       {
         "name": "Naha International Airport",
@@ -583,11 +459,11 @@
       {
         "id": "us7000tyhr",
         "magnitude": 5.4,
-        "latitude": 37.3664,
-        "longitude": 136.7444,
-        "depth_km": 273.644,
-        "time_ms": 1794803051718,
-        "place": "20 km NW of Anamizu, Japan",
+        "latitude": 37.3776,
+        "longitude": 136.705,
+        "depth_km": 274.425,
+        "time_ms": 1794803051942,
+        "place": "23 km NW of Anamizu, Japan",
         "country_code": "JP",
         "shakemap_available": true
       },
@@ -612,31 +488,9 @@
         "place": "95 km ESE of Takahagi, Japan",
         "country_code": "JP",
         "shakemap_available": true
-      },
-      {
-        "id": "us7000twt0",
-        "magnitude": 5.5,
-        "latitude": 34.902,
-        "longitude": 137.6103,
-        "depth_km": 42.904,
-        "time_ms": 1794067475901,
-        "place": "10 km E of Shinshiro, Japan",
-        "country_code": "JP",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000twrq",
-        "magnitude": 5.5,
-        "latitude": 36.2184,
-        "longitude": 141.4515,
-        "depth_km": 28,
-        "time_ms": 1794049662734,
-        "place": "77 km NE of Hasaki, Japan",
-        "country_code": "JP",
-        "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 29.8
+    "seismic_hub_risk_score": 20.11
   },
   {
     "country": "",
@@ -661,7 +515,7 @@
       "longitude": -166.6302
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 29123,
+    "max_felt_reports": 29132,
     "tsunami_warning_issued": true,
     "significant_events_count": 2,
     "exposed_airports": [
@@ -1690,12 +1544,12 @@
           {
             "earthquake_id": "us7000tz1a",
             "magnitude": 5.3,
-            "latitude": 12.0918,
-            "longitude": 143.9927,
+            "latitude": 12.121,
+            "longitude": 143.9584,
             "depth_km": 10,
-            "time_ms": 1795018011220,
-            "place": "149 km SSW of Merizo Village, Guam",
-            "distance_km": 177.8,
+            "time_ms": 1795018011066,
+            "place": "148 km SSW of Merizo Village, Guam",
+            "distance_km": 176.9,
             "exposure_contribution": 0.52,
             "pga_g": null,
             "mmi": null
@@ -1714,7 +1568,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 2.19
+        "exposure_score": 2.2
       }
     ],
     "earthquakes": [
@@ -1732,11 +1586,11 @@
       {
         "id": "us7000tz1a",
         "magnitude": 5.3,
-        "latitude": 12.0918,
-        "longitude": 143.9927,
+        "latitude": 12.121,
+        "longitude": 143.9584,
         "depth_km": 10,
-        "time_ms": 1795018011220,
-        "place": "149 km SSW of Merizo Village, Guam",
+        "time_ms": 1795018011066,
+        "place": "148 km SSW of Merizo Village, Guam",
         "country_code": "GU",
         "shakemap_available": false
       },
@@ -1752,7 +1606,7 @@
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 2.19
+    "seismic_hub_risk_score": 2.2
   },
   {
     "country": "",
@@ -2247,11 +2101,11 @@
       {
         "id": "us7000tyg6",
         "magnitude": 5,
-        "latitude": -5.9449,
-        "longitude": 128.7523,
-        "depth_km": 305.989,
-        "time_ms": 1794775916298,
-        "place": "256 km SSE of Ambon, Indonesia",
+        "latitude": -5.9198,
+        "longitude": 128.7226,
+        "depth_km": 318.061,
+        "time_ms": 1794775917544,
+        "place": "253 km SSE of Ambon, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
       },
@@ -2354,8 +2208,8 @@
       "magnitude": 6.5,
       "date": "2026-11-23",
       "depth_km": 598,
-      "latitude": -13.5846,
-      "longitude": 172.2672
+      "latitude": -13.6656,
+      "longitude": 172.2494
     },
     "highest_pager_alert": "green",
     "max_felt_reports": 0,
@@ -2459,10 +2313,10 @@
       {
         "id": "us6000ucvm",
         "magnitude": 6.5,
-        "latitude": -13.5846,
-        "longitude": 172.2672,
+        "latitude": -13.6656,
+        "longitude": 172.2494,
         "depth_km": 598,
-        "time_ms": 1795401658052,
+        "time_ms": 1795401658268,
         "place": "Vanuatu region",
         "country_code": "VU",
         "shakemap_available": true
@@ -2592,11 +2446,11 @@
       {
         "id": "us7000tyq5",
         "magnitude": 5,
-        "latitude": -11.5293,
-        "longitude": 162.5497,
+        "latitude": -11.5221,
+        "longitude": 162.4945,
         "depth_km": 10,
-        "time_ms": 1794880817654,
-        "place": "137 km SSE of Kirakira, Solomon Islands",
+        "time_ms": 1794880817562,
+        "place": "133 km SSE of Kirakira, Solomon Islands",
         "country_code": "SB",
         "shakemap_available": false
       },
@@ -2649,8 +2503,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 8,
-    "avg_magnitude": 5.39,
+    "earthquake_count": 7,
+    "avg_magnitude": 5.43,
     "strongest_earthquake": {
       "magnitude": 6.4,
       "date": "2026-12-04",
@@ -2765,17 +2619,6 @@
         "place": "Kermadec Islands, New Zealand",
         "country_code": "TO",
         "shakemap_available": true
-      },
-      {
-        "id": "us7000twus",
-        "magnitude": 5.1,
-        "latitude": -15.7005,
-        "longitude": -172.9997,
-        "depth_km": 10,
-        "time_ms": 1794094029335,
-        "place": "89 km ENE of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 0.43
