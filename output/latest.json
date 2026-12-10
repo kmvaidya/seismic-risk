@@ -1,499 +1,6 @@
 [
   {
     "country": "",
-    "iso_alpha2": "JP",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 9,
-    "avg_magnitude": 5.21,
-    "strongest_earthquake": {
-      "magnitude": 5.7,
-      "date": "2026-11-09",
-      "depth_km": 24.3,
-      "latitude": 36.3,
-      "longitude": 141.6462
-    },
-    "highest_pager_alert": null,
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 0,
-    "exposed_airports": [
-      {
-        "name": "Narita International Airport",
-        "iata_code": "NRT",
-        "latitude": 35.76858,
-        "longitude": 140.388714,
-        "municipality": "Narita",
-        "closest_quake_distance_km": 127.6,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tx1f",
-            "magnitude": 5.7,
-            "latitude": 36.3,
-            "longitude": 141.6462,
-            "depth_km": 24.328,
-            "time_ms": 1794199973022,
-            "place": "95 km ESE of Takahagi, Japan",
-            "distance_km": 127.6,
-            "exposure_contribution": 1.38,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000ucky",
-            "magnitude": 5.1,
-            "latitude": 34.1053,
-            "longitude": 140.2973,
-            "depth_km": 10,
-            "time_ms": 1795255745846,
-            "place": "105 km SSE of Tateyama, Japan",
-            "distance_km": 185.1,
-            "exposure_contribution": 0.38,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.77
-      },
-      {
-        "name": "Ibaraki Airport",
-        "iata_code": "IBR",
-        "latitude": 36.181456,
-        "longitude": 140.414434,
-        "municipality": "Omitama",
-        "closest_quake_distance_km": 111.3,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tx1f",
-            "magnitude": 5.7,
-            "latitude": 36.3,
-            "longitude": 141.6462,
-            "depth_km": 24.328,
-            "time_ms": 1794199973022,
-            "place": "95 km ESE of Takahagi, Japan",
-            "distance_km": 111.3,
-            "exposure_contribution": 1.7,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.7
-      },
-      {
-        "name": "Fukuoka Airport",
-        "iata_code": "FUK",
-        "latitude": 33.585899,
-        "longitude": 130.451004,
-        "municipality": "Fukuoka",
-        "closest_quake_distance_km": 143.2,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tz1n",
-            "magnitude": 5.3,
-            "latitude": 32.2985,
-            "longitude": 130.4377,
-            "depth_km": 10,
-            "time_ms": 1795022543486,
-            "place": "7 km NNW of Tsunagi, Japan",
-            "distance_km": 143.2,
-            "exposure_contribution": 0.74,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.74
-      },
-      {
-        "name": "Kagoshima Airport",
-        "iata_code": "KOJ",
-        "latitude": 31.8034,
-        "longitude": 130.718994,
-        "municipality": "Kagoshima",
-        "closest_quake_distance_km": 61.1,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tz1n",
-            "magnitude": 5.3,
-            "latitude": 32.2985,
-            "longitude": 130.4377,
-            "depth_km": 10,
-            "time_ms": 1795022543486,
-            "place": "7 km NNW of Tsunagi, Japan",
-            "distance_km": 61.1,
-            "exposure_contribution": 2.58,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 2.58
-      },
-      {
-        "name": "Miyazaki Airport",
-        "iata_code": "KMI",
-        "latitude": 31.877199,
-        "longitude": 131.449005,
-        "municipality": "Miyazaki",
-        "closest_quake_distance_km": 106.2,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tz1n",
-            "magnitude": 5.3,
-            "latitude": 32.2985,
-            "longitude": 130.4377,
-            "depth_km": 10,
-            "time_ms": 1795022543486,
-            "place": "7 km NNW of Tsunagi, Japan",
-            "distance_km": 106.2,
-            "exposure_contribution": 1.18,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.18
-      },
-      {
-        "name": "Kitakyushu Airport",
-        "iata_code": "KKJ",
-        "latitude": 33.845901,
-        "longitude": 131.035004,
-        "municipality": "Kitakyushu",
-        "closest_quake_distance_km": 180.8,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tz1n",
-            "magnitude": 5.3,
-            "latitude": 32.2985,
-            "longitude": 130.4377,
-            "depth_km": 10,
-            "time_ms": 1795022543486,
-            "place": "7 km NNW of Tsunagi, Japan",
-            "distance_km": 180.8,
-            "exposure_contribution": 0.5,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.5
-      },
-      {
-        "name": "Kyushu Saga International Airport",
-        "iata_code": "HSG",
-        "latitude": 33.1497,
-        "longitude": 130.302002,
-        "municipality": "Saga",
-        "closest_quake_distance_km": 95.5,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tz1n",
-            "magnitude": 5.3,
-            "latitude": 32.2985,
-            "longitude": 130.4377,
-            "depth_km": 10,
-            "time_ms": 1795022543486,
-            "place": "7 km NNW of Tsunagi, Japan",
-            "distance_km": 95.5,
-            "exposure_contribution": 1.38,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.38
-      },
-      {
-        "name": "Kumamoto Airport",
-        "iata_code": "KMJ",
-        "latitude": 32.837299,
-        "longitude": 130.854996,
-        "municipality": "Kumamoto",
-        "closest_quake_distance_km": 71.5,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tz1n",
-            "magnitude": 5.3,
-            "latitude": 32.2985,
-            "longitude": 130.4377,
-            "depth_km": 10,
-            "time_ms": 1795022543486,
-            "place": "7 km NNW of Tsunagi, Japan",
-            "distance_km": 71.5,
-            "exposure_contribution": 2.08,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 2.08
-      },
-      {
-        "name": "Nagasaki Airport",
-        "iata_code": "NGS",
-        "latitude": 32.916901,
-        "longitude": 129.914001,
-        "municipality": "Nagasaki",
-        "closest_quake_distance_km": 84.5,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tz1n",
-            "magnitude": 5.3,
-            "latitude": 32.2985,
-            "longitude": 130.4377,
-            "depth_km": 10,
-            "time_ms": 1795022543486,
-            "place": "7 km NNW of Tsunagi, Japan",
-            "distance_km": 84.5,
-            "exposure_contribution": 1.65,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.65
-      },
-      {
-        "name": "Komatsu Airport / JASDF Komatsu Air Base",
-        "iata_code": "KMQ",
-        "latitude": 36.393407,
-        "longitude": 136.406895,
-        "municipality": "Kanazawa",
-        "closest_quake_distance_km": 112.6,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tyhr",
-            "magnitude": 5.4,
-            "latitude": 37.3776,
-            "longitude": 136.705,
-            "depth_km": 274.425,
-            "time_ms": 1794803051942,
-            "place": "23 km NW of Anamizu, Japan",
-            "distance_km": 112.6,
-            "exposure_contribution": 0.22,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.22
-      },
-      {
-        "name": "Niigata Airport",
-        "iata_code": "KIJ",
-        "latitude": 37.954166,
-        "longitude": 139.112189,
-        "municipality": "Niigata",
-        "closest_quake_distance_km": 137.6,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tyyw",
-            "magnitude": 5.2,
-            "latitude": 38.7192,
-            "longitude": 137.8725,
-            "depth_km": 10,
-            "time_ms": 1794994620617,
-            "place": "86 km NW of Ryōtsu-minato, Japan",
-            "distance_km": 137.6,
-            "exposure_contribution": 0.71,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.71
-      },
-      {
-        "name": "Tokyo Haneda International Airport",
-        "iata_code": "HND",
-        "latitude": 35.549678,
-        "longitude": 139.786958,
-        "municipality": "Tokyo",
-        "closest_quake_distance_km": 167.2,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ucky",
-            "magnitude": 5.1,
-            "latitude": 34.1053,
-            "longitude": 140.2973,
-            "depth_km": 10,
-            "time_ms": 1795255745846,
-            "place": "105 km SSE of Tateyama, Japan",
-            "distance_km": 167.2,
-            "exposure_contribution": 0.46,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us7000tx1f",
-            "magnitude": 5.7,
-            "latitude": 36.3,
-            "longitude": 141.6462,
-            "depth_km": 24.328,
-            "time_ms": 1794199973022,
-            "place": "95 km ESE of Takahagi, Japan",
-            "distance_km": 187.0,
-            "exposure_contribution": 0.74,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.2
-      },
-      {
-        "name": "Naha International Airport",
-        "iata_code": "OKA",
-        "latitude": 26.192437,
-        "longitude": 127.639804,
-        "municipality": "Naha",
-        "closest_quake_distance_km": 33.7,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ue97",
-            "magnitude": 5,
-            "latitude": 26.3381,
-            "longitude": 127.3433,
-            "depth_km": 38.294,
-            "time_ms": 1795925831625,
-            "place": "36 km WNW of Naha, Japan",
-            "distance_km": 33.7,
-            "exposure_contribution": 2.37,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 2.37
-      },
-      {
-        "name": "Kadena Air Base",
-        "iata_code": "DNA",
-        "latitude": 26.351667,
-        "longitude": 127.769444,
-        "municipality": "Okinawa",
-        "closest_quake_distance_km": 42.5,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ue97",
-            "magnitude": 5,
-            "latitude": 26.3381,
-            "longitude": 127.3433,
-            "depth_km": 38.294,
-            "time_ms": 1795925831625,
-            "place": "36 km WNW of Naha, Japan",
-            "distance_km": 42.5,
-            "exposure_contribution": 2.03,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 2.03
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us6000uf0v",
-        "magnitude": 5.1,
-        "latitude": 45.3331,
-        "longitude": 150.7488,
-        "depth_km": 35,
-        "time_ms": 1796205701758,
-        "place": "225 km E of Kuril’sk, Russia",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ue97",
-        "magnitude": 5,
-        "latitude": 26.3381,
-        "longitude": 127.3433,
-        "depth_km": 38.294,
-        "time_ms": 1795925831625,
-        "place": "36 km WNW of Naha, Japan",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000udry",
-        "magnitude": 5.1,
-        "latitude": 28.3661,
-        "longitude": 141.2639,
-        "depth_km": 84.59,
-        "time_ms": 1795721588628,
-        "place": "Bonin Islands, Japan region",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ucky",
-        "magnitude": 5.1,
-        "latitude": 34.1053,
-        "longitude": 140.2973,
-        "depth_km": 10,
-        "time_ms": 1795255745846,
-        "place": "105 km SSE of Tateyama, Japan",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tz1n",
-        "magnitude": 5.3,
-        "latitude": 32.2985,
-        "longitude": 130.4377,
-        "depth_km": 10,
-        "time_ms": 1795022543486,
-        "place": "7 km NNW of Tsunagi, Japan",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tyyw",
-        "magnitude": 5.2,
-        "latitude": 38.7192,
-        "longitude": 137.8725,
-        "depth_km": 10,
-        "time_ms": 1794994620617,
-        "place": "86 km NW of Ryōtsu-minato, Japan",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tyhr",
-        "magnitude": 5.4,
-        "latitude": 37.3776,
-        "longitude": 136.705,
-        "depth_km": 274.425,
-        "time_ms": 1794803051942,
-        "place": "23 km NW of Anamizu, Japan",
-        "country_code": "JP",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000txgv",
-        "magnitude": 5,
-        "latitude": 44.2773,
-        "longitude": 149.4757,
-        "depth_km": 10,
-        "time_ms": 1794374784510,
-        "place": "164 km SE of Kuril’sk, Russia",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tx1f",
-        "magnitude": 5.7,
-        "latitude": 36.3,
-        "longitude": 141.6462,
-        "depth_km": 24.328,
-        "time_ms": 1794199973022,
-        "place": "95 km ESE of Takahagi, Japan",
-        "country_code": "JP",
-        "shakemap_available": true
-      }
-    ],
-    "seismic_hub_risk_score": 20.11
-  },
-  {
-    "country": "",
     "iso_alpha2": "US",
     "iso_alpha3": "",
     "capital": "",
@@ -515,7 +22,7 @@
       "longitude": -166.6302
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 29139,
+    "max_felt_reports": 29141,
     "tsunami_warning_issued": true,
     "significant_events_count": 2,
     "exposed_airports": [
@@ -751,6 +258,438 @@
   },
   {
     "country": "",
+    "iso_alpha2": "JP",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 8,
+    "avg_magnitude": 5.16,
+    "strongest_earthquake": {
+      "magnitude": 5.4,
+      "date": "2026-11-16",
+      "depth_km": 274.4,
+      "latitude": 37.3776,
+      "longitude": 136.705
+    },
+    "highest_pager_alert": null,
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 0,
+    "exposed_airports": [
+      {
+        "name": "Narita International Airport",
+        "iata_code": "NRT",
+        "latitude": 35.76858,
+        "longitude": 140.388714,
+        "municipality": "Narita",
+        "closest_quake_distance_km": 185.1,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ucky",
+            "magnitude": 5.1,
+            "latitude": 34.1053,
+            "longitude": 140.2973,
+            "depth_km": 10,
+            "time_ms": 1795255745846,
+            "place": "105 km SSE of Tateyama, Japan",
+            "distance_km": 185.1,
+            "exposure_contribution": 0.38,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.38
+      },
+      {
+        "name": "Fukuoka Airport",
+        "iata_code": "FUK",
+        "latitude": 33.585899,
+        "longitude": 130.451004,
+        "municipality": "Fukuoka",
+        "closest_quake_distance_km": 142.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000tz1n",
+            "magnitude": 5.3,
+            "latitude": 32.302,
+            "longitude": 130.46,
+            "depth_km": 10,
+            "time_ms": 1795022543507,
+            "place": "7 km NNW of Tsunagi, Japan",
+            "distance_km": 142.8,
+            "exposure_contribution": 0.75,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.75
+      },
+      {
+        "name": "Kagoshima Airport",
+        "iata_code": "KOJ",
+        "latitude": 31.8034,
+        "longitude": 130.718994,
+        "municipality": "Kagoshima",
+        "closest_quake_distance_km": 60.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000tz1n",
+            "magnitude": 5.3,
+            "latitude": 32.302,
+            "longitude": 130.46,
+            "depth_km": 10,
+            "time_ms": 1795022543507,
+            "place": "7 km NNW of Tsunagi, Japan",
+            "distance_km": 60.6,
+            "exposure_contribution": 2.61,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 2.61
+      },
+      {
+        "name": "Miyazaki Airport",
+        "iata_code": "KMI",
+        "latitude": 31.877199,
+        "longitude": 131.449005,
+        "municipality": "Miyazaki",
+        "closest_quake_distance_km": 104.5,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000tz1n",
+            "magnitude": 5.3,
+            "latitude": 32.302,
+            "longitude": 130.46,
+            "depth_km": 10,
+            "time_ms": 1795022543507,
+            "place": "7 km NNW of Tsunagi, Japan",
+            "distance_km": 104.5,
+            "exposure_contribution": 1.21,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 1.21
+      },
+      {
+        "name": "Kitakyushu Airport",
+        "iata_code": "KKJ",
+        "latitude": 33.845901,
+        "longitude": 131.035004,
+        "municipality": "Kitakyushu",
+        "closest_quake_distance_km": 179.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000tz1n",
+            "magnitude": 5.3,
+            "latitude": 32.302,
+            "longitude": 130.46,
+            "depth_km": 10,
+            "time_ms": 1795022543507,
+            "place": "7 km NNW of Tsunagi, Japan",
+            "distance_km": 179.8,
+            "exposure_contribution": 0.51,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.51
+      },
+      {
+        "name": "Kyushu Saga International Airport",
+        "iata_code": "HSG",
+        "latitude": 33.1497,
+        "longitude": 130.302002,
+        "municipality": "Saga",
+        "closest_quake_distance_km": 95.4,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000tz1n",
+            "magnitude": 5.3,
+            "latitude": 32.302,
+            "longitude": 130.46,
+            "depth_km": 10,
+            "time_ms": 1795022543507,
+            "place": "7 km NNW of Tsunagi, Japan",
+            "distance_km": 95.4,
+            "exposure_contribution": 1.38,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 1.38
+      },
+      {
+        "name": "Kumamoto Airport",
+        "iata_code": "KMJ",
+        "latitude": 32.837299,
+        "longitude": 130.854996,
+        "municipality": "Kumamoto",
+        "closest_quake_distance_km": 70.1,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000tz1n",
+            "magnitude": 5.3,
+            "latitude": 32.302,
+            "longitude": 130.46,
+            "depth_km": 10,
+            "time_ms": 1795022543507,
+            "place": "7 km NNW of Tsunagi, Japan",
+            "distance_km": 70.1,
+            "exposure_contribution": 2.14,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 2.14
+      },
+      {
+        "name": "Nagasaki Airport",
+        "iata_code": "NGS",
+        "latitude": 32.916901,
+        "longitude": 129.914001,
+        "municipality": "Nagasaki",
+        "closest_quake_distance_km": 85.4,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000tz1n",
+            "magnitude": 5.3,
+            "latitude": 32.302,
+            "longitude": 130.46,
+            "depth_km": 10,
+            "time_ms": 1795022543507,
+            "place": "7 km NNW of Tsunagi, Japan",
+            "distance_km": 85.4,
+            "exposure_contribution": 1.62,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 1.62
+      },
+      {
+        "name": "Komatsu Airport / JASDF Komatsu Air Base",
+        "iata_code": "KMQ",
+        "latitude": 36.393407,
+        "longitude": 136.406895,
+        "municipality": "Kanazawa",
+        "closest_quake_distance_km": 112.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000tyhr",
+            "magnitude": 5.4,
+            "latitude": 37.3776,
+            "longitude": 136.705,
+            "depth_km": 274.425,
+            "time_ms": 1794803051942,
+            "place": "23 km NW of Anamizu, Japan",
+            "distance_km": 112.6,
+            "exposure_contribution": 0.22,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.22
+      },
+      {
+        "name": "Niigata Airport",
+        "iata_code": "KIJ",
+        "latitude": 37.954166,
+        "longitude": 139.112189,
+        "municipality": "Niigata",
+        "closest_quake_distance_km": 142.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000tyyw",
+            "magnitude": 5.3,
+            "latitude": 38.7573,
+            "longitude": 137.8375,
+            "depth_km": 10,
+            "time_ms": 1794994620673,
+            "place": "91 km NW of Ryōtsu-minato, Japan",
+            "distance_km": 142.6,
+            "exposure_contribution": 0.75,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.75
+      },
+      {
+        "name": "Tokyo Haneda International Airport",
+        "iata_code": "HND",
+        "latitude": 35.549678,
+        "longitude": 139.786958,
+        "municipality": "Tokyo",
+        "closest_quake_distance_km": 167.2,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ucky",
+            "magnitude": 5.1,
+            "latitude": 34.1053,
+            "longitude": 140.2973,
+            "depth_km": 10,
+            "time_ms": 1795255745846,
+            "place": "105 km SSE of Tateyama, Japan",
+            "distance_km": 167.2,
+            "exposure_contribution": 0.46,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.46
+      },
+      {
+        "name": "Naha International Airport",
+        "iata_code": "OKA",
+        "latitude": 26.192437,
+        "longitude": 127.639804,
+        "municipality": "Naha",
+        "closest_quake_distance_km": 33.7,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ue97",
+            "magnitude": 5,
+            "latitude": 26.3381,
+            "longitude": 127.3433,
+            "depth_km": 38.294,
+            "time_ms": 1795925831625,
+            "place": "36 km WNW of Naha, Japan",
+            "distance_km": 33.7,
+            "exposure_contribution": 2.37,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 2.37
+      },
+      {
+        "name": "Kadena Air Base",
+        "iata_code": "DNA",
+        "latitude": 26.351667,
+        "longitude": 127.769444,
+        "municipality": "Okinawa",
+        "closest_quake_distance_km": 42.5,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ue97",
+            "magnitude": 5,
+            "latitude": 26.3381,
+            "longitude": 127.3433,
+            "depth_km": 38.294,
+            "time_ms": 1795925831625,
+            "place": "36 km WNW of Naha, Japan",
+            "distance_km": 42.5,
+            "exposure_contribution": 2.03,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 2.03
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us6000uf0v",
+        "magnitude": 5.1,
+        "latitude": 45.3331,
+        "longitude": 150.7488,
+        "depth_km": 35,
+        "time_ms": 1796205701758,
+        "place": "225 km E of Kuril’sk, Russia",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ue97",
+        "magnitude": 5,
+        "latitude": 26.3381,
+        "longitude": 127.3433,
+        "depth_km": 38.294,
+        "time_ms": 1795925831625,
+        "place": "36 km WNW of Naha, Japan",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000udry",
+        "magnitude": 5.1,
+        "latitude": 28.2341,
+        "longitude": 141.1473,
+        "depth_km": 84.412,
+        "time_ms": 1795721588174,
+        "place": "Bonin Islands, Japan region",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ucky",
+        "magnitude": 5.1,
+        "latitude": 34.1053,
+        "longitude": 140.2973,
+        "depth_km": 10,
+        "time_ms": 1795255745846,
+        "place": "105 km SSE of Tateyama, Japan",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000tz1n",
+        "magnitude": 5.3,
+        "latitude": 32.302,
+        "longitude": 130.46,
+        "depth_km": 10,
+        "time_ms": 1795022543507,
+        "place": "7 km NNW of Tsunagi, Japan",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000tyyw",
+        "magnitude": 5.3,
+        "latitude": 38.7573,
+        "longitude": 137.8375,
+        "depth_km": 10,
+        "time_ms": 1794994620673,
+        "place": "91 km NW of Ryōtsu-minato, Japan",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000tyhr",
+        "magnitude": 5.4,
+        "latitude": 37.3776,
+        "longitude": 136.705,
+        "depth_km": 274.425,
+        "time_ms": 1794803051942,
+        "place": "23 km NW of Anamizu, Japan",
+        "country_code": "JP",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000txgv",
+        "magnitude": 5,
+        "latitude": 44.2773,
+        "longitude": 149.4757,
+        "depth_km": 10,
+        "time_ms": 1794374784510,
+        "place": "164 km SE of Kuril’sk, Russia",
+        "country_code": "JP",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 16.43
+  },
+  {
+    "country": "",
     "iso_alpha2": "PE",
     "iso_alpha3": "",
     "capital": "",
@@ -762,8 +701,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 7,
-    "avg_magnitude": 5.64,
+    "earthquake_count": 6,
+    "avg_magnitude": 5.7,
     "strongest_earthquake": {
       "magnitude": 6.7,
       "date": "2026-11-21",
@@ -943,17 +882,6 @@
         "place": "87 km WSW of Changuillo, Peru",
         "country_code": "PE",
         "shakemap_available": true
-      },
-      {
-        "id": "us7000tx38",
-        "magnitude": 5.3,
-        "latitude": -4.9203,
-        "longitude": -74.8904,
-        "depth_km": 9.926,
-        "time_ms": 1794219833314,
-        "place": "93 km ENE of Lagunas, Peru",
-        "country_code": "PE",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 6.01
@@ -972,7 +900,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 17,
-    "avg_magnitude": 5.52,
+    "avg_magnitude": 5.5,
     "strongest_earthquake": {
       "magnitude": 7.4,
       "date": "2026-11-30",
@@ -1013,12 +941,12 @@
     "earthquakes": [
       {
         "id": "us6000uh2w",
-        "magnitude": 5.4,
-        "latitude": 51.4848,
-        "longitude": 176.4545,
+        "magnitude": 5.1,
+        "latitude": 51.4854,
+        "longitude": 176.4513,
         "depth_km": 10,
-        "time_ms": 1796768030577,
-        "place": "270 km SE of Attu Station, Alaska",
+        "time_ms": 1796768030564,
+        "place": "269 km SE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
@@ -1069,11 +997,11 @@
       {
         "id": "us6000uei0",
         "magnitude": 5,
-        "latitude": 52.1757,
-        "longitude": 177.0991,
+        "latitude": 52.1092,
+        "longitude": 177.0976,
         "depth_km": 10,
-        "time_ms": 1796043600599,
-        "place": "275 km ESE of Attu Station, Alaska",
+        "time_ms": 1796043599992,
+        "place": "278 km ESE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
@@ -1179,10 +1107,10 @@
       {
         "id": "us6000ubw3",
         "magnitude": 5.2,
-        "latitude": 51.4093,
-        "longitude": 172.8506,
+        "latitude": 51.4069,
+        "longitude": 172.8455,
         "depth_km": 10,
-        "time_ms": 1795037327391,
+        "time_ms": 1795037327364,
         "place": "161 km S of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
@@ -1203,6 +1131,220 @@
   },
   {
     "country": "",
+    "iso_alpha2": "PG",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 11,
+    "avg_magnitude": 5.2,
+    "strongest_earthquake": {
+      "magnitude": 5.8,
+      "date": "2026-11-18",
+      "depth_km": 60.3,
+      "latitude": -5.682,
+      "longitude": 146.5465
+    },
+    "highest_pager_alert": null,
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 0,
+    "exposed_airports": [
+      {
+        "name": "Nadzab Tomodachi International Airport",
+        "iata_code": "LAE",
+        "latitude": -6.567995,
+        "longitude": 146.726544,
+        "municipality": "Lae",
+        "closest_quake_distance_km": 44.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000uh6v",
+            "magnitude": 5.1,
+            "latitude": -6.9292,
+            "longitude": 146.9016,
+            "depth_km": 24.326,
+            "time_ms": 1796807334566,
+            "place": "25 km SSW of Lae, Papua New Guinea",
+            "distance_km": 44.6,
+            "exposure_contribution": 2.67,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us7000tyx2",
+            "magnitude": 5.8,
+            "latitude": -5.682,
+            "longitude": 146.5465,
+            "depth_km": 60.273,
+            "time_ms": 1794973354807,
+            "place": "98 km ESE of Madang, Papua New Guinea",
+            "distance_km": 100.5,
+            "exposure_contribution": 1.82,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 4.49
+      },
+      {
+        "name": "Port Moresby Jacksons International Airport",
+        "iata_code": "POM",
+        "latitude": -9.44338,
+        "longitude": 147.220001,
+        "municipality": "Port Moresby",
+        "closest_quake_distance_km": 117.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000txc0",
+            "magnitude": 5.2,
+            "latitude": -8.7268,
+            "longitude": 148.01,
+            "depth_km": 126.85,
+            "time_ms": 1794332209522,
+            "place": "24 km W of Popondetta, Papua New Guinea",
+            "distance_km": 117.8,
+            "exposure_contribution": 0.48,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.48
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us6000uhct",
+        "magnitude": 5.1,
+        "latitude": -5.825,
+        "longitude": 150.0895,
+        "depth_km": 99.076,
+        "time_ms": 1796852504919,
+        "place": "30 km S of Kimbe, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uh6v",
+        "magnitude": 5.1,
+        "latitude": -6.9292,
+        "longitude": 146.9016,
+        "depth_km": 24.326,
+        "time_ms": 1796807334566,
+        "place": "25 km SSW of Lae, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ugxt",
+        "magnitude": 5,
+        "latitude": -5.2975,
+        "longitude": 151.7435,
+        "depth_km": 57.432,
+        "time_ms": 1796706724543,
+        "place": "120 km SSW of Kokopo, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000udbn",
+        "magnitude": 5.1,
+        "latitude": -5.6575,
+        "longitude": 153.7057,
+        "depth_km": 10,
+        "time_ms": 1795554701069,
+        "place": "210 km WNW of Panguna, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ucwd",
+        "magnitude": 5,
+        "latitude": -4.7591,
+        "longitude": 153.6467,
+        "depth_km": 98.944,
+        "time_ms": 1795407499641,
+        "place": "159 km ESE of Kokopo, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ubz1",
+        "magnitude": 5,
+        "latitude": -4.2965,
+        "longitude": 151.8945,
+        "depth_km": 194.803,
+        "time_ms": 1795085587767,
+        "place": "31 km WSW of Rabaul, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000tyx2",
+        "magnitude": 5.8,
+        "latitude": -5.682,
+        "longitude": 146.5465,
+        "depth_km": 60.273,
+        "time_ms": 1794973354807,
+        "place": "98 km ESE of Madang, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000ty56",
+        "magnitude": 5,
+        "latitude": -1.5189,
+        "longitude": 149.8827,
+        "depth_km": 10,
+        "time_ms": 1794612638779,
+        "place": "154 km NW of Kavieng, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000txwp",
+        "magnitude": 5.8,
+        "latitude": -1.6067,
+        "longitude": 149.8538,
+        "depth_km": 10,
+        "time_ms": 1794521047203,
+        "place": "149 km NW of Kavieng, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000txm8",
+        "magnitude": 5.1,
+        "latitude": -6.3394,
+        "longitude": 154.76,
+        "depth_km": 73.743,
+        "time_ms": 1794418704140,
+        "place": "80 km W of Panguna, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000txc0",
+        "magnitude": 5.2,
+        "latitude": -8.7268,
+        "longitude": 148.01,
+        "depth_km": 126.85,
+        "time_ms": 1794332209522,
+        "place": "24 km W of Popondetta, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 4.97
+  },
+  {
+    "country": "",
     "iso_alpha2": "ID",
     "iso_alpha3": "",
     "capital": "",
@@ -1215,13 +1357,13 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 26,
-    "avg_magnitude": 5.28,
+    "avg_magnitude": 5.26,
     "strongest_earthquake": {
       "magnitude": 6.6,
       "date": "2026-11-16",
       "depth_km": 68,
-      "latitude": -6.0196,
-      "longitude": 131.4829
+      "latitude": -6.0317,
+      "longitude": 131.4642
     },
     "highest_pager_alert": "green",
     "max_felt_reports": 10,
@@ -1277,6 +1419,54 @@
         "exposure_score": 1.6
       },
       {
+        "name": "Yogyakarta International Airport",
+        "iata_code": "YIA",
+        "latitude": -7.905338,
+        "longitude": 110.057264,
+        "municipality": "Yogyakarta",
+        "closest_quake_distance_km": 175.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000uhb3",
+            "magnitude": 5,
+            "latitude": -8.5909,
+            "longitude": 111.4983,
+            "depth_km": 64.449,
+            "time_ms": 1796839283179,
+            "place": "61 km SSW of Trenggalek, Indonesia",
+            "distance_km": 175.9,
+            "exposure_contribution": 0.34,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.34
+      },
+      {
+        "name": "Adisoemarmo International Airport",
+        "iata_code": "SOC",
+        "latitude": -7.516044,
+        "longitude": 110.757492,
+        "municipality": "Surakarta",
+        "closest_quake_distance_km": 144.7,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000uhb3",
+            "magnitude": 5,
+            "latitude": -8.5909,
+            "longitude": 111.4983,
+            "depth_km": 64.449,
+            "time_ms": 1796839283179,
+            "place": "61 km SSW of Trenggalek, Indonesia",
+            "distance_km": 144.7,
+            "exposure_contribution": 0.45,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.45
+      },
+      {
         "name": "Juanda International Airport",
         "iata_code": "SUB",
         "latitude": -7.37983,
@@ -1296,9 +1486,22 @@
             "exposure_contribution": 0.05,
             "pga_g": null,
             "mmi": null
+          },
+          {
+            "earthquake_id": "us6000uhb3",
+            "magnitude": 5,
+            "latitude": -8.5909,
+            "longitude": 111.4983,
+            "depth_km": 64.449,
+            "time_ms": 1796839283179,
+            "place": "61 km SSW of Trenggalek, Indonesia",
+            "distance_km": 195.6,
+            "exposure_contribution": 0.28,
+            "pga_g": null,
+            "mmi": null
           }
         ],
-        "exposure_score": 0.05
+        "exposure_score": 0.33
       },
       {
         "name": "Minangkabau International Airport",
@@ -1326,6 +1529,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000uhb3",
+        "magnitude": 5,
+        "latitude": -8.5909,
+        "longitude": 111.4983,
+        "depth_km": 64.449,
+        "time_ms": 1796839283179,
+        "place": "61 km SSW of Trenggalek, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
       {
         "id": "us6000ugww",
         "magnitude": 5,
@@ -1516,11 +1730,11 @@
       {
         "id": "us7000tymu",
         "magnitude": 6.6,
-        "latitude": -6.0196,
-        "longitude": 131.4829,
+        "latitude": -6.0317,
+        "longitude": 131.4642,
         "depth_km": 68,
-        "time_ms": 1794863480489,
-        "place": "147 km WSW of Tual, Indonesia",
+        "time_ms": 1794863480491,
+        "place": "149 km WSW of Tual, Indonesia",
         "country_code": "ID",
         "shakemap_available": true
       },
@@ -1600,20 +1814,9 @@
         "place": "Pulau Pulau Tanimbar, Indonesia",
         "country_code": "ID",
         "shakemap_available": true
-      },
-      {
-        "id": "us7000tx32",
-        "magnitude": 5.4,
-        "latitude": -3.0609,
-        "longitude": 130.382,
-        "depth_km": 10,
-        "time_ms": 1794217707723,
-        "place": "159 km E of Masohi, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 2.72
+    "seismic_hub_risk_score": 3.79
   },
   {
     "country": "",
@@ -1648,23 +1851,23 @@
         "latitude": 21.974648,
         "longitude": 100.762224,
         "municipality": "Jinghong (Gasa)",
-        "closest_quake_distance_km": 102.4,
+        "closest_quake_distance_km": 104.8,
         "nearby_quakes": [
           {
             "earthquake_id": "us6000ue1b",
             "magnitude": 5.1,
-            "latitude": 22.2597,
-            "longitude": 101.707,
+            "latitude": 22.257,
+            "longitude": 101.7324,
             "depth_km": 10,
-            "time_ms": 1795828662815,
-            "place": "75 km NNW of Phôngsali, Laos",
-            "distance_km": 102.4,
-            "exposure_contribution": 0.99,
+            "time_ms": 1795828662716,
+            "place": "74 km NNW of Phôngsali, Laos",
+            "distance_km": 104.8,
+            "exposure_contribution": 0.96,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 0.99
+        "exposure_score": 0.96
       },
       {
         "name": "Ürümqi Tianshan International Airport",
@@ -1695,22 +1898,22 @@
       {
         "id": "us6000ue1b",
         "magnitude": 5.1,
-        "latitude": 22.2597,
-        "longitude": 101.707,
+        "latitude": 22.257,
+        "longitude": 101.7324,
         "depth_km": 10,
-        "time_ms": 1795828662815,
-        "place": "75 km NNW of Phôngsali, Laos",
+        "time_ms": 1795828662716,
+        "place": "74 km NNW of Phôngsali, Laos",
         "country_code": "CN",
         "shakemap_available": false
       },
       {
         "id": "us6000ud3i",
         "magnitude": 5.3,
-        "latitude": 27.8328,
-        "longitude": 87.9467,
+        "latitude": 27.8532,
+        "longitude": 87.9299,
         "depth_km": 10,
-        "time_ms": 1795483962417,
-        "place": "67 km WNW of Mangan, India",
+        "time_ms": 1795483961994,
+        "place": "69 km WNW of Mangan, India",
         "country_code": "CN",
         "shakemap_available": false
       },
@@ -1748,371 +1951,7 @@
         "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 2.56
-  },
-  {
-    "country": "",
-    "iso_alpha2": "PG",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 9,
-    "avg_magnitude": 5.22,
-    "strongest_earthquake": {
-      "magnitude": 5.8,
-      "date": "2026-11-18",
-      "depth_km": 60.3,
-      "latitude": -5.682,
-      "longitude": 146.5465
-    },
-    "highest_pager_alert": null,
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 0,
-    "exposed_airports": [
-      {
-        "name": "Nadzab Tomodachi International Airport",
-        "iata_code": "LAE",
-        "latitude": -6.567995,
-        "longitude": 146.726544,
-        "municipality": "Lae",
-        "closest_quake_distance_km": 100.5,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000tyx2",
-            "magnitude": 5.8,
-            "latitude": -5.682,
-            "longitude": 146.5465,
-            "depth_km": 60.273,
-            "time_ms": 1794973354807,
-            "place": "98 km ESE of Madang, Papua New Guinea",
-            "distance_km": 100.5,
-            "exposure_contribution": 1.82,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.82
-      },
-      {
-        "name": "Port Moresby Jacksons International Airport",
-        "iata_code": "POM",
-        "latitude": -9.44338,
-        "longitude": 147.220001,
-        "municipality": "Port Moresby",
-        "closest_quake_distance_km": 117.8,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000txc0",
-            "magnitude": 5.2,
-            "latitude": -8.7268,
-            "longitude": 148.01,
-            "depth_km": 126.85,
-            "time_ms": 1794332209522,
-            "place": "24 km W of Popondetta, Papua New Guinea",
-            "distance_km": 117.8,
-            "exposure_contribution": 0.48,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.48
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us6000ugxt",
-        "magnitude": 5,
-        "latitude": -5.2975,
-        "longitude": 151.7435,
-        "depth_km": 57.432,
-        "time_ms": 1796706724543,
-        "place": "120 km SSW of Kokopo, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000udbn",
-        "magnitude": 5.1,
-        "latitude": -5.6575,
-        "longitude": 153.7057,
-        "depth_km": 10,
-        "time_ms": 1795554701069,
-        "place": "210 km WNW of Panguna, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ucwd",
-        "magnitude": 5,
-        "latitude": -4.7591,
-        "longitude": 153.6467,
-        "depth_km": 98.944,
-        "time_ms": 1795407499641,
-        "place": "159 km ESE of Kokopo, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ubz1",
-        "magnitude": 5,
-        "latitude": -4.2965,
-        "longitude": 151.8945,
-        "depth_km": 194.803,
-        "time_ms": 1795085587767,
-        "place": "31 km WSW of Rabaul, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tyx2",
-        "magnitude": 5.8,
-        "latitude": -5.682,
-        "longitude": 146.5465,
-        "depth_km": 60.273,
-        "time_ms": 1794973354807,
-        "place": "98 km ESE of Madang, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000ty56",
-        "magnitude": 5,
-        "latitude": -1.5189,
-        "longitude": 149.8827,
-        "depth_km": 10,
-        "time_ms": 1794612638779,
-        "place": "154 km NW of Kavieng, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000txwp",
-        "magnitude": 5.8,
-        "latitude": -1.6067,
-        "longitude": 149.8538,
-        "depth_km": 10,
-        "time_ms": 1794521047203,
-        "place": "149 km NW of Kavieng, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000txm8",
-        "magnitude": 5.1,
-        "latitude": -6.3394,
-        "longitude": 154.76,
-        "depth_km": 73.743,
-        "time_ms": 1794418704140,
-        "place": "80 km W of Panguna, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000txc0",
-        "magnitude": 5.2,
-        "latitude": -8.7268,
-        "longitude": 148.01,
-        "depth_km": 126.85,
-        "time_ms": 1794332209522,
-        "place": "24 km W of Popondetta, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 2.3
-  },
-  {
-    "country": "",
-    "iso_alpha2": "PH",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 5,
-    "avg_magnitude": 5.24,
-    "strongest_earthquake": {
-      "magnitude": 5.5,
-      "date": "2026-11-15",
-      "depth_km": 35,
-      "latitude": 9.6799,
-      "longitude": 126.11
-    },
-    "highest_pager_alert": null,
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 0,
-    "exposed_airports": [
-      {
-        "name": "Francisco Bangoy International Airport",
-        "iata_code": "DVO",
-        "latitude": 7.12552,
-        "longitude": 125.646004,
-        "municipality": "Davao",
-        "closest_quake_distance_km": 154.7,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000ty9l",
-            "magnitude": 5,
-            "latitude": 8.3992,
-            "longitude": 126.2106,
-            "depth_km": 154.066,
-            "time_ms": 1794672262200,
-            "place": "7 km SE of Tagbina, Philippines",
-            "distance_km": 154.7,
-            "exposure_contribution": 0.25,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000uc96",
-            "magnitude": 5.2,
-            "latitude": 5.4146,
-            "longitude": 125.3096,
-            "depth_km": 83.124,
-            "time_ms": 1795180144811,
-            "place": "17 km W of Sarangani, Philippines",
-            "distance_km": 193.8,
-            "exposure_contribution": 0.34,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.6
-      },
-      {
-        "name": "General Santos International Airport",
-        "iata_code": "GES",
-        "latitude": 6.057208,
-        "longitude": 125.096243,
-        "municipality": "General Santos",
-        "closest_quake_distance_km": 75.3,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000uc96",
-            "magnitude": 5.2,
-            "latitude": 5.4146,
-            "longitude": 125.3096,
-            "depth_km": 83.124,
-            "time_ms": 1795180144811,
-            "place": "17 km W of Sarangani, Philippines",
-            "distance_km": 75.3,
-            "exposure_contribution": 0.98,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us7000tyil",
-            "magnitude": 5,
-            "latitude": 4.7842,
-            "longitude": 125.4267,
-            "depth_km": 10,
-            "time_ms": 1794813254483,
-            "place": "68 km S of Sarangani, Philippines",
-            "distance_km": 146.2,
-            "exposure_contribution": 0.51,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.48
-      },
-      {
-        "name": "Laguindingan International Airport",
-        "iata_code": "CGY",
-        "latitude": 8.612203,
-        "longitude": 124.456496,
-        "municipality": "Laguindingan",
-        "closest_quake_distance_km": 194.4,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000ty9l",
-            "magnitude": 5,
-            "latitude": 8.3992,
-            "longitude": 126.2106,
-            "depth_km": 154.066,
-            "time_ms": 1794672262200,
-            "place": "7 km SE of Tagbina, Philippines",
-            "distance_km": 194.4,
-            "exposure_contribution": 0.2,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.2
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us6000uc96",
-        "magnitude": 5.2,
-        "latitude": 5.4146,
-        "longitude": 125.3096,
-        "depth_km": 83.124,
-        "time_ms": 1795180144811,
-        "place": "17 km W of Sarangani, Philippines",
-        "country_code": "PH",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tyil",
-        "magnitude": 5,
-        "latitude": 4.7842,
-        "longitude": 125.4267,
-        "depth_km": 10,
-        "time_ms": 1794813254483,
-        "place": "68 km S of Sarangani, Philippines",
-        "country_code": "PH",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ud0r",
-        "magnitude": 5.5,
-        "latitude": 9.6799,
-        "longitude": 126.11,
-        "depth_km": 35,
-        "time_ms": 1794750135042,
-        "place": "8 km S of Union, Philippines",
-        "country_code": "PH",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000tyek",
-        "magnitude": 5.5,
-        "latitude": 9.8669,
-        "longitude": 126.2599,
-        "depth_km": 35,
-        "time_ms": 1794750099470,
-        "place": "17 km E of Pilar, Philippines",
-        "country_code": "PH",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000ty9l",
-        "magnitude": 5,
-        "latitude": 8.3992,
-        "longitude": 126.2106,
-        "depth_km": 154.066,
-        "time_ms": 1794672262200,
-        "place": "7 km SE of Tagbina, Philippines",
-        "country_code": "PH",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 2.28
+    "seismic_hub_risk_score": 2.53
   },
   {
     "country": "",
@@ -2320,6 +2159,178 @@
   },
   {
     "country": "",
+    "iso_alpha2": "PH",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 5,
+    "avg_magnitude": 5.3,
+    "strongest_earthquake": {
+      "magnitude": 5.5,
+      "date": "2026-11-15",
+      "depth_km": 35,
+      "latitude": 9.6799,
+      "longitude": 126.11
+    },
+    "highest_pager_alert": null,
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 0,
+    "exposed_airports": [
+      {
+        "name": "Francisco Bangoy International Airport",
+        "iata_code": "DVO",
+        "latitude": 7.12552,
+        "longitude": 125.646004,
+        "municipality": "Davao",
+        "closest_quake_distance_km": 154.7,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000ty9l",
+            "magnitude": 5,
+            "latitude": 8.3992,
+            "longitude": 126.2106,
+            "depth_km": 154.066,
+            "time_ms": 1794672262200,
+            "place": "7 km SE of Tagbina, Philippines",
+            "distance_km": 154.7,
+            "exposure_contribution": 0.25,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us6000uc96",
+            "magnitude": 5.2,
+            "latitude": 5.4146,
+            "longitude": 125.3096,
+            "depth_km": 83.124,
+            "time_ms": 1795180144811,
+            "place": "17 km W of Sarangani, Philippines",
+            "distance_km": 193.8,
+            "exposure_contribution": 0.34,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.6
+      },
+      {
+        "name": "General Santos International Airport",
+        "iata_code": "GES",
+        "latitude": 6.057208,
+        "longitude": 125.096243,
+        "municipality": "General Santos",
+        "closest_quake_distance_km": 75.3,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000uc96",
+            "magnitude": 5.2,
+            "latitude": 5.4146,
+            "longitude": 125.3096,
+            "depth_km": 83.124,
+            "time_ms": 1795180144811,
+            "place": "17 km W of Sarangani, Philippines",
+            "distance_km": 75.3,
+            "exposure_contribution": 0.98,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.98
+      },
+      {
+        "name": "Laguindingan International Airport",
+        "iata_code": "CGY",
+        "latitude": 8.612203,
+        "longitude": 124.456496,
+        "municipality": "Laguindingan",
+        "closest_quake_distance_km": 194.4,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000ty9l",
+            "magnitude": 5,
+            "latitude": 8.3992,
+            "longitude": 126.2106,
+            "depth_km": 154.066,
+            "time_ms": 1794672262200,
+            "place": "7 km SE of Tagbina, Philippines",
+            "distance_km": 194.4,
+            "exposure_contribution": 0.2,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.2
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us6000uh77",
+        "magnitude": 5.3,
+        "latitude": 3.8238,
+        "longitude": 122.9091,
+        "depth_km": 544.101,
+        "time_ms": 1796814438213,
+        "place": "268 km SSE of Tabiauan, Philippines",
+        "country_code": "PH",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uc96",
+        "magnitude": 5.2,
+        "latitude": 5.4146,
+        "longitude": 125.3096,
+        "depth_km": 83.124,
+        "time_ms": 1795180144811,
+        "place": "17 km W of Sarangani, Philippines",
+        "country_code": "PH",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ud0r",
+        "magnitude": 5.5,
+        "latitude": 9.6799,
+        "longitude": 126.11,
+        "depth_km": 35,
+        "time_ms": 1794750135042,
+        "place": "8 km S of Union, Philippines",
+        "country_code": "PH",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000tyek",
+        "magnitude": 5.5,
+        "latitude": 9.8669,
+        "longitude": 126.2599,
+        "depth_km": 35,
+        "time_ms": 1794750099470,
+        "place": "17 km E of Pilar, Philippines",
+        "country_code": "PH",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000ty9l",
+        "magnitude": 5,
+        "latitude": 8.3992,
+        "longitude": 126.2106,
+        "depth_km": 154.066,
+        "time_ms": 1794672262200,
+        "place": "7 km SE of Tagbina, Philippines",
+        "country_code": "PH",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 1.78
+  },
+  {
+    "country": "",
     "iso_alpha2": "VU",
     "iso_alpha3": "",
     "capital": "",
@@ -2331,8 +2342,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 9,
-    "avg_magnitude": 5.24,
+    "earthquake_count": 8,
+    "avg_magnitude": 5.28,
     "strongest_earthquake": {
       "magnitude": 6.5,
       "date": "2026-11-23",
@@ -2471,17 +2482,6 @@
         "place": "205 km NW of Port-Olry, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
-      },
-      {
-        "id": "us7000tx6m",
-        "magnitude": 5,
-        "latitude": -14.2041,
-        "longitude": 166.0047,
-        "depth_km": 10,
-        "time_ms": 1794252474142,
-        "place": "147 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 0.69
@@ -2499,14 +2499,14 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 7,
-    "avg_magnitude": 5.39,
+    "earthquake_count": 5,
+    "avg_magnitude": 5.26,
     "strongest_earthquake": {
-      "magnitude": 6.4,
-      "date": "2026-11-09",
-      "depth_km": 17,
-      "latitude": -10.8479,
-      "longitude": 165.6834
+      "magnitude": 5.6,
+      "date": "2026-12-06",
+      "depth_km": 10,
+      "latitude": -9.8918,
+      "longitude": 154.1799
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -2593,28 +2593,6 @@
         "place": "22 km SW of Lata, Solomon Islands",
         "country_code": "SB",
         "shakemap_available": false
-      },
-      {
-        "id": "us7000tx6j",
-        "magnitude": 5,
-        "latitude": -10.5357,
-        "longitude": 163.8143,
-        "depth_km": 10,
-        "time_ms": 1794250305469,
-        "place": "207 km E of Kirakira, Solomon Islands",
-        "country_code": "SB",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tx16",
-        "magnitude": 6.4,
-        "latitude": -10.8479,
-        "longitude": 165.6834,
-        "depth_km": 17,
-        "time_ms": 1794195298676,
-        "place": "18 km SW of Lata, Solomon Islands",
-        "country_code": "SB",
-        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 0.55
@@ -2632,8 +2610,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 8,
-    "avg_magnitude": 5.38,
+    "earthquake_count": 7,
+    "avg_magnitude": 5.34,
     "strongest_earthquake": {
       "magnitude": 6.4,
       "date": "2026-12-04",
@@ -2672,6 +2650,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000uhdh",
+        "magnitude": 5,
+        "latitude": -30.1991,
+        "longitude": -177.4924,
+        "depth_km": 10,
+        "time_ms": 1796859949493,
+        "place": "Kermadec Islands, New Zealand",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
       {
         "id": "us6000ugx6",
         "magnitude": 5,
@@ -2735,28 +2724,6 @@
         "depth_km": 450.741,
         "time_ms": 1794719701238,
         "place": "Fiji region",
-        "country_code": "TO",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000tx7v",
-        "magnitude": 5,
-        "latitude": -24.4883,
-        "longitude": -177.3769,
-        "depth_km": 172.116,
-        "time_ms": 1794267926447,
-        "place": "south of the Fiji Islands",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tyzy",
-        "magnitude": 5.6,
-        "latitude": -30.028,
-        "longitude": -177.5179,
-        "depth_km": 35,
-        "time_ms": 1794185137275,
-        "place": "Kermadec Islands, New Zealand",
         "country_code": "TO",
         "shakemap_available": true
       }
