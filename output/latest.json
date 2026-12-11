@@ -22,7 +22,7 @@
       "longitude": -166.6302
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 29141,
+    "max_felt_reports": 29143,
     "tsunami_warning_issued": true,
     "significant_events_count": 2,
     "exposed_airports": [
@@ -899,8 +899,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 17,
-    "avg_magnitude": 5.5,
+    "earthquake_count": 16,
+    "avg_magnitude": 5.53,
     "strongest_earthquake": {
       "magnitude": 7.4,
       "date": "2026-11-30",
@@ -1114,17 +1114,6 @@
         "place": "161 km S of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
-      },
-      {
-        "id": "us7000tx8i",
-        "magnitude": 5,
-        "latitude": 86.6204,
-        "longitude": 69.6169,
-        "depth_km": 10,
-        "time_ms": 1794276002841,
-        "place": "north of Franz Josef Land",
-        "country_code": "RU",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 5.19
@@ -1142,7 +1131,7 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 11,
+    "earthquake_count": 10,
     "avg_magnitude": 5.2,
     "strongest_earthquake": {
       "magnitude": 5.8,
@@ -1192,30 +1181,6 @@
           }
         ],
         "exposure_score": 4.49
-      },
-      {
-        "name": "Port Moresby Jacksons International Airport",
-        "iata_code": "POM",
-        "latitude": -9.44338,
-        "longitude": 147.220001,
-        "municipality": "Port Moresby",
-        "closest_quake_distance_km": 117.8,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000txc0",
-            "magnitude": 5.2,
-            "latitude": -8.7268,
-            "longitude": 148.01,
-            "depth_km": 126.85,
-            "time_ms": 1794332209522,
-            "place": "24 km W of Popondetta, Papua New Guinea",
-            "distance_km": 117.8,
-            "exposure_contribution": 0.48,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.48
       }
     ],
     "earthquakes": [
@@ -1328,20 +1293,9 @@
         "place": "80 km W of Panguna, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
-      },
-      {
-        "id": "us7000txc0",
-        "magnitude": 5.2,
-        "latitude": -8.7268,
-        "longitude": 148.01,
-        "depth_km": 126.85,
-        "time_ms": 1794332209522,
-        "place": "24 km W of Popondetta, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 4.97
+    "seismic_hub_risk_score": 4.49
   },
   {
     "country": "",
@@ -1356,8 +1310,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 26,
-    "avg_magnitude": 5.26,
+    "earthquake_count": 23,
+    "avg_magnitude": 5.27,
     "strongest_earthquake": {
       "magnitude": 6.6,
       "date": "2026-11-16",
@@ -1781,39 +1735,6 @@
         "place": "Pulau Pulau Tanimbar, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
-      },
-      {
-        "id": "us7000txbi",
-        "magnitude": 5.1,
-        "latitude": -0.9299,
-        "longitude": 128.6455,
-        "depth_km": 10,
-        "time_ms": 1794325895656,
-        "place": "134 km ESE of Labuha, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tx9z",
-        "magnitude": 5.1,
-        "latitude": -0.4844,
-        "longitude": 133.0177,
-        "depth_km": 10,
-        "time_ms": 1794299643196,
-        "place": "74 km ENE of Fef, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tx8d",
-        "magnitude": 5.3,
-        "latitude": -7.8462,
-        "longitude": 130.309,
-        "depth_km": 10,
-        "time_ms": 1794275604493,
-        "place": "Pulau Pulau Tanimbar, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 3.79
@@ -2086,9 +2007,9 @@
     "strongest_earthquake": {
       "magnitude": 6.8,
       "date": "2026-11-30",
-      "depth_km": 138.6,
-      "latitude": 16.475,
-      "longitude": -93.598
+      "depth_km": 127,
+      "latitude": 16.4652,
+      "longitude": -93.6344
     },
     "highest_pager_alert": "green",
     "max_felt_reports": 177,
@@ -2101,34 +2022,34 @@
         "latitude": 17.994283,
         "longitude": -92.818199,
         "municipality": "Villahermosa",
-        "closest_quake_distance_km": 188.1,
+        "closest_quake_distance_km": 190.8,
         "nearby_quakes": [
           {
             "earthquake_id": "us6000uei4",
             "magnitude": 6.8,
-            "latitude": 16.475,
-            "longitude": -93.598,
-            "depth_km": 138.61,
-            "time_ms": 1796045761024,
-            "place": "4 km ESE of Nueva Palestina, Mexico",
-            "distance_km": 188.1,
-            "exposure_contribution": 1.78,
+            "latitude": 16.4652,
+            "longitude": -93.6344,
+            "depth_km": 127,
+            "time_ms": 1796045759722,
+            "place": "3 km S of Nueva Palestina, Mexico",
+            "distance_km": 190.8,
+            "exposure_contribution": 1.85,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 1.78
+        "exposure_score": 1.85
       }
     ],
     "earthquakes": [
       {
         "id": "us6000uei4",
         "magnitude": 6.8,
-        "latitude": 16.475,
-        "longitude": -93.598,
-        "depth_km": 138.61,
-        "time_ms": 1796045761024,
-        "place": "4 km ESE of Nueva Palestina, Mexico",
+        "latitude": 16.4652,
+        "longitude": -93.6344,
+        "depth_km": 127,
+        "time_ms": 1796045759722,
+        "place": "3 km S of Nueva Palestina, Mexico",
         "country_code": "MX",
         "shakemap_available": true
       },
@@ -2155,7 +2076,7 @@
         "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 1.78
+    "seismic_hub_risk_score": 1.85
   },
   {
     "country": "",
@@ -2342,8 +2263,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 8,
-    "avg_magnitude": 5.28,
+    "earthquake_count": 7,
+    "avg_magnitude": 5.31,
     "strongest_earthquake": {
       "magnitude": 6.5,
       "date": "2026-11-23",
@@ -2471,17 +2392,6 @@
         "place": "32 km NE of Port-Olry, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
-      },
-      {
-        "id": "us7000txea",
-        "magnitude": 5,
-        "latitude": -13.9289,
-        "longitude": 165.5445,
-        "depth_km": 11.339,
-        "time_ms": 1794340458155,
-        "place": "205 km NW of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 0.69
@@ -2499,8 +2409,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 5,
-    "avg_magnitude": 5.26,
+    "earthquake_count": 4,
+    "avg_magnitude": 5.25,
     "strongest_earthquake": {
       "magnitude": 5.6,
       "date": "2026-12-06",
@@ -2582,17 +2492,6 @@
         "place": "133 km SSE of Kirakira, Solomon Islands",
         "country_code": "SB",
         "shakemap_available": false
-      },
-      {
-        "id": "us7000tx8s",
-        "magnitude": 5.3,
-        "latitude": -10.8555,
-        "longitude": 165.6428,
-        "depth_km": 10,
-        "time_ms": 1794281866173,
-        "place": "22 km SW of Lata, Solomon Islands",
-        "country_code": "SB",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 0.55
@@ -2610,8 +2509,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 7,
-    "avg_magnitude": 5.34,
+    "earthquake_count": 8,
+    "avg_magnitude": 5.31,
     "strongest_earthquake": {
       "magnitude": 6.4,
       "date": "2026-12-04",
@@ -2650,6 +2549,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us6000uhe5",
+        "magnitude": 5.1,
+        "latitude": -15.4948,
+        "longitude": -174.8281,
+        "depth_km": 273.043,
+        "time_ms": 1796868457210,
+        "place": "121 km WNW of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
       {
         "id": "us6000uhdh",
         "magnitude": 5,
