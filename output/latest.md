@@ -1,9 +1,9 @@
 # Seismic Risk Report
-Generated: 2026-12-12 21:19 UTC
+Generated: 2026-12-13 20:39 UTC
 
 ## Trend Summary
 
-Based on 89 snapshots (2026-09-13 to 2026-12-12).
+Based on 89 snapshots (2026-09-14 to 2026-12-13).
 
 
 **Top score changes**:
@@ -12,11 +12,11 @@ Based on 89 snapshots (2026-09-13 to 2026-12-12).
 
 **Top airport exposure changes**:
 
+- Honiara International Airport (HIR, ): +0.1
 - Narita International Airport (NRT, ): 0.0
-- Fukuoka Airport (FUK, ): 0.0
-- Kagoshima Airport (KOJ, ): 0.0
-- Miyazaki Airport (KMI, ): 0.0
-- Kitakyushu Airport (KKJ, ): 0.0
+- Ibaraki Airport (IBR, ): 0.0
+- New Chitose Airport (CTS, ): 0.0
+- Hakodate Airport (HKD, ): 0.0
 
 ## Country Summary
 
@@ -26,13 +26,13 @@ Based on 89 snapshots (2026-09-13 to 2026-12-12).
 |  |  |  | 17.9 | ~ | 5.2 | M5.4 (2026-12-04) | 4 | 8 | green | Yes | 3 |
 |  |  |  | 6.0 | ~ | 5.7 | M6.7 (2026-11-21) | 6 | 2 | green | Yes | 1 |
 |  |  |  | 5.2 | ~ | 5.5 | M7.4 (2026-11-30) | 17 | 1 | green | Yes | 2 |
-|  |  |  | 4.5 | ~ | 5.2 | M5.8 (2026-11-18) | 10 | 1 | - | No | 0 |
-|  |  |  | 3.8 | ~ | 5.3 | M6.6 (2026-11-16) | 22 | 6 | green | No | 1 |
+|  |  |  | 4.5 | ~ | 5.1 | M5.8 (2026-11-18) | 9 | 1 | - | No | 0 |
+|  |  |  | 3.8 | ~ | 5.3 | M6.6 (2026-11-16) | 24 | 6 | green | No | 1 |
 |  |  |  | 2.5 | ~ | 5.3 | M5.9 (2026-11-21) | 5 | 2 | yellow | No | 1 |
 |  |  |  | 2.2 | ~ | 5.4 | M5.8 (2026-11-18) | 3 | 1 | - | No | 0 |
 |  |  |  | 1.9 | ~ | 5.9 | M6.8 (2026-11-30) | 3 | 1 | green | Yes | 1 |
 |  |  |  | 1.8 | ~ | 5.3 | M5.5 (2026-11-15) | 5 | 3 | - | No | 0 |
-|  |  |  | 0.7 | ~ | 5.3 | M6.5 (2026-11-23) | 7 | 1 | green | Yes | 1 |
+|  |  |  | 0.7 | ~ | 5.4 | M6.5 (2026-11-23) | 6 | 1 | green | Yes | 1 |
 |  |  |  | 0.6 | ~ | 5.2 | M5.6 (2026-12-06) | 4 | 1 | - | No | 0 |
 |  |  |  | 0.4 | ~ | 5.3 | M6.4 (2026-12-04) | 8 | 1 | green | No | 1 |
 
@@ -49,14 +49,14 @@ Based on 89 snapshots (2026-09-13 to 2026-12-12).
 | Miyazaki Airport | KMI | Miyazaki |  | 1.2 | ~ | - | 104.5 | 1 |
 | Fukuoka Airport | FUK | Fukuoka |  | 0.8 | ~ | - | 142.8 | 1 |
 | Niigata Airport | KIJ | Niigata |  | 0.8 | ~ | - | 142.6 | 1 |
-| Hakodate Airport | HKD | Hakodate |  | 0.6 | NEW | - | 98.3 | 1 |
+| Hakodate Airport | HKD | Hakodate |  | 0.6 | ~ | - | 98.3 | 1 |
 | Kitakyushu Airport | KKJ | Kitakyushu |  | 0.5 | ~ | - | 179.8 | 1 |
-| Sendai Airport | SDJ | Natori |  | 0.5 | NEW | - | 149.8 | 1 |
-| New Chitose Airport | CTS | Sapporo |  | 0.5 | NEW | - | 126.1 | 1 |
+| Sendai Airport | SDJ | Natori |  | 0.5 | ~ | - | 149.8 | 1 |
+| New Chitose Airport | CTS | Sapporo |  | 0.5 | ~ | - | 126.1 | 1 |
 | Tokyo Haneda International Airport | HND | Tokyo |  | 0.5 | ~ | - | 167.2 | 1 |
 | Narita International Airport | NRT | Narita |  | 0.4 | ~ | - | 185.1 | 1 |
-| Aomori Airport | AOJ | Aomori |  | 0.4 | NEW | - | 150.6 | 1 |
-| Ibaraki Airport | IBR | Omitama |  | 0.3 | NEW | - | 197.0 | 1 |
+| Aomori Airport | AOJ | Aomori |  | 0.4 | ~ | - | 150.6 | 1 |
+| Ibaraki Airport | IBR | Omitama |  | 0.3 | ~ | - | 197.0 | 1 |
 | Komatsu Airport / JASDF Komatsu Air Base | KMQ | Kanazawa |  | 0.2 | ~ | - | 112.6 | 1 |
 | Los Angeles International Airport | LAX | Los Angeles |  | 11.7 | ~ | 0.1167 | 10.6 | 1 |
 | Long Beach International Airport | LGB | Long Beach |  | 2.1 | ~ | 0.0208 | 29.0 | 1 |
@@ -84,5 +84,5 @@ Based on 89 snapshots (2026-09-13 to 2026-12-12).
 | Francisco Bangoy International Airport | DVO | Davao |  | 0.6 | ~ | - | 154.7 | 2 |
 | Laguindingan International Airport | CGY | Laguindingan |  | 0.2 | ~ | - | 194.4 | 1 |
 | Bauerfield International Airport | VLI | Port Vila |  | 0.7 | ~ | - | 159.2 | 2 |
-| Honiara International Airport | HIR | Honiara |  | 0.6 | ~ | - | 130.6 | 1 |
+| Honiara International Airport | HIR | Honiara |  | 0.6 | ~ | - | 126.0 | 1 |
 | Fua'amotu International Airport | TBU | Nuku'alofa |  | 0.4 | ~ | - | 170.9 | 1 |

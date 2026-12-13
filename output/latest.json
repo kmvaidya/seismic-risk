@@ -1161,11 +1161,11 @@
       {
         "id": "us6000uehy",
         "magnitude": 5.2,
-        "latitude": 51.7523,
-        "longitude": 176.5827,
+        "latitude": 51.7511,
+        "longitude": 176.7795,
         "depth_km": 10,
-        "time_ms": 1796043196359,
-        "place": "261 km ESE of Attu Station, Alaska",
+        "time_ms": 1796043196402,
+        "place": "273 km ESE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
@@ -1284,8 +1284,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 10,
-    "avg_magnitude": 5.19,
+    "earthquake_count": 9,
+    "avg_magnitude": 5.12,
     "strongest_earthquake": {
       "magnitude": 5.8,
       "date": "2026-11-18",
@@ -1435,17 +1435,6 @@
         "place": "154 km NW of Kavieng, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
-      },
-      {
-        "id": "us7000txwp",
-        "magnitude": 5.8,
-        "latitude": -1.6067,
-        "longitude": 149.8538,
-        "depth_km": 10,
-        "time_ms": 1794521047203,
-        "place": "149 km NW of Kavieng, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 4.49
@@ -1463,7 +1452,7 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 22,
+    "earthquake_count": 24,
     "avg_magnitude": 5.28,
     "strongest_earthquake": {
       "magnitude": 6.6,
@@ -1637,6 +1626,28 @@
     ],
     "earthquakes": [
       {
+        "id": "us7000u5ua",
+        "magnitude": 5.4,
+        "latitude": 2.803,
+        "longitude": 126.5693,
+        "depth_km": 51.345,
+        "time_ms": 1797074440920,
+        "place": "199 km NW of Tobelo, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000u5s0",
+        "magnitude": 5,
+        "latitude": 2.7403,
+        "longitude": 126.7571,
+        "depth_km": 35,
+        "time_ms": 1797038431651,
+        "place": "178 km NW of Tobelo, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
+      {
         "id": "us6000uhb3",
         "magnitude": 5,
         "latitude": -8.5909,
@@ -1737,22 +1748,22 @@
       },
       {
         "id": "us6000ue77",
-        "magnitude": 5.1,
-        "latitude": 2.7907,
-        "longitude": 126.6526,
-        "depth_km": 31.172,
-        "time_ms": 1795900465196,
-        "place": "191 km NW of Tobelo, Indonesia",
+        "magnitude": 5.2,
+        "latitude": 2.8472,
+        "longitude": 126.7811,
+        "depth_km": 27.12,
+        "time_ms": 1795900464287,
+        "place": "184 km NW of Tobelo, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
       },
       {
         "id": "us6000ue76",
-        "magnitude": 5,
-        "latitude": 2.8818,
-        "longitude": 126.934,
-        "depth_km": 35.716,
-        "time_ms": 1795900366768,
+        "magnitude": 5.1,
+        "latitude": 2.878,
+        "longitude": 126.9304,
+        "depth_km": 22.95,
+        "time_ms": 1795900365058,
         "place": "174 km NW of Tobelo, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
@@ -1760,11 +1771,11 @@
       {
         "id": "us6000ue72",
         "magnitude": 5.2,
-        "latitude": 2.8645,
-        "longitude": 126.9632,
-        "depth_km": 33.526,
-        "time_ms": 1795899806866,
-        "place": "171 km NW of Tobelo, Indonesia",
+        "latitude": 2.9232,
+        "longitude": 126.9449,
+        "depth_km": 35,
+        "time_ms": 1795899807046,
+        "place": "177 km NW of Tobelo, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
       },
@@ -2405,8 +2416,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 7,
-    "avg_magnitude": 5.31,
+    "earthquake_count": 6,
+    "avg_magnitude": 5.37,
     "strongest_earthquake": {
       "magnitude": 6.5,
       "date": "2026-11-23",
@@ -2466,17 +2477,6 @@
         "depth_km": 243.217,
         "time_ms": 1796191363034,
         "place": "71 km N of Isangel, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uehf",
-        "magnitude": 5,
-        "latitude": -19.0523,
-        "longitude": 169.5922,
-        "depth_km": 294.788,
-        "time_ms": 1796034740269,
-        "place": "63 km NNE of Isangel, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
       },
@@ -2571,23 +2571,23 @@
         "latitude": -9.428,
         "longitude": 160.054993,
         "municipality": "Honiara",
-        "closest_quake_distance_km": 130.6,
+        "closest_quake_distance_km": 126.0,
         "nearby_quakes": [
           {
             "earthquake_id": "us6000udt9",
             "magnitude": 5.1,
-            "latitude": -9.5793,
-            "longitude": 161.2358,
-            "depth_km": 74.064,
-            "time_ms": 1795738020857,
-            "place": "107 km SSE of Auki, Solomon Islands",
-            "distance_km": 130.6,
-            "exposure_contribution": 0.55,
+            "latitude": -9.6511,
+            "longitude": 161.1819,
+            "depth_km": 65.709,
+            "time_ms": 1795738020208,
+            "place": "111 km SSE of Auki, Solomon Islands",
+            "distance_km": 126.0,
+            "exposure_contribution": 0.6,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 0.55
+        "exposure_score": 0.6
       }
     ],
     "earthquakes": [
@@ -2616,11 +2616,11 @@
       {
         "id": "us6000udt9",
         "magnitude": 5.1,
-        "latitude": -9.5793,
-        "longitude": 161.2358,
-        "depth_km": 74.064,
-        "time_ms": 1795738020857,
-        "place": "107 km SSE of Auki, Solomon Islands",
+        "latitude": -9.6511,
+        "longitude": 161.1819,
+        "depth_km": 65.709,
+        "time_ms": 1795738020208,
+        "place": "111 km SSE of Auki, Solomon Islands",
         "country_code": "SB",
         "shakemap_available": false
       },
@@ -2636,7 +2636,7 @@
         "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 0.55
+    "seismic_hub_risk_score": 0.6
   },
   {
     "country": "",
