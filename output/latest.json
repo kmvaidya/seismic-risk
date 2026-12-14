@@ -832,7 +832,7 @@
   },
   {
     "country": "",
-    "iso_alpha2": "PE",
+    "iso_alpha2": "MX",
     "iso_alpha3": "",
     "capital": "",
     "population": 0,
@@ -843,190 +843,140 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 6,
-    "avg_magnitude": 5.7,
+    "earthquake_count": 4,
+    "avg_magnitude": 5.72,
     "strongest_earthquake": {
-      "magnitude": 6.7,
-      "date": "2026-11-21",
-      "depth_km": 125,
-      "latitude": -10.8924,
-      "longitude": -75.9648
+      "magnitude": 6.8,
+      "date": "2026-11-30",
+      "depth_km": 127,
+      "latitude": 16.4652,
+      "longitude": -93.6344
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 151,
+    "max_felt_reports": 177,
     "tsunami_warning_issued": true,
     "significant_events_count": 1,
     "exposed_airports": [
       {
-        "name": "Jorge Chávez International Airport",
-        "iata_code": "LIM",
-        "latitude": -12.0219,
-        "longitude": -77.114305,
-        "municipality": "Lima",
-        "closest_quake_distance_km": 174.0,
+        "name": "Bahías de Huatulco International Airport",
+        "iata_code": "HUX",
+        "latitude": 15.775437,
+        "longitude": -96.260456,
+        "municipality": "Huatulco",
+        "closest_quake_distance_km": 57.8,
         "nearby_quakes": [
           {
-            "earthquake_id": "us6000ucuf",
-            "magnitude": 5.4,
-            "latitude": -10.9016,
-            "longitude": -75.9992,
-            "depth_km": 113.747,
-            "time_ms": 1795383330985,
-            "place": "4 km ENE of Carhuamayo, Peru",
-            "distance_km": 174.0,
-            "exposure_contribution": 0.44,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000ucfm",
-            "magnitude": 6.7,
-            "latitude": -10.8924,
-            "longitude": -75.9648,
-            "depth_km": 125,
-            "time_ms": 1795219761812,
-            "place": "7 km ENE of Carhuamayo, Peru",
-            "distance_km": 177.4,
-            "exposure_contribution": 1.82,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000ucqu",
-            "magnitude": 5,
-            "latitude": -10.8158,
-            "longitude": -75.9789,
-            "depth_km": 118.021,
-            "time_ms": 1795326719601,
-            "place": "12 km NNE of Carhuamayo, Peru",
-            "distance_km": 182.5,
-            "exposure_contribution": 0.26,
+            "earthquake_id": "us7000u61z",
+            "magnitude": 5.2,
+            "latitude": 16.2543,
+            "longitude": -96.4709,
+            "depth_km": 10,
+            "time_ms": 1797199790202,
+            "place": "5 km ESE of Santa Catarina Roatina, Mexico",
+            "distance_km": 57.8,
+            "exposure_contribution": 2.47,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 2.52
+        "exposure_score": 2.47
       },
       {
-        "name": "Captain Renán Elías Olivera International Airport",
-        "iata_code": "PIO",
-        "latitude": -13.7449,
-        "longitude": -76.220299,
-        "municipality": "Pisco",
-        "closest_quake_distance_km": 136.7,
+        "name": "Xoxocotlán International Airport",
+        "iata_code": "OAX",
+        "latitude": 16.998773,
+        "longitude": -96.726092,
+        "municipality": "Oaxaca",
+        "closest_quake_distance_km": 87.1,
         "nearby_quakes": [
           {
-            "earthquake_id": "us7000tykh",
-            "magnitude": 5.4,
-            "latitude": -14.9451,
-            "longitude": -75.9446,
+            "earthquake_id": "us7000u61z",
+            "magnitude": 5.2,
+            "latitude": 16.2543,
+            "longitude": -96.4709,
             "depth_km": 10,
-            "time_ms": 1794845805725,
-            "place": "83 km WSW of Changuillo, Peru",
-            "distance_km": 136.7,
-            "exposure_contribution": 0.9,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us7000ty1a",
-            "magnitude": 5.8,
-            "latitude": -15.016,
-            "longitude": -75.9527,
-            "depth_km": 14,
-            "time_ms": 1794588182810,
-            "place": "87 km WSW of Changuillo, Peru",
-            "distance_km": 144.2,
-            "exposure_contribution": 1.3,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us7000tyy8",
-            "magnitude": 5.9,
-            "latitude": -15.1217,
-            "longitude": -75.9582,
-            "depth_km": 13,
-            "time_ms": 1794982061331,
-            "place": "89 km WNW of San Juan, Peru",
-            "distance_km": 155.7,
-            "exposure_contribution": 1.29,
+            "time_ms": 1797199790202,
+            "place": "5 km ESE of Santa Catarina Roatina, Mexico",
+            "distance_km": 87.1,
+            "exposure_contribution": 1.41,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 3.49
+        "exposure_score": 1.41
+      },
+      {
+        "name": "Carlos Rovirosa Pérez International Airport",
+        "iata_code": "VSA",
+        "latitude": 17.994283,
+        "longitude": -92.818199,
+        "municipality": "Villahermosa",
+        "closest_quake_distance_km": 190.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000uei4",
+            "magnitude": 6.8,
+            "latitude": 16.4652,
+            "longitude": -93.6344,
+            "depth_km": 127,
+            "time_ms": 1796045759722,
+            "place": "3 km S of Nueva Palestina, Mexico",
+            "distance_km": 190.8,
+            "exposure_contribution": 1.85,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 1.85
       }
     ],
     "earthquakes": [
       {
-        "id": "us6000ucuf",
-        "magnitude": 5.4,
-        "latitude": -10.9016,
-        "longitude": -75.9992,
-        "depth_km": 113.747,
-        "time_ms": 1795383330985,
-        "place": "4 km ENE of Carhuamayo, Peru",
-        "country_code": "PE",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ucqu",
-        "magnitude": 5,
-        "latitude": -10.8158,
-        "longitude": -75.9789,
-        "depth_km": 118.021,
-        "time_ms": 1795326719601,
-        "place": "12 km NNE of Carhuamayo, Peru",
-        "country_code": "PE",
+        "id": "us7000u61z",
+        "magnitude": 5.2,
+        "latitude": 16.2543,
+        "longitude": -96.4709,
+        "depth_km": 10,
+        "time_ms": 1797199790202,
+        "place": "5 km ESE of Santa Catarina Roatina, Mexico",
+        "country_code": "MX",
         "shakemap_available": false
       },
       {
-        "id": "us6000ucfm",
-        "magnitude": 6.7,
-        "latitude": -10.8924,
-        "longitude": -75.9648,
-        "depth_km": 125,
-        "time_ms": 1795219761812,
-        "place": "7 km ENE of Carhuamayo, Peru",
-        "country_code": "PE",
+        "id": "us6000uei4",
+        "magnitude": 6.8,
+        "latitude": 16.4652,
+        "longitude": -93.6344,
+        "depth_km": 127,
+        "time_ms": 1796045759722,
+        "place": "3 km S of Nueva Palestina, Mexico",
+        "country_code": "MX",
         "shakemap_available": true
       },
       {
-        "id": "us7000tyy8",
-        "magnitude": 5.9,
-        "latitude": -15.1217,
-        "longitude": -75.9582,
-        "depth_km": 13,
-        "time_ms": 1794982061331,
-        "place": "89 km WNW of San Juan, Peru",
-        "country_code": "PE",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000tykh",
-        "magnitude": 5.4,
-        "latitude": -14.9451,
-        "longitude": -75.9446,
+        "id": "us6000udq5",
+        "magnitude": 5.7,
+        "latitude": 19.7952,
+        "longitude": -109.3733,
         "depth_km": 10,
-        "time_ms": 1794845805725,
-        "place": "83 km WSW of Changuillo, Peru",
-        "country_code": "PE",
+        "time_ms": 1795706803927,
+        "place": "Revilla Gigedo Islands region",
+        "country_code": "MX",
         "shakemap_available": true
       },
       {
-        "id": "us7000ty1a",
-        "magnitude": 5.8,
-        "latitude": -15.016,
-        "longitude": -75.9527,
-        "depth_km": 14,
-        "time_ms": 1794588182810,
-        "place": "87 km WSW of Changuillo, Peru",
-        "country_code": "PE",
-        "shakemap_available": true
+        "id": "us6000ud6z",
+        "magnitude": 5.2,
+        "latitude": 14.442,
+        "longitude": -93.2417,
+        "depth_km": 35,
+        "time_ms": 1795521104702,
+        "place": "93 km WSW of Puerto Madero, Mexico",
+        "country_code": "MX",
+        "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 6.01
+    "seismic_hub_risk_score": 5.73
   },
   {
     "country": "",
@@ -1041,8 +991,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 17,
-    "avg_magnitude": 5.51,
+    "earthquake_count": 18,
+    "avg_magnitude": 5.5,
     "strongest_earthquake": {
       "magnitude": 7.4,
       "date": "2026-11-30",
@@ -1081,6 +1031,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u61d",
+        "magnitude": 5.4,
+        "latitude": 51.7446,
+        "longitude": 176.6626,
+        "depth_km": 10,
+        "time_ms": 1797191144514,
+        "place": "266 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
       {
         "id": "us7000u5lg",
         "magnitude": 5.1,
@@ -1273,6 +1234,180 @@
   },
   {
     "country": "",
+    "iso_alpha2": "PE",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 5,
+    "avg_magnitude": 5.68,
+    "strongest_earthquake": {
+      "magnitude": 6.7,
+      "date": "2026-11-21",
+      "depth_km": 125,
+      "latitude": -10.837,
+      "longitude": -75.9419
+    },
+    "highest_pager_alert": "green",
+    "max_felt_reports": 151,
+    "tsunami_warning_issued": true,
+    "significant_events_count": 1,
+    "exposed_airports": [
+      {
+        "name": "Jorge Chávez International Airport",
+        "iata_code": "LIM",
+        "latitude": -12.0219,
+        "longitude": -77.114305,
+        "municipality": "Lima",
+        "closest_quake_distance_km": 174.0,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ucuf",
+            "magnitude": 5.4,
+            "latitude": -10.9016,
+            "longitude": -75.9992,
+            "depth_km": 113.747,
+            "time_ms": 1795383330985,
+            "place": "4 km ENE of Carhuamayo, Peru",
+            "distance_km": 174.0,
+            "exposure_contribution": 0.44,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us6000ucqu",
+            "magnitude": 5,
+            "latitude": -10.8158,
+            "longitude": -75.9789,
+            "depth_km": 118.021,
+            "time_ms": 1795326719601,
+            "place": "12 km NNE of Carhuamayo, Peru",
+            "distance_km": 182.5,
+            "exposure_contribution": 0.26,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us6000ucfm",
+            "magnitude": 6.7,
+            "latitude": -10.837,
+            "longitude": -75.9419,
+            "depth_km": 125,
+            "time_ms": 1795219761821,
+            "place": "13 km NE of Carhuamayo, Peru",
+            "distance_km": 183.5,
+            "exposure_contribution": 1.75,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 2.45
+      },
+      {
+        "name": "Captain Renán Elías Olivera International Airport",
+        "iata_code": "PIO",
+        "latitude": -13.7449,
+        "longitude": -76.220299,
+        "municipality": "Pisco",
+        "closest_quake_distance_km": 136.7,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000tykh",
+            "magnitude": 5.4,
+            "latitude": -14.9451,
+            "longitude": -75.9446,
+            "depth_km": 10,
+            "time_ms": 1794845805725,
+            "place": "83 km WSW of Changuillo, Peru",
+            "distance_km": 136.7,
+            "exposure_contribution": 0.9,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us7000tyy8",
+            "magnitude": 5.9,
+            "latitude": -15.1217,
+            "longitude": -75.9582,
+            "depth_km": 13,
+            "time_ms": 1794982061331,
+            "place": "89 km WNW of San Juan, Peru",
+            "distance_km": 155.7,
+            "exposure_contribution": 1.29,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 2.19
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us6000ucuf",
+        "magnitude": 5.4,
+        "latitude": -10.9016,
+        "longitude": -75.9992,
+        "depth_km": 113.747,
+        "time_ms": 1795383330985,
+        "place": "4 km ENE of Carhuamayo, Peru",
+        "country_code": "PE",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ucqu",
+        "magnitude": 5,
+        "latitude": -10.8158,
+        "longitude": -75.9789,
+        "depth_km": 118.021,
+        "time_ms": 1795326719601,
+        "place": "12 km NNE of Carhuamayo, Peru",
+        "country_code": "PE",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ucfm",
+        "magnitude": 6.7,
+        "latitude": -10.837,
+        "longitude": -75.9419,
+        "depth_km": 125,
+        "time_ms": 1795219761821,
+        "place": "13 km NE of Carhuamayo, Peru",
+        "country_code": "PE",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000tyy8",
+        "magnitude": 5.9,
+        "latitude": -15.1217,
+        "longitude": -75.9582,
+        "depth_km": 13,
+        "time_ms": 1794982061331,
+        "place": "89 km WNW of San Juan, Peru",
+        "country_code": "PE",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000tykh",
+        "magnitude": 5.4,
+        "latitude": -14.9451,
+        "longitude": -75.9446,
+        "depth_km": 10,
+        "time_ms": 1794845805725,
+        "place": "83 km WSW of Changuillo, Peru",
+        "country_code": "PE",
+        "shakemap_available": true
+      }
+    ],
+    "seismic_hub_risk_score": 4.64
+  },
+  {
+    "country": "",
     "iso_alpha2": "PG",
     "iso_alpha3": "",
     "capital": "",
@@ -1284,8 +1419,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 9,
-    "avg_magnitude": 5.12,
+    "earthquake_count": 8,
+    "avg_magnitude": 5.15,
     "strongest_earthquake": {
       "magnitude": 5.8,
       "date": "2026-11-18",
@@ -1338,6 +1473,17 @@
     ],
     "earthquakes": [
       {
+        "id": "us7000u616",
+        "magnitude": 5.1,
+        "latitude": -6.1878,
+        "longitude": 151.2795,
+        "depth_km": 10,
+        "time_ms": 1797185712991,
+        "place": "144 km ESE of Kimbe, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      },
+      {
         "id": "us7000u5ic",
         "magnitude": 5,
         "latitude": -7.0379,
@@ -1367,17 +1513,6 @@
         "depth_km": 24.326,
         "time_ms": 1796807334566,
         "place": "25 km SSW of Lae, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ugxt",
-        "magnitude": 5,
-        "latitude": -5.2975,
-        "longitude": 151.7435,
-        "depth_km": 57.432,
-        "time_ms": 1796706724543,
-        "place": "120 km SSW of Kokopo, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
       },
@@ -1424,17 +1559,6 @@
         "place": "98 km ESE of Madang, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": true
-      },
-      {
-        "id": "us7000ty56",
-        "magnitude": 5,
-        "latitude": -1.5189,
-        "longitude": 149.8827,
-        "depth_km": 10,
-        "time_ms": 1794612638779,
-        "place": "154 km NW of Kavieng, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 4.49
@@ -1906,7 +2030,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 5,
-    "avg_magnitude": 5.32,
+    "avg_magnitude": 5.34,
     "strongest_earthquake": {
       "magnitude": 5.9,
       "date": "2026-11-21",
@@ -1915,10 +2039,34 @@
       "longitude": 96.6398
     },
     "highest_pager_alert": "yellow",
-    "max_felt_reports": 0,
+    "max_felt_reports": 6,
     "tsunami_warning_issued": false,
-    "significant_events_count": 1,
+    "significant_events_count": 2,
     "exposed_airports": [
+      {
+        "name": "Lanzhou Zhongchuan International Airport",
+        "iata_code": "LHW",
+        "latitude": 36.515202,
+        "longitude": 103.620003,
+        "municipality": "Lanzhou (Yongdeng)",
+        "closest_quake_distance_km": 173.7,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u61t",
+            "magnitude": 5.4,
+            "latitude": 35.8443,
+            "longitude": 105.3684,
+            "depth_km": 10,
+            "time_ms": 1797196400947,
+            "place": "73 km ENE of Dingxi, China",
+            "distance_km": 173.7,
+            "exposure_contribution": 0.6,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.6
+      },
       {
         "name": "Xishuangbanna Gasa International Airport",
         "iata_code": "JHG",
@@ -1970,6 +2118,17 @@
     ],
     "earthquakes": [
       {
+        "id": "us7000u61t",
+        "magnitude": 5.4,
+        "latitude": 35.8443,
+        "longitude": 105.3684,
+        "depth_km": 10,
+        "time_ms": 1797196400947,
+        "place": "73 km ENE of Dingxi, China",
+        "country_code": "CN",
+        "shakemap_available": true
+      },
+      {
         "id": "us6000ue1b",
         "magnitude": 5.1,
         "latitude": 22.257,
@@ -2012,20 +2171,9 @@
         "place": "238 km SW of Yanglong, China",
         "country_code": "CN",
         "shakemap_available": true
-      },
-      {
-        "id": "us7000ty14",
-        "magnitude": 5.3,
-        "latitude": 42.1941,
-        "longitude": 83.6903,
-        "depth_km": 10,
-        "time_ms": 1794586671762,
-        "place": "82 km NE of Kuqa, China",
-        "country_code": "CN",
-        "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 2.53
+    "seismic_hub_risk_score": 3.13
   },
   {
     "country": "",
@@ -2040,8 +2188,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 3,
-    "avg_magnitude": 5.37,
+    "earthquake_count": 4,
+    "avg_magnitude": 5.28,
     "strongest_earthquake": {
       "magnitude": 5.8,
       "date": "2026-11-18",
@@ -2107,6 +2255,17 @@
     ],
     "earthquakes": [
       {
+        "id": "us7000u5zg",
+        "magnitude": 5,
+        "latitude": 13.0897,
+        "longitude": 146.7936,
+        "depth_km": 10,
+        "time_ms": 1797152131659,
+        "place": "212 km ESE of Yigo Village, Guam",
+        "country_code": "GU",
+        "shakemap_available": false
+      },
+      {
         "id": "us6000ud73",
         "magnitude": 5,
         "latitude": 13.5637,
@@ -2141,95 +2300,6 @@
       }
     ],
     "seismic_hub_risk_score": 2.2
-  },
-  {
-    "country": "",
-    "iso_alpha2": "MX",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 3,
-    "avg_magnitude": 5.9,
-    "strongest_earthquake": {
-      "magnitude": 6.8,
-      "date": "2026-11-30",
-      "depth_km": 127,
-      "latitude": 16.4652,
-      "longitude": -93.6344
-    },
-    "highest_pager_alert": "green",
-    "max_felt_reports": 177,
-    "tsunami_warning_issued": true,
-    "significant_events_count": 1,
-    "exposed_airports": [
-      {
-        "name": "Carlos Rovirosa Pérez International Airport",
-        "iata_code": "VSA",
-        "latitude": 17.994283,
-        "longitude": -92.818199,
-        "municipality": "Villahermosa",
-        "closest_quake_distance_km": 190.8,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000uei4",
-            "magnitude": 6.8,
-            "latitude": 16.4652,
-            "longitude": -93.6344,
-            "depth_km": 127,
-            "time_ms": 1796045759722,
-            "place": "3 km S of Nueva Palestina, Mexico",
-            "distance_km": 190.8,
-            "exposure_contribution": 1.85,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.85
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us6000uei4",
-        "magnitude": 6.8,
-        "latitude": 16.4652,
-        "longitude": -93.6344,
-        "depth_km": 127,
-        "time_ms": 1796045759722,
-        "place": "3 km S of Nueva Palestina, Mexico",
-        "country_code": "MX",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000udq5",
-        "magnitude": 5.7,
-        "latitude": 19.7952,
-        "longitude": -109.3733,
-        "depth_km": 10,
-        "time_ms": 1795706803927,
-        "place": "Revilla Gigedo Islands region",
-        "country_code": "MX",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ud6z",
-        "magnitude": 5.2,
-        "latitude": 14.442,
-        "longitude": -93.2417,
-        "depth_km": 35,
-        "time_ms": 1795521104702,
-        "place": "93 km WSW of Puerto Madero, Mexico",
-        "country_code": "MX",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 1.85
   },
   {
     "country": "",
@@ -2417,7 +2487,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 6,
-    "avg_magnitude": 5.37,
+    "avg_magnitude": 5.35,
     "strongest_earthquake": {
       "magnitude": 6.5,
       "date": "2026-11-23",
@@ -2526,12 +2596,12 @@
       },
       {
         "id": "us6000ucd6",
-        "magnitude": 5.1,
-        "latitude": -14.835,
-        "longitude": 167.29,
-        "depth_km": 94.53,
-        "time_ms": 1795197195442,
-        "place": "32 km NE of Port-Olry, Vanuatu",
+        "magnitude": 5,
+        "latitude": -14.8219,
+        "longitude": 167.2269,
+        "depth_km": 115.577,
+        "time_ms": 1795197197871,
+        "place": "29 km NE of Port-Olry, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
       }
@@ -2551,14 +2621,14 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 4,
-    "avg_magnitude": 5.25,
+    "earthquake_count": 5,
+    "avg_magnitude": 5.2,
     "strongest_earthquake": {
-      "magnitude": 5.6,
+      "magnitude": 5.5,
       "date": "2026-12-06",
       "depth_km": 10,
-      "latitude": -9.8918,
-      "longitude": 154.1799
+      "latitude": -9.8637,
+      "longitude": 154.1606
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -2592,12 +2662,23 @@
     ],
     "earthquakes": [
       {
-        "id": "us6000ug3j",
-        "magnitude": 5.6,
-        "latitude": -9.8918,
-        "longitude": 154.1799,
+        "id": "us7000u5za",
+        "magnitude": 5.1,
+        "latitude": -10.8235,
+        "longitude": 165.6932,
         "depth_km": 10,
-        "time_ms": 1796559693670,
+        "time_ms": 1797151146191,
+        "place": "15 km SW of Lata, Solomon Islands",
+        "country_code": "SB",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ug3j",
+        "magnitude": 5.5,
+        "latitude": -9.8637,
+        "longitude": 154.1606,
+        "depth_km": 10,
+        "time_ms": 1796559693714,
         "place": "D'Entrecasteaux Islands region",
         "country_code": "SB",
         "shakemap_available": true
