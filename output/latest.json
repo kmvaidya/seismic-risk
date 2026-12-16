@@ -1465,8 +1465,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 8,
-    "avg_magnitude": 5.15,
+    "earthquake_count": 7,
+    "avg_magnitude": 5.17,
     "strongest_earthquake": {
       "magnitude": 5.8,
       "date": "2026-11-18",
@@ -1581,17 +1581,6 @@
         "depth_km": 115.538,
         "time_ms": 1795407501163,
         "place": "156 km ESE of Kokopo, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ubz1",
-        "magnitude": 5,
-        "latitude": -4.2965,
-        "longitude": 151.8945,
-        "depth_km": 194.803,
-        "time_ms": 1795085587767,
-        "place": "31 km WSW of Rabaul, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
       },
@@ -2043,13 +2032,13 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 5,
-    "avg_magnitude": 5.34,
+    "avg_magnitude": 5.3,
     "strongest_earthquake": {
-      "magnitude": 5.9,
+      "magnitude": 5.7,
       "date": "2026-11-21",
       "depth_km": 10,
-      "latitude": 37.1958,
-      "longitude": 96.6398
+      "latitude": 37.2013,
+      "longitude": 96.6192
     },
     "highest_pager_alert": "yellow",
     "max_felt_reports": 8,
@@ -2176,12 +2165,12 @@
       },
       {
         "id": "us6000ucly",
-        "magnitude": 5.9,
-        "latitude": 37.1958,
-        "longitude": 96.6398,
+        "magnitude": 5.7,
+        "latitude": 37.2013,
+        "longitude": 96.6192,
         "depth_km": 10,
-        "time_ms": 1795257933230,
-        "place": "238 km SW of Yanglong, China",
+        "time_ms": 1795257933233,
+        "place": "239 km SW of Yanglong, China",
         "country_code": "CN",
         "shakemap_available": true
       }

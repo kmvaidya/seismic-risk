@@ -312,9 +312,9 @@
       "iso_alpha3": "",
       "country": "",
       "score": 4.49,
-      "earthquake_count": 8,
+      "earthquake_count": 7,
       "exposed_airport_count": 1,
-      "avg_magnitude": 5.15,
+      "avg_magnitude": 5.17,
       "airports": [
         {
           "iata_code": "LAE",
@@ -390,7 +390,7 @@
       "score": 3.13,
       "earthquake_count": 5,
       "exposed_airport_count": 3,
-      "avg_magnitude": 5.34,
+      "avg_magnitude": 5.3,
       "airports": [
         {
           "iata_code": "LHW",
