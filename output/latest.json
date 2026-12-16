@@ -832,154 +832,6 @@
   },
   {
     "country": "",
-    "iso_alpha2": "MX",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 4,
-    "avg_magnitude": 5.72,
-    "strongest_earthquake": {
-      "magnitude": 6.8,
-      "date": "2026-11-30",
-      "depth_km": 127,
-      "latitude": 16.4652,
-      "longitude": -93.6344
-    },
-    "highest_pager_alert": "green",
-    "max_felt_reports": 177,
-    "tsunami_warning_issued": true,
-    "significant_events_count": 1,
-    "exposed_airports": [
-      {
-        "name": "Bahías de Huatulco International Airport",
-        "iata_code": "HUX",
-        "latitude": 15.775437,
-        "longitude": -96.260456,
-        "municipality": "Huatulco",
-        "closest_quake_distance_km": 57.8,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u61z",
-            "magnitude": 5.2,
-            "latitude": 16.2543,
-            "longitude": -96.4709,
-            "depth_km": 10,
-            "time_ms": 1797199790202,
-            "place": "5 km ESE of Santa Catarina Roatina, Mexico",
-            "distance_km": 57.8,
-            "exposure_contribution": 2.47,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 2.47
-      },
-      {
-        "name": "Xoxocotlán International Airport",
-        "iata_code": "OAX",
-        "latitude": 16.998773,
-        "longitude": -96.726092,
-        "municipality": "Oaxaca",
-        "closest_quake_distance_km": 87.1,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u61z",
-            "magnitude": 5.2,
-            "latitude": 16.2543,
-            "longitude": -96.4709,
-            "depth_km": 10,
-            "time_ms": 1797199790202,
-            "place": "5 km ESE of Santa Catarina Roatina, Mexico",
-            "distance_km": 87.1,
-            "exposure_contribution": 1.41,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.41
-      },
-      {
-        "name": "Carlos Rovirosa Pérez International Airport",
-        "iata_code": "VSA",
-        "latitude": 17.994283,
-        "longitude": -92.818199,
-        "municipality": "Villahermosa",
-        "closest_quake_distance_km": 190.8,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000uei4",
-            "magnitude": 6.8,
-            "latitude": 16.4652,
-            "longitude": -93.6344,
-            "depth_km": 127,
-            "time_ms": 1796045759722,
-            "place": "3 km S of Nueva Palestina, Mexico",
-            "distance_km": 190.8,
-            "exposure_contribution": 1.85,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.85
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us7000u61z",
-        "magnitude": 5.2,
-        "latitude": 16.2543,
-        "longitude": -96.4709,
-        "depth_km": 10,
-        "time_ms": 1797199790202,
-        "place": "5 km ESE of Santa Catarina Roatina, Mexico",
-        "country_code": "MX",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uei4",
-        "magnitude": 6.8,
-        "latitude": 16.4652,
-        "longitude": -93.6344,
-        "depth_km": 127,
-        "time_ms": 1796045759722,
-        "place": "3 km S of Nueva Palestina, Mexico",
-        "country_code": "MX",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000udq5",
-        "magnitude": 5.7,
-        "latitude": 19.7952,
-        "longitude": -109.3733,
-        "depth_km": 10,
-        "time_ms": 1795706803927,
-        "place": "Revilla Gigedo Islands region",
-        "country_code": "MX",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ud6z",
-        "magnitude": 5.2,
-        "latitude": 14.442,
-        "longitude": -93.2417,
-        "depth_km": 35,
-        "time_ms": 1795521104702,
-        "place": "93 km WSW of Puerto Madero, Mexico",
-        "country_code": "MX",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 5.73
-  },
-  {
-    "country": "",
     "iso_alpha2": "RU",
     "iso_alpha3": "",
     "capital": "",
@@ -991,8 +843,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 18,
-    "avg_magnitude": 5.5,
+    "earthquake_count": 21,
+    "avg_magnitude": 5.49,
     "strongest_earthquake": {
       "magnitude": 7.4,
       "date": "2026-11-30",
@@ -1001,7 +853,7 @@
       "longitude": 177.1494
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 24,
+    "max_felt_reports": 29,
     "tsunami_warning_issued": true,
     "significant_events_count": 2,
     "exposed_airports": [
@@ -1025,12 +877,58 @@
             "exposure_contribution": 5.19,
             "pga_g": 0.051896,
             "mmi": 4.2
+          },
+          {
+            "earthquake_id": "us7000u64g",
+            "magnitude": 5.2,
+            "latitude": 52.29,
+            "longitude": 159.5108,
+            "depth_km": 47.512,
+            "time_ms": 1797260004640,
+            "place": "103 km SE of Vilyuchinsk, Russia",
+            "distance_km": 121.0,
+            "exposure_contribution": 0.78,
+            "pga_g": null,
+            "mmi": null
           }
         ],
-        "exposure_score": 5.19
+        "exposure_score": 5.97
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u6a3",
+        "magnitude": 5.3,
+        "latitude": 59.3804,
+        "longitude": 163.9549,
+        "depth_km": 10,
+        "time_ms": 1797315717042,
+        "place": "52 km ENE of Ossora, Russia",
+        "country_code": "RU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u64g",
+        "magnitude": 5.2,
+        "latitude": 52.29,
+        "longitude": 159.5108,
+        "depth_km": 47.512,
+        "time_ms": 1797260004640,
+        "place": "103 km SE of Vilyuchinsk, Russia",
+        "country_code": "RU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u63y",
+        "magnitude": 5.7,
+        "latitude": 59.4069,
+        "longitude": 163.8266,
+        "depth_km": 10,
+        "time_ms": 1797242903499,
+        "place": "46 km ENE of Ossora, Russia",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
       {
         "id": "us7000u61d",
         "magnitude": 5.4,
@@ -1056,11 +954,11 @@
       {
         "id": "us6000uh2w",
         "magnitude": 5.1,
-        "latitude": 51.4854,
-        "longitude": 176.4513,
+        "latitude": 51.4681,
+        "longitude": 176.486,
         "depth_km": 10,
-        "time_ms": 1796768030564,
-        "place": "269 km SE of Attu Station, Alaska",
+        "time_ms": 1796768030548,
+        "place": "272 km SE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
@@ -1221,16 +1119,164 @@
       {
         "id": "us6000ubw3",
         "magnitude": 5.2,
-        "latitude": 51.4069,
-        "longitude": 172.8455,
+        "latitude": 51.4065,
+        "longitude": 172.8489,
         "depth_km": 10,
-        "time_ms": 1795037327364,
+        "time_ms": 1795037327370,
         "place": "161 km S of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 5.19
+    "seismic_hub_risk_score": 5.97
+  },
+  {
+    "country": "",
+    "iso_alpha2": "MX",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 4,
+    "avg_magnitude": 5.7,
+    "strongest_earthquake": {
+      "magnitude": 6.8,
+      "date": "2026-11-30",
+      "depth_km": 127,
+      "latitude": 16.4652,
+      "longitude": -93.6344
+    },
+    "highest_pager_alert": "green",
+    "max_felt_reports": 177,
+    "tsunami_warning_issued": true,
+    "significant_events_count": 1,
+    "exposed_airports": [
+      {
+        "name": "Bahías de Huatulco International Airport",
+        "iata_code": "HUX",
+        "latitude": 15.775437,
+        "longitude": -96.260456,
+        "municipality": "Huatulco",
+        "closest_quake_distance_km": 57.1,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u61z",
+            "magnitude": 5.1,
+            "latitude": 16.248,
+            "longitude": -96.469,
+            "depth_km": 10,
+            "time_ms": 1797199790130,
+            "place": "5 km NE of San Andrés Paxtlán, Mexico",
+            "distance_km": 57.1,
+            "exposure_contribution": 2.24,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 2.24
+      },
+      {
+        "name": "Xoxocotlán International Airport",
+        "iata_code": "OAX",
+        "latitude": 16.998773,
+        "longitude": -96.726092,
+        "municipality": "Oaxaca",
+        "closest_quake_distance_km": 87.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u61z",
+            "magnitude": 5.1,
+            "latitude": 16.248,
+            "longitude": -96.469,
+            "depth_km": 10,
+            "time_ms": 1797199790130,
+            "place": "5 km NE of San Andrés Paxtlán, Mexico",
+            "distance_km": 87.9,
+            "exposure_contribution": 1.24,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 1.24
+      },
+      {
+        "name": "Carlos Rovirosa Pérez International Airport",
+        "iata_code": "VSA",
+        "latitude": 17.994283,
+        "longitude": -92.818199,
+        "municipality": "Villahermosa",
+        "closest_quake_distance_km": 190.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000uei4",
+            "magnitude": 6.8,
+            "latitude": 16.4652,
+            "longitude": -93.6344,
+            "depth_km": 127,
+            "time_ms": 1796045759722,
+            "place": "3 km S of Nueva Palestina, Mexico",
+            "distance_km": 190.8,
+            "exposure_contribution": 1.85,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 1.85
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u61z",
+        "magnitude": 5.1,
+        "latitude": 16.248,
+        "longitude": -96.469,
+        "depth_km": 10,
+        "time_ms": 1797199790130,
+        "place": "5 km NE of San Andrés Paxtlán, Mexico",
+        "country_code": "MX",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uei4",
+        "magnitude": 6.8,
+        "latitude": 16.4652,
+        "longitude": -93.6344,
+        "depth_km": 127,
+        "time_ms": 1796045759722,
+        "place": "3 km S of Nueva Palestina, Mexico",
+        "country_code": "MX",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000udq5",
+        "magnitude": 5.7,
+        "latitude": 19.7952,
+        "longitude": -109.3733,
+        "depth_km": 10,
+        "time_ms": 1795706803927,
+        "place": "Revilla Gigedo Islands region",
+        "country_code": "MX",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ud6z",
+        "magnitude": 5.2,
+        "latitude": 14.442,
+        "longitude": -93.2417,
+        "depth_km": 35,
+        "time_ms": 1795521104702,
+        "place": "93 km WSW of Puerto Madero, Mexico",
+        "country_code": "MX",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 5.33
   },
   {
     "country": "",
@@ -1530,11 +1576,11 @@
       {
         "id": "us6000ucwd",
         "magnitude": 5,
-        "latitude": -4.7591,
-        "longitude": 153.6467,
-        "depth_km": 98.944,
-        "time_ms": 1795407499641,
-        "place": "159 km ESE of Kokopo, Papua New Guinea",
+        "latitude": -4.8331,
+        "longitude": 153.5953,
+        "depth_km": 115.538,
+        "time_ms": 1795407501163,
+        "place": "156 km ESE of Kokopo, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
       },
@@ -1576,14 +1622,14 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 24,
-    "avg_magnitude": 5.28,
+    "earthquake_count": 21,
+    "avg_magnitude": 5.31,
     "strongest_earthquake": {
       "magnitude": 6.6,
       "date": "2026-11-16",
       "depth_km": 68,
-      "latitude": -6.0317,
-      "longitude": 131.4642
+      "latitude": -6.0351,
+      "longitude": 131.5115
     },
     "highest_pager_alert": "green",
     "max_felt_reports": 10,
@@ -1729,23 +1775,23 @@
         "latitude": -0.785964,
         "longitude": 100.280384,
         "municipality": "Padang (Katapiang)",
-        "closest_quake_distance_km": 44.1,
+        "closest_quake_distance_km": 44.9,
         "nearby_quakes": [
           {
             "earthquake_id": "us6000uf1n",
             "magnitude": 5,
-            "latitude": -0.6007,
-            "longitude": 99.9295,
-            "depth_km": 111.281,
-            "time_ms": 1796217468163,
-            "place": "21 km W of Pariaman, Indonesia",
-            "distance_km": 44.1,
-            "exposure_contribution": 0.7,
+            "latitude": -0.6022,
+            "longitude": 99.9207,
+            "depth_km": 89.57,
+            "time_ms": 1796217465778,
+            "place": "22 km W of Pariaman, Indonesia",
+            "distance_km": 44.9,
+            "exposure_contribution": 0.92,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 0.7
+        "exposure_score": 0.92
       }
     ],
     "earthquakes": [
@@ -1851,11 +1897,11 @@
       {
         "id": "us6000uf1n",
         "magnitude": 5,
-        "latitude": -0.6007,
-        "longitude": 99.9295,
-        "depth_km": 111.281,
-        "time_ms": 1796217468163,
-        "place": "21 km W of Pariaman, Indonesia",
+        "latitude": -0.6022,
+        "longitude": 99.9207,
+        "depth_km": 89.57,
+        "time_ms": 1796217465778,
+        "place": "22 km W of Pariaman, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
       },
@@ -1972,49 +2018,16 @@
       {
         "id": "us7000tymu",
         "magnitude": 6.6,
-        "latitude": -6.0317,
-        "longitude": 131.4642,
+        "latitude": -6.0351,
+        "longitude": 131.5115,
         "depth_km": 68,
-        "time_ms": 1794863480491,
-        "place": "149 km WSW of Tual, Indonesia",
+        "time_ms": 1794863480406,
+        "place": "144 km WSW of Tual, Indonesia",
         "country_code": "ID",
         "shakemap_available": true
-      },
-      {
-        "id": "us7000tyg6",
-        "magnitude": 5,
-        "latitude": -5.9198,
-        "longitude": 128.7226,
-        "depth_km": 318.061,
-        "time_ms": 1794775917544,
-        "place": "253 km SSE of Ambon, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000tyf4",
-        "magnitude": 5.1,
-        "latitude": 1.7296,
-        "longitude": 122.1839,
-        "depth_km": 484.486,
-        "time_ms": 1794757274666,
-        "place": "164 km NW of Gorontalo, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000ty6n",
-        "magnitude": 5.1,
-        "latitude": 3.2464,
-        "longitude": 92.7042,
-        "depth_km": 10,
-        "time_ms": 1794625168730,
-        "place": "off the west coast of northern Sumatra",
-        "country_code": "ID",
-        "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 3.79
+    "seismic_hub_risk_score": 4.01
   },
   {
     "country": "",
@@ -2039,7 +2052,7 @@
       "longitude": 96.6398
     },
     "highest_pager_alert": "yellow",
-    "max_felt_reports": 6,
+    "max_felt_reports": 8,
     "tsunami_warning_issued": false,
     "significant_events_count": 2,
     "exposed_airports": [
@@ -2188,8 +2201,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 4,
-    "avg_magnitude": 5.28,
+    "earthquake_count": 3,
+    "avg_magnitude": 5.37,
     "strongest_earthquake": {
       "magnitude": 5.8,
       "date": "2026-11-18",
@@ -2208,21 +2221,8 @@
         "latitude": 13.485,
         "longitude": 144.797282,
         "municipality": "Hagåtña",
-        "closest_quake_distance_km": 33.8,
+        "closest_quake_distance_km": 176.9,
         "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ud73",
-            "magnitude": 5,
-            "latitude": 13.5637,
-            "longitude": 144.4957,
-            "depth_km": 107.571,
-            "time_ms": 1795521313018,
-            "place": "24 km WNW of Piti Village, Guam",
-            "distance_km": 33.8,
-            "exposure_contribution": 0.77,
-            "pga_g": null,
-            "mmi": null
-          },
           {
             "earthquake_id": "us7000tz1a",
             "magnitude": 5.3,
@@ -2250,7 +2250,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 2.2
+        "exposure_score": 1.43
       }
     ],
     "earthquakes": [
@@ -2262,17 +2262,6 @@
         "depth_km": 10,
         "time_ms": 1797152131659,
         "place": "212 km ESE of Yigo Village, Guam",
-        "country_code": "GU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ud73",
-        "magnitude": 5,
-        "latitude": 13.5637,
-        "longitude": 144.4957,
-        "depth_km": 107.571,
-        "time_ms": 1795521313018,
-        "place": "24 km WNW of Piti Village, Guam",
         "country_code": "GU",
         "shakemap_available": false
       },
@@ -2299,179 +2288,7 @@
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 2.2
-  },
-  {
-    "country": "",
-    "iso_alpha2": "PH",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 5,
-    "avg_magnitude": 5.3,
-    "strongest_earthquake": {
-      "magnitude": 5.5,
-      "date": "2026-11-15",
-      "depth_km": 35,
-      "latitude": 9.6799,
-      "longitude": 126.11
-    },
-    "highest_pager_alert": null,
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 0,
-    "exposed_airports": [
-      {
-        "name": "Francisco Bangoy International Airport",
-        "iata_code": "DVO",
-        "latitude": 7.12552,
-        "longitude": 125.646004,
-        "municipality": "Davao",
-        "closest_quake_distance_km": 154.7,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000ty9l",
-            "magnitude": 5,
-            "latitude": 8.3992,
-            "longitude": 126.2106,
-            "depth_km": 154.066,
-            "time_ms": 1794672262200,
-            "place": "7 km SE of Tagbina, Philippines",
-            "distance_km": 154.7,
-            "exposure_contribution": 0.25,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000uc96",
-            "magnitude": 5.2,
-            "latitude": 5.4146,
-            "longitude": 125.3096,
-            "depth_km": 83.124,
-            "time_ms": 1795180144811,
-            "place": "17 km W of Sarangani, Philippines",
-            "distance_km": 193.8,
-            "exposure_contribution": 0.34,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.6
-      },
-      {
-        "name": "General Santos International Airport",
-        "iata_code": "GES",
-        "latitude": 6.057208,
-        "longitude": 125.096243,
-        "municipality": "General Santos",
-        "closest_quake_distance_km": 75.3,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000uc96",
-            "magnitude": 5.2,
-            "latitude": 5.4146,
-            "longitude": 125.3096,
-            "depth_km": 83.124,
-            "time_ms": 1795180144811,
-            "place": "17 km W of Sarangani, Philippines",
-            "distance_km": 75.3,
-            "exposure_contribution": 0.98,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.98
-      },
-      {
-        "name": "Laguindingan International Airport",
-        "iata_code": "CGY",
-        "latitude": 8.612203,
-        "longitude": 124.456496,
-        "municipality": "Laguindingan",
-        "closest_quake_distance_km": 194.4,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000ty9l",
-            "magnitude": 5,
-            "latitude": 8.3992,
-            "longitude": 126.2106,
-            "depth_km": 154.066,
-            "time_ms": 1794672262200,
-            "place": "7 km SE of Tagbina, Philippines",
-            "distance_km": 194.4,
-            "exposure_contribution": 0.2,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.2
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us6000uh77",
-        "magnitude": 5.3,
-        "latitude": 3.8238,
-        "longitude": 122.9091,
-        "depth_km": 544.101,
-        "time_ms": 1796814438213,
-        "place": "268 km SSE of Tabiauan, Philippines",
-        "country_code": "PH",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uc96",
-        "magnitude": 5.2,
-        "latitude": 5.4146,
-        "longitude": 125.3096,
-        "depth_km": 83.124,
-        "time_ms": 1795180144811,
-        "place": "17 km W of Sarangani, Philippines",
-        "country_code": "PH",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ud0r",
-        "magnitude": 5.5,
-        "latitude": 9.6799,
-        "longitude": 126.11,
-        "depth_km": 35,
-        "time_ms": 1794750135042,
-        "place": "8 km S of Union, Philippines",
-        "country_code": "PH",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000tyek",
-        "magnitude": 5.5,
-        "latitude": 9.8669,
-        "longitude": 126.2599,
-        "depth_km": 35,
-        "time_ms": 1794750099470,
-        "place": "17 km E of Pilar, Philippines",
-        "country_code": "PH",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000ty9l",
-        "magnitude": 5,
-        "latitude": 8.3992,
-        "longitude": 126.2106,
-        "depth_km": 154.066,
-        "time_ms": 1794672262200,
-        "place": "7 km SE of Tagbina, Philippines",
-        "country_code": "PH",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 1.78
+    "seismic_hub_risk_score": 1.43
   },
   {
     "country": "",
@@ -2486,8 +2303,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 6,
-    "avg_magnitude": 5.35,
+    "earthquake_count": 7,
+    "avg_magnitude": 5.34,
     "strongest_earthquake": {
       "magnitude": 6.5,
       "date": "2026-11-23",
@@ -2539,6 +2356,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u6e1",
+        "magnitude": 5.3,
+        "latitude": -15.9244,
+        "longitude": 167.218,
+        "depth_km": 34.061,
+        "time_ms": 1797361947705,
+        "place": "24 km NW of Norsup, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
       {
         "id": "us6000uezw",
         "magnitude": 5.3,
@@ -2621,8 +2449,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 5,
-    "avg_magnitude": 5.2,
+    "earthquake_count": 6,
+    "avg_magnitude": 5.18,
     "strongest_earthquake": {
       "magnitude": 5.5,
       "date": "2026-12-06",
@@ -2661,6 +2489,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u639",
+        "magnitude": 5.1,
+        "latitude": -7.5759,
+        "longitude": 156.0153,
+        "depth_km": 95.477,
+        "time_ms": 1797224158474,
+        "place": "108 km WNW of Gizo, Solomon Islands",
+        "country_code": "SB",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u5za",
         "magnitude": 5.1,
@@ -2733,7 +2572,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 8,
-    "avg_magnitude": 5.31,
+    "avg_magnitude": 5.28,
     "strongest_earthquake": {
       "magnitude": 6.4,
       "date": "2026-12-04",
@@ -2772,6 +2611,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u62m",
+        "magnitude": 5.2,
+        "latitude": -15.6923,
+        "longitude": -173.1255,
+        "depth_km": 10,
+        "time_ms": 1797214163581,
+        "place": "77 km ENE of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
       {
         "id": "us6000uhe5",
         "magnitude": 5.1,
@@ -2848,17 +2698,6 @@
         "place": "265 km WNW of Houma, Tonga",
         "country_code": "TO",
         "shakemap_available": false
-      },
-      {
-        "id": "us7000tyca",
-        "magnitude": 5.5,
-        "latitude": -19.5159,
-        "longitude": -177.8542,
-        "depth_km": 450.741,
-        "time_ms": 1794719701238,
-        "place": "Fiji region",
-        "country_code": "TO",
-        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 0.43
