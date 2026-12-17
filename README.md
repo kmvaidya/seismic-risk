@@ -76,17 +76,17 @@ curl "http://localhost:8000/risk?min_magnitude=4.0&days=14&format=csv"
 *Updated daily by [GitHub Actions](https://github.com/kmvaidya/seismic-risk/actions/workflows/daily-report.yml). View the [interactive map](https://kmvaidya.github.io/seismic-risk/latest.html).*
 
 <!-- LATEST_RESULTS_START -->
-*Last updated: 2026-12-16 16:30 UTC*
+*Last updated: 2026-12-17 12:07 UTC*
 
 | # | Country | ISO | Score | Trend | Quakes | Airports | Alert |
 |--:|:--------|:----|------:|:------|-------:|---------:|:------|
-| 1 |  |  | 18.7 | +18.2 | 9 | 18 | - |
+| 1 |  |  | 18.4 | +18.0 | 9 | 17 | - |
 | 2 |  |  | 17.9 | +17.4 | 4 | 8 | green |
-| 3 |  |  | 6.0 | +5.5 | 21 | 1 | green |
-| 4 |  |  | 5.3 | +4.9 | 4 | 3 | green |
-| 5 |  |  | 4.6 | +4.2 | 5 | 2 | green |
-| 6 |  |  | 4.5 | +4.1 | 7 | 1 | - |
-| 7 |  |  | 4.0 | +3.6 | 21 | 6 | green |
+| 3 |  |  | 6.0 | +5.5 | 23 | 1 | green |
+| 4 |  |  | 5.3 | +4.9 | 5 | 3 | green |
+| 5 |  |  | 4.5 | +4.1 | 7 | 1 | - |
+| 6 |  |  | 4.0 | +3.6 | 20 | 6 | - |
+| 7 |  |  | 3.7 | +3.3 | 4 | 2 | green |
 | 8 |  |  | 3.1 | +2.7 | 5 | 3 | yellow |
 | 9 |  |  | 1.4 | +1.0 | 3 | 1 | - |
 | 10 |  |  | 0.7 | ~ | 7 | 1 | green |
