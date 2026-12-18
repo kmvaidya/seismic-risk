@@ -1,9 +1,9 @@
 # Seismic Risk Report
-Generated: 2026-12-17 12:07 UTC
+Generated: 2026-12-18 11:48 UTC
 
 ## Trend Summary
 
-Based on 89 snapshots (2026-09-17 to 2026-12-17).
+Based on 89 snapshots (2026-09-18 to 2026-12-18).
 
 
 **Top score changes**:
@@ -12,11 +12,11 @@ Based on 89 snapshots (2026-09-17 to 2026-12-17).
 
 **Top airport exposure changes**:
 
-- Captain Renán Elías Olivera International Airport (PIO, ): -0.9
-- Antonio B. Won Pat International Airport (GUM, ): +0.0
 - Narita International Airport (NRT, ): 0.0
 - Ibaraki Airport (IBR, ): 0.0
 - New Chitose Airport (CTS, ): 0.0
+- Hakodate Airport (HKD, ): 0.0
+- Fukuoka Airport (FUK, ): 0.0
 
 ## Country Summary
 
@@ -27,12 +27,12 @@ Based on 89 snapshots (2026-09-17 to 2026-12-17).
 |  |  |  | 6.0 | ~ | 5.5 | M7.4 (2026-11-30) | 23 | 1 | green | Yes | 2 |
 |  |  |  | 5.3 | ~ | 5.6 | M6.8 (2026-11-30) | 5 | 3 | green | Yes | 1 |
 |  |  |  | 4.5 | ~ | 5.2 | M5.8 (2026-11-18) | 7 | 1 | - | No | 0 |
-|  |  |  | 4.0 | ~ | 5.2 | M5.8 (2026-11-18) | 20 | 6 | - | No | 0 |
+|  |  |  | 4.0 | ~ | 5.2 | M5.8 (2026-11-18) | 21 | 6 | - | No | 0 |
 |  |  |  | 3.7 | ~ | 5.8 | M6.7 (2026-11-21) | 4 | 2 | green | Yes | 1 |
 |  |  |  | 3.1 | ~ | 5.3 | M5.7 (2026-11-21) | 5 | 3 | yellow | No | 2 |
 |  |  |  | 1.4 | ~ | 5.4 | M5.8 (2026-11-18) | 3 | 1 | - | No | 0 |
 |  |  |  | 0.7 | ~ | 5.3 | M6.5 (2026-11-23) | 7 | 1 | green | Yes | 1 |
-|  |  |  | 0.6 | ~ | 5.2 | M5.5 (2026-12-06) | 6 | 1 | - | No | 0 |
+|  |  |  | 0.6 | ~ | 5.2 | M5.5 (2026-12-06) | 5 | 1 | - | No | 0 |
 |  |  |  | 0.4 | ~ | 5.3 | M6.4 (2026-12-04) | 8 | 1 | green | No | 1 |
 
 ## Airport Details
@@ -76,10 +76,10 @@ Based on 89 snapshots (2026-09-17 to 2026-12-17).
 | Yogyakarta International Airport | YIA | Yogyakarta |  | 0.3 | ~ | - | 175.9 | 1 |
 | Juanda International Airport | SUB | Surabaya |  | 0.3 | ~ | - | 147.5 | 2 |
 | Jorge Chávez International Airport | LIM | Lima |  | 2.5 | ~ | - | 174.0 | 3 |
-| Captain Renán Elías Olivera International Airport | PIO | Pisco |  | 1.3 | -0.9 | - | 155.7 | 1 |
+| Captain Renán Elías Olivera International Airport | PIO | Pisco |  | 1.3 | ~ | - | 155.7 | 1 |
 | Ürümqi Tianshan International Airport | URC | Ürümqi |  | 1.6 | ~ | - | 68.3 | 1 |
 | Xishuangbanna Gasa International Airport | JHG | Jinghong (Gasa) |  | 1.0 | ~ | - | 104.8 | 1 |
-| Lanzhou Zhongchuan International Airport | LHW | Lanzhou (Yongdeng) |  | 0.6 | ~ | - | 173.7 | 1 |
+| Lanzhou Zhongchuan International Airport | LHW | Lanzhou (Yongdeng) |  | 0.6 | ~ | - | 173.9 | 1 |
 | Antonio B. Won Pat International Airport | GUM | Hagåtña |  | 1.4 | ~ | - | 173.7 | 2 |
 | Bauerfield International Airport | VLI | Port Vila |  | 0.7 | ~ | - | 159.2 | 2 |
 | Honiara International Airport | HIR | Honiara |  | 0.6 | ~ | - | 126.0 | 1 |
