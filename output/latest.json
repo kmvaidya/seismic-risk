@@ -22,7 +22,7 @@
       "longitude": -166.6302
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 29159,
+    "max_felt_reports": 29161,
     "tsunami_warning_issued": true,
     "significant_events_count": 3,
     "exposed_airports": [
@@ -615,7 +615,7 @@
       "longitude": 177.1494
     },
     "highest_pager_alert": "yellow",
-    "max_felt_reports": 40,
+    "max_felt_reports": 42,
     "tsunami_warning_issued": true,
     "significant_events_count": 3,
     "exposed_airports": [
@@ -1120,7 +1120,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 21,
-    "avg_magnitude": 5.25,
+    "avg_magnitude": 5.28,
     "strongest_earthquake": {
       "magnitude": 5.9,
       "date": "2026-12-18",
@@ -1293,6 +1293,17 @@
     ],
     "earthquakes": [
       {
+        "id": "us7000u78j",
+        "magnitude": 5.7,
+        "latitude": -5.059,
+        "longitude": 130.4188,
+        "depth_km": 10,
+        "time_ms": 1797660181622,
+        "place": "252 km SE of Masohi, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": true
+      },
+      {
         "id": "us7000u6yx",
         "magnitude": 5.9,
         "latitude": -9.4871,
@@ -1316,12 +1327,12 @@
       },
       {
         "id": "us7000u5ua",
-        "magnitude": 5.4,
-        "latitude": 2.803,
-        "longitude": 126.5693,
-        "depth_km": 51.345,
-        "time_ms": 1797074440920,
-        "place": "199 km NW of Tobelo, Indonesia",
+        "magnitude": 5.5,
+        "latitude": 2.7506,
+        "longitude": 126.6628,
+        "depth_km": 37.381,
+        "time_ms": 1797074438879,
+        "place": "187 km NW of Tobelo, Indonesia",
         "country_code": "ID",
         "shakemap_available": true
       },
@@ -1511,17 +1522,6 @@
         "place": "225 km NW of Tobelo, Indonesia",
         "country_code": "ID",
         "shakemap_available": true
-      },
-      {
-        "id": "us6000ubxb",
-        "magnitude": 5.2,
-        "latitude": 0.4839,
-        "longitude": 96.6045,
-        "depth_km": 10,
-        "time_ms": 1795052088108,
-        "place": "133 km W of Teluk Dalam, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 4.01
@@ -1921,6 +1921,260 @@
       }
     ],
     "seismic_hub_risk_score": 2.45
+  },
+  {
+    "country": "",
+    "iso_alpha2": "PH",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 3,
+    "avg_magnitude": 5.17,
+    "strongest_earthquake": {
+      "magnitude": 5.3,
+      "date": "2026-12-09",
+      "depth_km": 544.1,
+      "latitude": 3.8238,
+      "longitude": 122.9091
+    },
+    "highest_pager_alert": null,
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 0,
+    "exposed_airports": [
+      {
+        "name": "Francisco Bangoy International Airport",
+        "iata_code": "DVO",
+        "latitude": 7.12552,
+        "longitude": 125.646004,
+        "municipality": "Davao",
+        "closest_quake_distance_km": 182.5,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u5u2",
+            "magnitude": 5,
+            "latitude": 5.4958,
+            "longitude": 125.4495,
+            "depth_km": 204.392,
+            "time_ms": 1797067667263,
+            "place": "9 km SSE of Bukid, Philippines",
+            "distance_km": 182.5,
+            "exposure_contribution": 0.16,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us6000uc96",
+            "magnitude": 5.2,
+            "latitude": 5.4146,
+            "longitude": 125.3096,
+            "depth_km": 83.124,
+            "time_ms": 1795180144811,
+            "place": "17 km W of Sarangani, Philippines",
+            "distance_km": 193.8,
+            "exposure_contribution": 0.34,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.51
+      },
+      {
+        "name": "General Santos International Airport",
+        "iata_code": "GES",
+        "latitude": 6.057208,
+        "longitude": 125.096243,
+        "municipality": "General Santos",
+        "closest_quake_distance_km": 73.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u5u2",
+            "magnitude": 5,
+            "latitude": 5.4958,
+            "longitude": 125.4495,
+            "depth_km": 204.392,
+            "time_ms": 1797067667263,
+            "place": "9 km SSE of Bukid, Philippines",
+            "distance_km": 73.6,
+            "exposure_contribution": 0.26,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us6000uc96",
+            "magnitude": 5.2,
+            "latitude": 5.4146,
+            "longitude": 125.3096,
+            "depth_km": 83.124,
+            "time_ms": 1795180144811,
+            "place": "17 km W of Sarangani, Philippines",
+            "distance_km": 75.3,
+            "exposure_contribution": 0.98,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 1.23
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u5u2",
+        "magnitude": 5,
+        "latitude": 5.4958,
+        "longitude": 125.4495,
+        "depth_km": 204.392,
+        "time_ms": 1797067667263,
+        "place": "9 km SSE of Bukid, Philippines",
+        "country_code": "PH",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uh77",
+        "magnitude": 5.3,
+        "latitude": 3.8238,
+        "longitude": 122.9091,
+        "depth_km": 544.101,
+        "time_ms": 1796814438213,
+        "place": "268 km SSE of Tabiauan, Philippines",
+        "country_code": "PH",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uc96",
+        "magnitude": 5.2,
+        "latitude": 5.4146,
+        "longitude": 125.3096,
+        "depth_km": 83.124,
+        "time_ms": 1795180144811,
+        "place": "17 km W of Sarangani, Philippines",
+        "country_code": "PH",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 1.74
+  },
+  {
+    "country": "",
+    "iso_alpha2": "GT",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 3,
+    "avg_magnitude": 5.27,
+    "strongest_earthquake": {
+      "magnitude": 5.5,
+      "date": "2026-12-19",
+      "depth_km": 35,
+      "latitude": 13.7809,
+      "longitude": -91.9133
+    },
+    "highest_pager_alert": null,
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 0,
+    "exposed_airports": [
+      {
+        "name": "La Aurora International Airport",
+        "iata_code": "GUA",
+        "latitude": 14.582896,
+        "longitude": -90.527515,
+        "municipality": "Guatemala City",
+        "closest_quake_distance_km": 159.4,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u78b",
+            "magnitude": 5.3,
+            "latitude": 13.8943,
+            "longitude": -91.8242,
+            "depth_km": 35,
+            "time_ms": 1797653551922,
+            "place": "45 km SSE of Champerico, Guatemala",
+            "distance_km": 159.4,
+            "exposure_contribution": 0.6,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us7000u78e",
+            "magnitude": 5.5,
+            "latitude": 13.7809,
+            "longitude": -91.9133,
+            "depth_km": 35,
+            "time_ms": 1797656206701,
+            "place": "56 km S of Champerico, Guatemala",
+            "distance_km": 174.0,
+            "exposure_contribution": 0.66,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us6000ug75",
+            "magnitude": 5,
+            "latitude": 15.704,
+            "longitude": -91.877,
+            "depth_km": 226.58,
+            "time_ms": 1796605725482,
+            "place": "6 km WNW of Santa Ana Huista, Guatemala",
+            "distance_km": 191.1,
+            "exposure_contribution": 0.14,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 1.4
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u78e",
+        "magnitude": 5.5,
+        "latitude": 13.7809,
+        "longitude": -91.9133,
+        "depth_km": 35,
+        "time_ms": 1797656206701,
+        "place": "56 km S of Champerico, Guatemala",
+        "country_code": "GT",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000u78b",
+        "magnitude": 5.3,
+        "latitude": 13.8943,
+        "longitude": -91.8242,
+        "depth_km": 35,
+        "time_ms": 1797653551922,
+        "place": "45 km SSE of Champerico, Guatemala",
+        "country_code": "GT",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ug75",
+        "magnitude": 5,
+        "latitude": 15.704,
+        "longitude": -91.877,
+        "depth_km": 226.58,
+        "time_ms": 1796605725482,
+        "place": "6 km WNW of Santa Ana Huista, Guatemala",
+        "country_code": "GT",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 1.4
   },
   {
     "country": "",
