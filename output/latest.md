@@ -1,22 +1,22 @@
 # Seismic Risk Report
-Generated: 2026-12-20 11:25 UTC
+Generated: 2026-12-21 13:53 UTC
 
 ## Trend Summary
 
-Based on 89 snapshots (2026-09-20 to 2026-12-20).
+Based on 89 snapshots (2026-09-21 to 2026-12-21).
 
 
 **Top score changes**:
 
--  (): 0.0
+-  (): +0.2
 
 **Top airport exposure changes**:
 
+- Lanzhou Zhongchuan International Airport (LHW, ): -0.0
 - Hollywood Burbank/Bob Hope Airport (BUR, ): 0.0
 - Los Angeles International Airport (LAX, ): 0.0
 - Long Beach International Airport (LGB, ): 0.0
 - Ontario International Airport (ONT, ): 0.0
-- Palm Springs International Airport (PSP, ): 0.0
 
 ## Country Summary
 
@@ -27,14 +27,13 @@ Based on 89 snapshots (2026-09-20 to 2026-12-20).
 |  |  |  | 6.0 | ~ | 5.5 | M7.4 (2026-11-30) | 25 | 1 | yellow | Yes | 3 |
 |  |  |  | 5.3 | ~ | 5.5 | M6.8 (2026-11-30) | 6 | 3 | green | Yes | 1 |
 |  |  |  | 4.0 | ~ | 5.3 | M5.9 (2026-12-18) | 21 | 6 | - | No | 0 |
-|  |  |  | 3.1 | ~ | 5.3 | M5.7 (2026-11-21) | 5 | 3 | yellow | No | 2 |
+|  |  |  | 3.1 | ~ | 5.3 | M5.7 (2026-11-21) | 5 | 3 | yellow | No | 1 |
 |  |  |  | 2.7 | ~ | 5.1 | M5.1 (2026-12-13) | 6 | 1 | - | No | 0 |
-|  |  |  | 2.5 | ~ | 5.7 | M6.7 (2026-11-21) | 3 | 1 | green | Yes | 1 |
-|  |  |  | 1.7 | ~ | 5.2 | M5.3 (2026-12-09) | 3 | 2 | - | No | 0 |
+|  |  |  | 2.5 | ~ | 5.7 | M6.7 (2026-11-21) | 3 | 1 | - | No | 0 |
 |  |  |  | 1.4 | ~ | 5.3 | M5.5 (2026-12-19) | 3 | 1 | - | No | 0 |
-|  |  |  | 0.7 | ~ | 5.3 | M6.5 (2026-11-23) | 7 | 1 | green | Yes | 1 |
+|  |  |  | 0.9 | ~ | 5.3 | M6.4 (2026-12-04) | 9 | 2 | green | No | 1 |
+|  |  |  | 0.7 | ~ | 5.4 | M6.5 (2026-11-23) | 6 | 1 | green | Yes | 1 |
 |  |  |  | 0.6 | ~ | 5.2 | M5.5 (2026-12-06) | 5 | 1 | - | No | 0 |
-|  |  |  | 0.4 | ~ | 5.3 | M6.4 (2026-12-04) | 8 | 1 | green | No | 1 |
 
 ## Airport Details
 
@@ -69,12 +68,11 @@ Based on 89 snapshots (2026-09-20 to 2026-12-20).
 | Juanda International Airport | SUB | Surabaya |  | 0.3 | ~ | - | 147.5 | 2 |
 | Ürümqi Tianshan International Airport | URC | Ürümqi |  | 1.6 | ~ | - | 68.3 | 1 |
 | Xishuangbanna Gasa International Airport | JHG | Jinghong (Gasa) |  | 1.0 | ~ | - | 104.8 | 1 |
-| Lanzhou Zhongchuan International Airport | LHW | Lanzhou (Yongdeng) |  | 0.6 | ~ | - | 173.9 | 1 |
+| Lanzhou Zhongchuan International Airport | LHW | Lanzhou (Yongdeng) |  | 0.6 | ~ | - | 175.9 | 1 |
 | Nadzab Tomodachi International Airport | LAE | Lae |  | 2.7 | ~ | - | 44.6 | 1 |
 | Jorge Chávez International Airport | LIM | Lima |  | 2.5 | ~ | - | 174.0 | 3 |
-| General Santos International Airport | GES | General Santos |  | 1.2 | NEW | - | 73.6 | 2 |
-| Francisco Bangoy International Airport | DVO | Davao |  | 0.5 | NEW | - | 182.5 | 2 |
-| La Aurora International Airport | GUA | Guatemala City |  | 1.4 | NEW | - | 159.4 | 3 |
+| La Aurora International Airport | GUA | Guatemala City |  | 1.4 | ~ | - | 159.4 | 3 |
+| Vava'u International Airport | VAV | Vava'u Island |  | 0.5 | NEW | - | 179.6 | 1 |
+| Fua'amotu International Airport | TBU | Nuku'alofa |  | 0.4 | ~ | - | 170.9 | 1 |
 | Bauerfield International Airport | VLI | Port Vila |  | 0.7 | ~ | - | 157.3 | 2 |
 | Honiara International Airport | HIR | Honiara |  | 0.6 | ~ | - | 126.0 | 1 |
-| Fua'amotu International Airport | TBU | Nuku'alofa |  | 0.4 | ~ | - | 170.9 | 1 |

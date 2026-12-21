@@ -281,7 +281,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 7,
-    "avg_magnitude": 5.14,
+    "avg_magnitude": 5.13,
     "strongest_earthquake": {
       "magnitude": 5.7,
       "date": "2026-12-16",
@@ -547,12 +547,12 @@
       },
       {
         "id": "us6000uf0v",
-        "magnitude": 5.1,
-        "latitude": 45.3331,
-        "longitude": 150.7488,
-        "depth_km": 35,
-        "time_ms": 1796205701758,
-        "place": "225 km E of Kuril’sk, Russia",
+        "magnitude": 5,
+        "latitude": 45.4046,
+        "longitude": 150.7901,
+        "depth_km": 43.124,
+        "time_ms": 1796205702932,
+        "place": "229 km E of Kuril’sk, Russia",
         "country_code": "JP",
         "shakemap_available": false
       },
@@ -606,16 +606,16 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 25,
-    "avg_magnitude": 5.53,
+    "avg_magnitude": 5.52,
     "strongest_earthquake": {
       "magnitude": 7.4,
       "date": "2026-11-30",
       "depth_km": 10,
-      "latitude": 51.7693,
-      "longitude": 177.1494
+      "latitude": 51.8675,
+      "longitude": 176.8881
     },
     "highest_pager_alert": "yellow",
-    "max_felt_reports": 42,
+    "max_felt_reports": 44,
     "tsunami_warning_issued": true,
     "significant_events_count": 3,
     "exposed_airports": [
@@ -891,34 +891,34 @@
       },
       {
         "id": "us6000ueea",
-        "magnitude": 5.4,
-        "latitude": 51.5397,
-        "longitude": 176.7658,
-        "depth_km": 19.348,
-        "time_ms": 1796008691468,
-        "place": "284 km ESE of Attu Station, Alaska",
+        "magnitude": 5.3,
+        "latitude": 51.7347,
+        "longitude": 176.7695,
+        "depth_km": 10,
+        "time_ms": 1796008690061,
+        "place": "273 km ESE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
       {
         "id": "us6000uee7",
-        "magnitude": 6,
-        "latitude": 51.9239,
-        "longitude": 177.1265,
+        "magnitude": 5.8,
+        "latitude": 51.9659,
+        "longitude": 177.0727,
         "depth_km": 10,
-        "time_ms": 1796008370907,
-        "place": "287 km ESE of Attu Station, Alaska",
+        "time_ms": 1796008370142,
+        "place": "282 km ESE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
       {
         "id": "us6000uee5",
         "magnitude": 7.4,
-        "latitude": 51.7693,
-        "longitude": 177.1494,
+        "latitude": 51.8675,
+        "longitude": 176.8881,
         "depth_km": 10,
-        "time_ms": 1796008061480,
-        "place": "295 km ESE of Attu Station, Alaska",
+        "time_ms": 1796008061209,
+        "place": "274 km ESE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
@@ -1551,7 +1551,7 @@
     "highest_pager_alert": "yellow",
     "max_felt_reports": 8,
     "tsunami_warning_issued": false,
-    "significant_events_count": 2,
+    "significant_events_count": 1,
     "exposed_airports": [
       {
         "name": "Lanzhou Zhongchuan International Airport",
@@ -1559,23 +1559,23 @@
         "latitude": 36.515202,
         "longitude": 103.620003,
         "municipality": "Lanzhou (Yongdeng)",
-        "closest_quake_distance_km": 173.9,
+        "closest_quake_distance_km": 175.9,
         "nearby_quakes": [
           {
             "earthquake_id": "us7000u61t",
             "magnitude": 5.4,
-            "latitude": 35.844,
-            "longitude": 105.37,
+            "latitude": 35.8327,
+            "longitude": 105.3882,
             "depth_km": 10,
-            "time_ms": 1797196400947,
-            "place": "74 km ENE of Dingxi, China",
-            "distance_km": 173.9,
-            "exposure_contribution": 0.6,
+            "time_ms": 1797196400863,
+            "place": "75 km ENE of Dingxi, China",
+            "distance_km": 175.9,
+            "exposure_contribution": 0.59,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 0.6
+        "exposure_score": 0.59
       },
       {
         "name": "Xishuangbanna Gasa International Airport",
@@ -1630,11 +1630,11 @@
       {
         "id": "us7000u61t",
         "magnitude": 5.4,
-        "latitude": 35.844,
-        "longitude": 105.37,
+        "latitude": 35.8327,
+        "longitude": 105.3882,
         "depth_km": 10,
-        "time_ms": 1797196400947,
-        "place": "74 km ENE of Dingxi, China",
+        "time_ms": 1797196400863,
+        "place": "75 km ENE of Dingxi, China",
         "country_code": "CN",
         "shakemap_available": true
       },
@@ -1683,7 +1683,7 @@
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 3.13
+    "seismic_hub_risk_score": 3.12
   },
   {
     "country": "",
@@ -1829,10 +1829,10 @@
       "latitude": -10.837,
       "longitude": -75.9419
     },
-    "highest_pager_alert": "green",
-    "max_felt_reports": 151,
-    "tsunami_warning_issued": true,
-    "significant_events_count": 1,
+    "highest_pager_alert": null,
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 0,
     "exposed_airports": [
       {
         "name": "Jorge Chávez International Airport",
@@ -1921,145 +1921,6 @@
       }
     ],
     "seismic_hub_risk_score": 2.45
-  },
-  {
-    "country": "",
-    "iso_alpha2": "PH",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 3,
-    "avg_magnitude": 5.17,
-    "strongest_earthquake": {
-      "magnitude": 5.3,
-      "date": "2026-12-09",
-      "depth_km": 544.1,
-      "latitude": 3.8238,
-      "longitude": 122.9091
-    },
-    "highest_pager_alert": null,
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 0,
-    "exposed_airports": [
-      {
-        "name": "Francisco Bangoy International Airport",
-        "iata_code": "DVO",
-        "latitude": 7.12552,
-        "longitude": 125.646004,
-        "municipality": "Davao",
-        "closest_quake_distance_km": 182.5,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u5u2",
-            "magnitude": 5,
-            "latitude": 5.4958,
-            "longitude": 125.4495,
-            "depth_km": 204.392,
-            "time_ms": 1797067667263,
-            "place": "9 km SSE of Bukid, Philippines",
-            "distance_km": 182.5,
-            "exposure_contribution": 0.16,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000uc96",
-            "magnitude": 5.2,
-            "latitude": 5.4146,
-            "longitude": 125.3096,
-            "depth_km": 83.124,
-            "time_ms": 1795180144811,
-            "place": "17 km W of Sarangani, Philippines",
-            "distance_km": 193.8,
-            "exposure_contribution": 0.34,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.51
-      },
-      {
-        "name": "General Santos International Airport",
-        "iata_code": "GES",
-        "latitude": 6.057208,
-        "longitude": 125.096243,
-        "municipality": "General Santos",
-        "closest_quake_distance_km": 73.6,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u5u2",
-            "magnitude": 5,
-            "latitude": 5.4958,
-            "longitude": 125.4495,
-            "depth_km": 204.392,
-            "time_ms": 1797067667263,
-            "place": "9 km SSE of Bukid, Philippines",
-            "distance_km": 73.6,
-            "exposure_contribution": 0.26,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000uc96",
-            "magnitude": 5.2,
-            "latitude": 5.4146,
-            "longitude": 125.3096,
-            "depth_km": 83.124,
-            "time_ms": 1795180144811,
-            "place": "17 km W of Sarangani, Philippines",
-            "distance_km": 75.3,
-            "exposure_contribution": 0.98,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.23
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us7000u5u2",
-        "magnitude": 5,
-        "latitude": 5.4958,
-        "longitude": 125.4495,
-        "depth_km": 204.392,
-        "time_ms": 1797067667263,
-        "place": "9 km SSE of Bukid, Philippines",
-        "country_code": "PH",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uh77",
-        "magnitude": 5.3,
-        "latitude": 3.8238,
-        "longitude": 122.9091,
-        "depth_km": 544.101,
-        "time_ms": 1796814438213,
-        "place": "268 km SSE of Tabiauan, Philippines",
-        "country_code": "PH",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uc96",
-        "magnitude": 5.2,
-        "latitude": 5.4146,
-        "longitude": 125.3096,
-        "depth_km": 83.124,
-        "time_ms": 1795180144811,
-        "place": "17 km W of Sarangani, Philippines",
-        "country_code": "PH",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 1.74
   },
   {
     "country": "",
@@ -2178,6 +2039,185 @@
   },
   {
     "country": "",
+    "iso_alpha2": "TO",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 9,
+    "avg_magnitude": 5.27,
+    "strongest_earthquake": {
+      "magnitude": 6.4,
+      "date": "2026-12-04",
+      "depth_km": 571,
+      "latitude": -21.877,
+      "longitude": -179.6487
+    },
+    "highest_pager_alert": "green",
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 1,
+    "exposed_airports": [
+      {
+        "name": "Fua'amotu International Airport",
+        "iata_code": "TBU",
+        "latitude": -21.241438,
+        "longitude": -175.149164,
+        "municipality": "Nuku'alofa",
+        "closest_quake_distance_km": 170.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000uf5f",
+            "magnitude": 5.1,
+            "latitude": -22.7181,
+            "longitude": -175.6087,
+            "depth_km": 35,
+            "time_ms": 1796238344330,
+            "place": "166 km SSW of ‘Ohonua, Tonga",
+            "distance_km": 170.9,
+            "exposure_contribution": 0.43,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.43
+      },
+      {
+        "name": "Vava'u International Airport",
+        "iata_code": "VAV",
+        "latitude": -18.5853,
+        "longitude": -173.962006,
+        "municipality": "Vava'u Island",
+        "closest_quake_distance_km": 179.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u7f6",
+            "magnitude": 5.2,
+            "latitude": -17.6194,
+            "longitude": -172.5998,
+            "depth_km": 10,
+            "time_ms": 1797772165881,
+            "place": "185 km NE of Neiafu, Tonga",
+            "distance_km": 179.6,
+            "exposure_contribution": 0.45,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.45
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u7f6",
+        "magnitude": 5.2,
+        "latitude": -17.6194,
+        "longitude": -172.5998,
+        "depth_km": 10,
+        "time_ms": 1797772165881,
+        "place": "185 km NE of Neiafu, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u62m",
+        "magnitude": 5.2,
+        "latitude": -15.6923,
+        "longitude": -173.1255,
+        "depth_km": 10,
+        "time_ms": 1797214163581,
+        "place": "77 km ENE of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uhe5",
+        "magnitude": 5.1,
+        "latitude": -15.4948,
+        "longitude": -174.8281,
+        "depth_km": 273.043,
+        "time_ms": 1796868457210,
+        "place": "121 km WNW of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uhdh",
+        "magnitude": 5,
+        "latitude": -30.1991,
+        "longitude": -177.4924,
+        "depth_km": 10,
+        "time_ms": 1796859949493,
+        "place": "Kermadec Islands, New Zealand",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ugx6",
+        "magnitude": 5,
+        "latitude": -17.1496,
+        "longitude": -172.6446,
+        "depth_km": 10,
+        "time_ms": 1796693331251,
+        "place": "180 km SE of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ufsm",
+        "magnitude": 6.4,
+        "latitude": -21.877,
+        "longitude": -179.6487,
+        "depth_km": 571,
+        "time_ms": 1796422557511,
+        "place": "Fiji region",
+        "country_code": "TO",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uf5f",
+        "magnitude": 5.1,
+        "latitude": -22.7181,
+        "longitude": -175.6087,
+        "depth_km": 35,
+        "time_ms": 1796238344330,
+        "place": "166 km SSW of ‘Ohonua, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uegc",
+        "magnitude": 5.2,
+        "latitude": -28.0795,
+        "longitude": -177.7308,
+        "depth_km": 10,
+        "time_ms": 1796022732564,
+        "place": "Kermadec Islands region",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000udmc",
+        "magnitude": 5.2,
+        "latitude": -20.5363,
+        "longitude": -177.7629,
+        "depth_km": 493.861,
+        "time_ms": 1795684965352,
+        "place": "265 km WNW of Houma, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 0.88
+  },
+  {
+    "country": "",
     "iso_alpha2": "VU",
     "iso_alpha3": "",
     "capital": "",
@@ -2189,8 +2229,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 7,
-    "avg_magnitude": 5.34,
+    "earthquake_count": 6,
+    "avg_magnitude": 5.4,
     "strongest_earthquake": {
       "magnitude": 6.5,
       "date": "2026-11-23",
@@ -2289,11 +2329,11 @@
       {
         "id": "us6000udtu",
         "magnitude": 5,
-        "latitude": -14.6253,
-        "longitude": 167.8571,
-        "depth_km": 8.982,
-        "time_ms": 1795745601018,
-        "place": "89 km SSE of Sola, Vanuatu",
+        "latitude": -14.5614,
+        "longitude": 167.9754,
+        "depth_km": 10,
+        "time_ms": 1795745600414,
+        "place": "88 km SSE of Sola, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
       },
@@ -2307,17 +2347,6 @@
         "place": "Vanuatu region",
         "country_code": "VU",
         "shakemap_available": true
-      },
-      {
-        "id": "us6000ucd6",
-        "magnitude": 5,
-        "latitude": -14.8219,
-        "longitude": 167.2269,
-        "depth_km": 115.577,
-        "time_ms": 1795197197871,
-        "place": "29 km NE of Port-Olry, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 0.7
@@ -2432,149 +2461,5 @@
       }
     ],
     "seismic_hub_risk_score": 0.6
-  },
-  {
-    "country": "",
-    "iso_alpha2": "TO",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 8,
-    "avg_magnitude": 5.28,
-    "strongest_earthquake": {
-      "magnitude": 6.4,
-      "date": "2026-12-04",
-      "depth_km": 571,
-      "latitude": -21.877,
-      "longitude": -179.6487
-    },
-    "highest_pager_alert": "green",
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 1,
-    "exposed_airports": [
-      {
-        "name": "Fua'amotu International Airport",
-        "iata_code": "TBU",
-        "latitude": -21.241438,
-        "longitude": -175.149164,
-        "municipality": "Nuku'alofa",
-        "closest_quake_distance_km": 170.9,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000uf5f",
-            "magnitude": 5.1,
-            "latitude": -22.7181,
-            "longitude": -175.6087,
-            "depth_km": 35,
-            "time_ms": 1796238344330,
-            "place": "166 km SSW of ‘Ohonua, Tonga",
-            "distance_km": 170.9,
-            "exposure_contribution": 0.43,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.43
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us7000u62m",
-        "magnitude": 5.2,
-        "latitude": -15.6923,
-        "longitude": -173.1255,
-        "depth_km": 10,
-        "time_ms": 1797214163581,
-        "place": "77 km ENE of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uhe5",
-        "magnitude": 5.1,
-        "latitude": -15.4948,
-        "longitude": -174.8281,
-        "depth_km": 273.043,
-        "time_ms": 1796868457210,
-        "place": "121 km WNW of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uhdh",
-        "magnitude": 5,
-        "latitude": -30.1991,
-        "longitude": -177.4924,
-        "depth_km": 10,
-        "time_ms": 1796859949493,
-        "place": "Kermadec Islands, New Zealand",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ugx6",
-        "magnitude": 5,
-        "latitude": -17.1496,
-        "longitude": -172.6446,
-        "depth_km": 10,
-        "time_ms": 1796693331251,
-        "place": "180 km SE of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ufsm",
-        "magnitude": 6.4,
-        "latitude": -21.877,
-        "longitude": -179.6487,
-        "depth_km": 571,
-        "time_ms": 1796422557511,
-        "place": "Fiji region",
-        "country_code": "TO",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uf5f",
-        "magnitude": 5.1,
-        "latitude": -22.7181,
-        "longitude": -175.6087,
-        "depth_km": 35,
-        "time_ms": 1796238344330,
-        "place": "166 km SSW of ‘Ohonua, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uegc",
-        "magnitude": 5.2,
-        "latitude": -28.1181,
-        "longitude": -178.1296,
-        "depth_km": 93.38,
-        "time_ms": 1796022745239,
-        "place": "Kermadec Islands region",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000udmc",
-        "magnitude": 5.2,
-        "latitude": -20.5363,
-        "longitude": -177.7629,
-        "depth_km": 493.861,
-        "time_ms": 1795684965352,
-        "place": "265 km WNW of Houma, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 0.43
   }
 ]
