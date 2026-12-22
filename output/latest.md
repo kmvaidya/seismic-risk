@@ -1,37 +1,38 @@
 # Seismic Risk Report
-Generated: 2026-12-21 13:53 UTC
+Generated: 2026-12-22 13:14 UTC
 
 ## Trend Summary
 
-Based on 89 snapshots (2026-09-21 to 2026-12-21).
+Based on 89 snapshots (2026-09-22 to 2026-12-22).
 
 
 **Top score changes**:
 
--  (): +0.2
+-  (): 0.0
 
 **Top airport exposure changes**:
 
-- Lanzhou Zhongchuan International Airport (LHW, ): -0.0
 - Hollywood Burbank/Bob Hope Airport (BUR, ): 0.0
 - Los Angeles International Airport (LAX, ): 0.0
 - Long Beach International Airport (LGB, ): 0.0
 - Ontario International Airport (ONT, ): 0.0
+- Palm Springs International Airport (PSP, ): 0.0
 
 ## Country Summary
 
 | Country | ISO | Region | Score | Trend | Avg Mag | Strongest | Quakes | Airports | Alert | Tsunami | Sig. Events |
 |:--------|:----|:-------|------:|:------|--------:|:----------|-------:|---------:|:------|:--------|------------:|
-|  |  |  | 17.9 | ~ | 5.2 | M5.4 (2026-12-04) | 4 | 8 | green | Yes | 3 |
-|  |  |  | 7.2 | ~ | 5.1 | M5.7 (2026-12-16) | 7 | 9 | - | No | 0 |
+|  |  |  | 17.9 | ~ | 5.3 | M5.5 (2026-12-21) | 5 | 8 | green | Yes | 3 |
+|  |  |  | 6.3 | ~ | 5.1 | M5.7 (2026-12-16) | 7 | 7 | - | No | 0 |
 |  |  |  | 6.0 | ~ | 5.5 | M7.4 (2026-11-30) | 25 | 1 | yellow | Yes | 3 |
 |  |  |  | 5.3 | ~ | 5.5 | M6.8 (2026-11-30) | 6 | 3 | green | Yes | 1 |
-|  |  |  | 4.0 | ~ | 5.3 | M5.9 (2026-12-18) | 21 | 6 | - | No | 0 |
-|  |  |  | 3.1 | ~ | 5.3 | M5.7 (2026-11-21) | 5 | 3 | yellow | No | 1 |
+|  |  |  | 4.0 | ~ | 5.3 | M5.9 (2026-12-18) | 22 | 6 | - | No | 0 |
+|  |  |  | 3.1 | ~ | 5.2 | M5.4 (2026-12-13) | 4 | 3 | yellow | No | 1 |
 |  |  |  | 2.7 | ~ | 5.1 | M5.1 (2026-12-13) | 6 | 1 | - | No | 0 |
-|  |  |  | 2.5 | ~ | 5.7 | M6.7 (2026-11-21) | 3 | 1 | - | No | 0 |
 |  |  |  | 1.4 | ~ | 5.3 | M5.5 (2026-12-19) | 3 | 1 | - | No | 0 |
+|  |  |  | 1.1 | ~ | 5.1 | M5.2 (2026-11-28) | 3 | 2 | - | No | 0 |
 |  |  |  | 0.9 | ~ | 5.3 | M6.4 (2026-12-04) | 9 | 2 | green | No | 1 |
+|  |  |  | 0.9 | ~ | 5.5 | M5.8 (2026-12-19) | 3 | 1 | yellow | No | 1 |
 |  |  |  | 0.7 | ~ | 5.4 | M6.5 (2026-11-23) | 6 | 1 | green | Yes | 1 |
 |  |  |  | 0.6 | ~ | 5.2 | M5.5 (2026-12-06) | 5 | 1 | - | No | 0 |
 
@@ -52,8 +53,6 @@ Based on 89 snapshots (2026-09-21 to 2026-12-21).
 | Hakodate Airport | HKD | Hakodate |  | 0.6 | ~ | - | 98.3 | 1 |
 | Sendai Airport | SDJ | Natori |  | 0.5 | ~ | - | 149.8 | 1 |
 | New Chitose Airport | CTS | Sapporo |  | 0.5 | ~ | - | 126.1 | 1 |
-| Tokyo Haneda International Airport | HND | Tokyo |  | 0.5 | ~ | - | 167.2 | 1 |
-| Narita International Airport | NRT | Narita |  | 0.4 | ~ | - | 185.1 | 1 |
 | Aomori Airport | AOJ | Aomori |  | 0.4 | ~ | - | 150.6 | 1 |
 | Ibaraki Airport | IBR | Omitama |  | 0.3 | ~ | - | 197.0 | 1 |
 | Yelizovo Airport | PKC | Petropavlovsk-Kamchatsky |  | 6.0 | ~ | 0.0519 | 66.9 | 2 |
@@ -70,9 +69,11 @@ Based on 89 snapshots (2026-09-21 to 2026-12-21).
 | Xishuangbanna Gasa International Airport | JHG | Jinghong (Gasa) |  | 1.0 | ~ | - | 104.8 | 1 |
 | Lanzhou Zhongchuan International Airport | LHW | Lanzhou (Yongdeng) |  | 0.6 | ~ | - | 175.9 | 1 |
 | Nadzab Tomodachi International Airport | LAE | Lae |  | 2.7 | ~ | - | 44.6 | 1 |
-| Jorge Chávez International Airport | LIM | Lima |  | 2.5 | ~ | - | 174.0 | 3 |
 | La Aurora International Airport | GUA | Guatemala City |  | 1.4 | ~ | - | 159.4 | 3 |
-| Vava'u International Airport | VAV | Vava'u Island |  | 0.5 | NEW | - | 179.6 | 1 |
+| Teniente Benjamín Matienzo International Airport | TUC | San Miguel de Tucumán |  | 0.8 | NEW | - | 106.3 | 1 |
+| Martín Miguel de Güemes International Airport | SLA | Salta |  | 0.3 | NEW | - | 177.7 | 1 |
+| Vava'u International Airport | VAV | Vava'u Island |  | 0.5 | ~ | - | 179.6 | 1 |
 | Fua'amotu International Airport | TBU | Nuku'alofa |  | 0.4 | ~ | - | 170.9 | 1 |
+| Esenboğa International Airport | ESB | Ankara |  | 0.9 | NEW | - | 138.1 | 1 |
 | Bauerfield International Airport | VLI | Port Vila |  | 0.7 | ~ | - | 157.3 | 2 |
 | Honiara International Airport | HIR | Honiara |  | 0.6 | ~ | - | 126.0 | 1 |

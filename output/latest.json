@@ -12,14 +12,14 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 4,
-    "avg_magnitude": 5.2,
+    "earthquake_count": 5,
+    "avg_magnitude": 5.26,
     "strongest_earthquake": {
-      "magnitude": 5.4,
-      "date": "2026-12-04",
-      "depth_km": 17.5,
-      "latitude": 52.7821,
-      "longitude": -166.6302
+      "magnitude": 5.5,
+      "date": "2026-12-21",
+      "depth_km": 118.5,
+      "latitude": 52.2169,
+      "longitude": -174.9995
     },
     "highest_pager_alert": "green",
     "max_felt_reports": 29161,
@@ -221,6 +221,17 @@
     ],
     "earthquakes": [
       {
+        "id": "us7000u7qu",
+        "magnitude": 5.5,
+        "latitude": 52.2169,
+        "longitude": -174.9995,
+        "depth_km": 118.503,
+        "time_ms": 1797886024311,
+        "place": "54 km W of Atka, Alaska",
+        "country_code": "US",
+        "shakemap_available": true
+      },
+      {
         "id": "aka2026yltogv",
         "magnitude": 5.2,
         "latitude": 65.228,
@@ -294,30 +305,6 @@
     "tsunami_warning_issued": false,
     "significant_events_count": 0,
     "exposed_airports": [
-      {
-        "name": "Narita International Airport",
-        "iata_code": "NRT",
-        "latitude": 35.76858,
-        "longitude": 140.388714,
-        "municipality": "Narita",
-        "closest_quake_distance_km": 185.1,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ucky",
-            "magnitude": 5.1,
-            "latitude": 34.1053,
-            "longitude": 140.2973,
-            "depth_km": 10,
-            "time_ms": 1795255745846,
-            "place": "105 km SSE of Tateyama, Japan",
-            "distance_km": 185.1,
-            "exposure_contribution": 0.38,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.38
-      },
       {
         "name": "Ibaraki Airport",
         "iata_code": "IBR",
@@ -439,30 +426,6 @@
         "exposure_score": 0.48
       },
       {
-        "name": "Tokyo Haneda International Airport",
-        "iata_code": "HND",
-        "latitude": 35.549678,
-        "longitude": 139.786958,
-        "municipality": "Tokyo",
-        "closest_quake_distance_km": 167.2,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ucky",
-            "magnitude": 5.1,
-            "latitude": 34.1053,
-            "longitude": 140.2973,
-            "depth_km": 10,
-            "time_ms": 1795255745846,
-            "place": "105 km SSE of Tateyama, Japan",
-            "distance_km": 167.2,
-            "exposure_contribution": 0.46,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.46
-      },
-      {
         "name": "Naha International Airport",
         "iata_code": "OKA",
         "latitude": 26.192437,
@@ -512,6 +475,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u7pn",
+        "magnitude": 5.1,
+        "latitude": 29.1149,
+        "longitude": 141.4622,
+        "depth_km": 54.115,
+        "time_ms": 1797879331717,
+        "place": "Izu Islands, Japan region",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u6fx",
         "magnitude": 5.7,
@@ -577,20 +551,9 @@
         "place": "Bonin Islands, Japan region",
         "country_code": "JP",
         "shakemap_available": false
-      },
-      {
-        "id": "us6000ucky",
-        "magnitude": 5.1,
-        "latitude": 34.1053,
-        "longitude": 140.2973,
-        "depth_km": 10,
-        "time_ms": 1795255745846,
-        "place": "105 km SSE of Tateyama, Japan",
-        "country_code": "JP",
-        "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 7.18
+    "seismic_hub_risk_score": 6.34
   },
   {
     "country": "",
@@ -606,7 +569,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 25,
-    "avg_magnitude": 5.52,
+    "avg_magnitude": 5.51,
     "strongest_earthquake": {
       "magnitude": 7.4,
       "date": "2026-11-30",
@@ -793,11 +756,11 @@
       {
         "id": "us6000uf17",
         "magnitude": 5.2,
-        "latitude": 50.3578,
-        "longitude": 156.4191,
-        "depth_km": 72.111,
-        "time_ms": 1796209650222,
-        "place": "40 km SSE of Severo-Kuril’sk, Russia",
+        "latitude": 50.3692,
+        "longitude": 156.491,
+        "depth_km": 76.608,
+        "time_ms": 1796209650971,
+        "place": "42 km SE of Severo-Kuril’sk, Russia",
         "country_code": "RU",
         "shakemap_available": false
       },
@@ -815,11 +778,11 @@
       {
         "id": "us6000ueli",
         "magnitude": 5.2,
-        "latitude": 51.668,
+        "latitude": 51.6419,
         "longitude": 176.6398,
         "depth_km": 10,
-        "time_ms": 1796070258219,
-        "place": "269 km ESE of Attu Station, Alaska",
+        "time_ms": 1796070258096,
+        "place": "271 km ESE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
@@ -870,22 +833,22 @@
       {
         "id": "us6000uef8",
         "magnitude": 5,
-        "latitude": 51.7009,
-        "longitude": 177.2714,
-        "depth_km": 10,
-        "time_ms": 1796015905936,
+        "latitude": 51.73,
+        "longitude": 177.2376,
+        "depth_km": 9.372,
+        "time_ms": 1796015905738,
         "place": "Rat Islands, Aleutian Islands, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
       {
         "id": "us6000ueee",
-        "magnitude": 5.6,
-        "latitude": 51.7667,
-        "longitude": 177.0082,
+        "magnitude": 5.4,
+        "latitude": 51.7961,
+        "longitude": 176.9097,
         "depth_km": 10,
-        "time_ms": 1796009707213,
-        "place": "287 km ESE of Attu Station, Alaska",
+        "time_ms": 1796009706298,
+        "place": "279 km ESE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
@@ -1119,8 +1082,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 21,
-    "avg_magnitude": 5.28,
+    "earthquake_count": 22,
+    "avg_magnitude": 5.27,
     "strongest_earthquake": {
       "magnitude": 5.9,
       "date": "2026-12-18",
@@ -1348,6 +1311,17 @@
         "shakemap_available": false
       },
       {
+        "id": "us6000uhhj",
+        "magnitude": 5.1,
+        "latitude": -7.9488,
+        "longitude": 130.3659,
+        "depth_km": 10,
+        "time_ms": 1796919733630,
+        "place": "Pulau Pulau Tanimbar, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
+      {
         "id": "us6000uhb3",
         "magnitude": 5,
         "latitude": -8.5909,
@@ -1539,14 +1513,14 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 5,
-    "avg_magnitude": 5.3,
+    "earthquake_count": 4,
+    "avg_magnitude": 5.2,
     "strongest_earthquake": {
-      "magnitude": 5.7,
-      "date": "2026-11-21",
+      "magnitude": 5.4,
+      "date": "2026-12-13",
       "depth_km": 10,
-      "latitude": 37.2013,
-      "longitude": 96.6192
+      "latitude": 35.8327,
+      "longitude": 105.3882
     },
     "highest_pager_alert": "yellow",
     "max_felt_reports": 8,
@@ -1670,17 +1644,6 @@
         "place": "52 km SE of Ürümqi, China",
         "country_code": "CN",
         "shakemap_available": false
-      },
-      {
-        "id": "us6000ucly",
-        "magnitude": 5.7,
-        "latitude": 37.2013,
-        "longitude": 96.6192,
-        "depth_km": 10,
-        "time_ms": 1795257933233,
-        "place": "239 km SW of Yanglong, China",
-        "country_code": "CN",
-        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 3.12
@@ -1809,121 +1772,6 @@
   },
   {
     "country": "",
-    "iso_alpha2": "PE",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 3,
-    "avg_magnitude": 5.7,
-    "strongest_earthquake": {
-      "magnitude": 6.7,
-      "date": "2026-11-21",
-      "depth_km": 125,
-      "latitude": -10.837,
-      "longitude": -75.9419
-    },
-    "highest_pager_alert": null,
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 0,
-    "exposed_airports": [
-      {
-        "name": "Jorge Chávez International Airport",
-        "iata_code": "LIM",
-        "latitude": -12.0219,
-        "longitude": -77.114305,
-        "municipality": "Lima",
-        "closest_quake_distance_km": 174.0,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ucuf",
-            "magnitude": 5.4,
-            "latitude": -10.9016,
-            "longitude": -75.9992,
-            "depth_km": 113.747,
-            "time_ms": 1795383330985,
-            "place": "4 km ENE of Carhuamayo, Peru",
-            "distance_km": 174.0,
-            "exposure_contribution": 0.44,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000ucqu",
-            "magnitude": 5,
-            "latitude": -10.8158,
-            "longitude": -75.9789,
-            "depth_km": 118.021,
-            "time_ms": 1795326719601,
-            "place": "12 km NNE of Carhuamayo, Peru",
-            "distance_km": 182.5,
-            "exposure_contribution": 0.26,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000ucfm",
-            "magnitude": 6.7,
-            "latitude": -10.837,
-            "longitude": -75.9419,
-            "depth_km": 125,
-            "time_ms": 1795219761821,
-            "place": "13 km NE of Carhuamayo, Peru",
-            "distance_km": 183.5,
-            "exposure_contribution": 1.75,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 2.45
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us6000ucuf",
-        "magnitude": 5.4,
-        "latitude": -10.9016,
-        "longitude": -75.9992,
-        "depth_km": 113.747,
-        "time_ms": 1795383330985,
-        "place": "4 km ENE of Carhuamayo, Peru",
-        "country_code": "PE",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ucqu",
-        "magnitude": 5,
-        "latitude": -10.8158,
-        "longitude": -75.9789,
-        "depth_km": 118.021,
-        "time_ms": 1795326719601,
-        "place": "12 km NNE of Carhuamayo, Peru",
-        "country_code": "PE",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ucfm",
-        "magnitude": 6.7,
-        "latitude": -10.837,
-        "longitude": -75.9419,
-        "depth_km": 125,
-        "time_ms": 1795219761821,
-        "place": "13 km NE of Carhuamayo, Peru",
-        "country_code": "PE",
-        "shakemap_available": true
-      }
-    ],
-    "seismic_hub_risk_score": 2.45
-  },
-  {
-    "country": "",
     "iso_alpha2": "GT",
     "iso_alpha3": "",
     "capital": "",
@@ -2039,6 +1887,119 @@
   },
   {
     "country": "",
+    "iso_alpha2": "AR",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 3,
+    "avg_magnitude": 5.1,
+    "strongest_earthquake": {
+      "magnitude": 5.2,
+      "date": "2026-11-28",
+      "depth_km": 170.4,
+      "latitude": -24.3077,
+      "longitude": -67.1372
+    },
+    "highest_pager_alert": null,
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 0,
+    "exposed_airports": [
+      {
+        "name": "Teniente Benjamín Matienzo International Airport",
+        "iata_code": "TUC",
+        "latitude": -26.837397,
+        "longitude": -65.104195,
+        "municipality": "San Miguel de Tucumán",
+        "closest_quake_distance_km": 106.3,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u7kb",
+            "magnitude": 5,
+            "latitude": -27.7143,
+            "longitude": -65.5325,
+            "depth_km": 10,
+            "time_ms": 1797837791957,
+            "place": "8 km NE of La Cocha, Argentina",
+            "distance_km": 106.3,
+            "exposure_contribution": 0.84,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.84
+      },
+      {
+        "name": "Martín Miguel de Güemes International Airport",
+        "iata_code": "SLA",
+        "latitude": -24.856001,
+        "longitude": -65.486198,
+        "municipality": "Salta",
+        "closest_quake_distance_km": 177.7,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ue1h",
+            "magnitude": 5.2,
+            "latitude": -24.3077,
+            "longitude": -67.1372,
+            "depth_km": 170.352,
+            "time_ms": 1795832705580,
+            "place": "83 km W of San Antonio de los Cobres, Argentina",
+            "distance_km": 177.7,
+            "exposure_contribution": 0.26,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.26
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u7kb",
+        "magnitude": 5,
+        "latitude": -27.7143,
+        "longitude": -65.5325,
+        "depth_km": 10,
+        "time_ms": 1797837791957,
+        "place": "8 km NE of La Cocha, Argentina",
+        "country_code": "AR",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u76t",
+        "magnitude": 5.1,
+        "latitude": -23.1934,
+        "longitude": -66.6654,
+        "depth_km": 202.816,
+        "time_ms": 1797633497823,
+        "place": "100 km W of El Aguilar, Argentina",
+        "country_code": "AR",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ue1h",
+        "magnitude": 5.2,
+        "latitude": -24.3077,
+        "longitude": -67.1372,
+        "depth_km": 170.352,
+        "time_ms": 1795832705580,
+        "place": "83 km W of San Antonio de los Cobres, Argentina",
+        "country_code": "AR",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 1.1
+  },
+  {
+    "country": "",
     "iso_alpha2": "TO",
     "iso_alpha3": "",
     "capital": "",
@@ -2051,7 +2012,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 9,
-    "avg_magnitude": 5.27,
+    "avg_magnitude": 5.26,
     "strongest_earthquake": {
       "magnitude": 6.4,
       "date": "2026-12-04",
@@ -2127,12 +2088,12 @@
       },
       {
         "id": "us7000u62m",
-        "magnitude": 5.2,
-        "latitude": -15.6923,
-        "longitude": -173.1255,
+        "magnitude": 5.1,
+        "latitude": -15.7518,
+        "longitude": -173.0882,
         "depth_km": 10,
-        "time_ms": 1797214163581,
-        "place": "77 km ENE of Hihifo, Tonga",
+        "time_ms": 1797214163586,
+        "place": "79 km ENE of Hihifo, Tonga",
         "country_code": "TO",
         "shakemap_available": false
       },
@@ -2212,6 +2173,95 @@
         "place": "265 km WNW of Houma, Tonga",
         "country_code": "TO",
         "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 0.88
+  },
+  {
+    "country": "",
+    "iso_alpha2": "TR",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 3,
+    "avg_magnitude": 5.5,
+    "strongest_earthquake": {
+      "magnitude": 5.8,
+      "date": "2026-12-19",
+      "depth_km": 10,
+      "latitude": 38.91,
+      "longitude": 43.7259
+    },
+    "highest_pager_alert": "yellow",
+    "max_felt_reports": 15,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 1,
+    "exposed_airports": [
+      {
+        "name": "Esenboğa International Airport",
+        "iata_code": "ESB",
+        "latitude": 40.128101,
+        "longitude": 32.995098,
+        "municipality": "Ankara",
+        "closest_quake_distance_km": 138.1,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ufap",
+            "magnitude": 5.4,
+            "latitude": 40.9149,
+            "longitude": 34.2592,
+            "depth_km": 10,
+            "time_ms": 1796299301826,
+            "place": "21 km ESE of Tosya, Turkey",
+            "distance_km": 138.1,
+            "exposure_contribution": 0.88,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.88
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u7lg",
+        "magnitude": 5.3,
+        "latitude": 38.866,
+        "longitude": 43.6766,
+        "depth_km": 10,
+        "time_ms": 1797856837432,
+        "place": "32 km ESE of Erciş, Turkey",
+        "country_code": "TR",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u7bn",
+        "magnitude": 5.8,
+        "latitude": 38.91,
+        "longitude": 43.7259,
+        "depth_km": 10,
+        "time_ms": 1797716182332,
+        "place": "34 km ESE of Erciş, Turkey",
+        "country_code": "TR",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ufap",
+        "magnitude": 5.4,
+        "latitude": 40.9149,
+        "longitude": 34.2592,
+        "depth_km": 10,
+        "time_ms": 1796299301826,
+        "place": "21 km ESE of Tosya, Turkey",
+        "country_code": "TR",
+        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 0.88
@@ -2307,10 +2357,10 @@
       {
         "id": "us6000uecw",
         "magnitude": 5.2,
-        "latitude": -12.8423,
-        "longitude": 166.345,
+        "latitude": -12.86,
+        "longitude": 166.3358,
         "depth_km": 10,
-        "time_ms": 1795984147811,
+        "time_ms": 1795984147845,
         "place": "173 km NW of Sola, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
