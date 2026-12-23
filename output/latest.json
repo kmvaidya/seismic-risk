@@ -568,7 +568,7 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 25,
+    "earthquake_count": 26,
     "avg_magnitude": 5.51,
     "strongest_earthquake": {
       "magnitude": 7.4,
@@ -588,19 +588,19 @@
         "latitude": 53.168716,
         "longitude": 158.451068,
         "municipality": "Petropavlovsk-Kamchatsky",
-        "closest_quake_distance_km": 66.9,
+        "closest_quake_distance_km": 64.9,
         "nearby_quakes": [
           {
             "earthquake_id": "us6000ue3p",
             "magnitude": 6.7,
-            "latitude": 53.7048,
-            "longitude": 157.9928,
+            "latitude": 53.6813,
+            "longitude": 157.9814,
             "depth_km": 191,
-            "time_ms": 1795871707475,
-            "place": "62 km NNW of Yelizovo, Russia",
-            "distance_km": 66.9,
-            "exposure_contribution": 5.19,
-            "pga_g": 0.051896,
+            "time_ms": 1795871707416,
+            "place": "60 km NNW of Yelizovo, Russia",
+            "distance_km": 64.9,
+            "exposure_contribution": 5.23,
+            "pga_g": 0.052322,
             "mmi": 4.2
           },
           {
@@ -617,7 +617,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 5.97
+        "exposure_score": 6.01
       }
     ],
     "earthquakes": [
@@ -767,10 +767,10 @@
       {
         "id": "us6000uf01",
         "magnitude": 5.1,
-        "latitude": 51.0404,
-        "longitude": 179.8062,
+        "latitude": 51.0529,
+        "longitude": 179.7907,
         "depth_km": 10,
-        "time_ms": 1796192916720,
+        "time_ms": 1796192916588,
         "place": "264 km WSW of Adak, Alaska",
         "country_code": "RU",
         "shakemap_available": true
@@ -822,13 +822,24 @@
       {
         "id": "us6000uefc",
         "magnitude": 5.3,
-        "latitude": 51.6339,
-        "longitude": 176.7996,
+        "latitude": 51.6921,
+        "longitude": 176.9393,
         "depth_km": 10,
-        "time_ms": 1796016119417,
-        "place": "281 km ESE of Attu Station, Alaska",
+        "time_ms": 1796016118879,
+        "place": "286 km ESE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
+      },
+      {
+        "id": "attpauwe",
+        "magnitude": 5.5,
+        "latitude": 50.798,
+        "longitude": 175.409,
+        "depth_km": 31,
+        "time_ms": 1796016110000,
+        "place": "274 km SSE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": false
       },
       {
         "id": "us6000uef8",
@@ -888,16 +899,16 @@
       {
         "id": "us6000ue3p",
         "magnitude": 6.7,
-        "latitude": 53.7048,
-        "longitude": 157.9928,
+        "latitude": 53.6813,
+        "longitude": 157.9814,
         "depth_km": 191,
-        "time_ms": 1795871707475,
-        "place": "62 km NNW of Yelizovo, Russia",
+        "time_ms": 1795871707416,
+        "place": "60 km NNW of Yelizovo, Russia",
         "country_code": "RU",
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 5.97
+    "seismic_hub_risk_score": 6.01
   },
   {
     "country": "",
@@ -1083,7 +1094,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 22,
-    "avg_magnitude": 5.27,
+    "avg_magnitude": 5.25,
     "strongest_earthquake": {
       "magnitude": 5.9,
       "date": "2026-12-18",
@@ -1255,6 +1266,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u7v7",
+        "magnitude": 5,
+        "latitude": -6.0516,
+        "longitude": 104.4741,
+        "depth_km": 30.82,
+        "time_ms": 1797931813456,
+        "place": "111 km SW of Bandar Lampung, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u78j",
         "magnitude": 5.7,
@@ -1467,11 +1489,11 @@
       {
         "id": "us6000udm8",
         "magnitude": 5.5,
-        "latitude": -10.5618,
-        "longitude": 117.1955,
-        "depth_km": 15.139,
-        "time_ms": 1795684120640,
-        "place": "204 km S of Taliwang, Indonesia",
+        "latitude": -10.5365,
+        "longitude": 117.2485,
+        "depth_km": 10,
+        "time_ms": 1795684119929,
+        "place": "202 km SSE of Taliwang, Indonesia",
         "country_code": "ID",
         "shakemap_available": true
       },
@@ -1485,168 +1507,9 @@
         "place": "71 km NNE of Luwuk, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
-      },
-      {
-        "id": "us6000ucrb",
-        "magnitude": 5.4,
-        "latitude": 3.0706,
-        "longitude": 126.4866,
-        "depth_km": 40.977,
-        "time_ms": 1795334079757,
-        "place": "225 km NW of Tobelo, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 4.01
-  },
-  {
-    "country": "",
-    "iso_alpha2": "CN",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 4,
-    "avg_magnitude": 5.2,
-    "strongest_earthquake": {
-      "magnitude": 5.4,
-      "date": "2026-12-13",
-      "depth_km": 10,
-      "latitude": 35.8327,
-      "longitude": 105.3882
-    },
-    "highest_pager_alert": "yellow",
-    "max_felt_reports": 8,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 1,
-    "exposed_airports": [
-      {
-        "name": "Lanzhou Zhongchuan International Airport",
-        "iata_code": "LHW",
-        "latitude": 36.515202,
-        "longitude": 103.620003,
-        "municipality": "Lanzhou (Yongdeng)",
-        "closest_quake_distance_km": 175.9,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u61t",
-            "magnitude": 5.4,
-            "latitude": 35.8327,
-            "longitude": 105.3882,
-            "depth_km": 10,
-            "time_ms": 1797196400863,
-            "place": "75 km ENE of Dingxi, China",
-            "distance_km": 175.9,
-            "exposure_contribution": 0.59,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.59
-      },
-      {
-        "name": "Xishuangbanna Gasa International Airport",
-        "iata_code": "JHG",
-        "latitude": 21.974648,
-        "longitude": 100.762224,
-        "municipality": "Jinghong (Gasa)",
-        "closest_quake_distance_km": 104.8,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ue1b",
-            "magnitude": 5.1,
-            "latitude": 22.257,
-            "longitude": 101.7324,
-            "depth_km": 10,
-            "time_ms": 1795828662716,
-            "place": "74 km NNW of Phôngsali, Laos",
-            "distance_km": 104.8,
-            "exposure_contribution": 0.96,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.96
-      },
-      {
-        "name": "Ürümqi Tianshan International Airport",
-        "iata_code": "URC",
-        "latitude": 43.913584,
-        "longitude": 87.479372,
-        "municipality": "Ürümqi",
-        "closest_quake_distance_km": 68.3,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ucrp",
-            "magnitude": 5,
-            "latitude": 43.4195,
-            "longitude": 87.9841,
-            "depth_km": 10,
-            "time_ms": 1795338507855,
-            "place": "52 km SE of Ürümqi, China",
-            "distance_km": 68.3,
-            "exposure_contribution": 1.57,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.57
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us7000u61t",
-        "magnitude": 5.4,
-        "latitude": 35.8327,
-        "longitude": 105.3882,
-        "depth_km": 10,
-        "time_ms": 1797196400863,
-        "place": "75 km ENE of Dingxi, China",
-        "country_code": "CN",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ue1b",
-        "magnitude": 5.1,
-        "latitude": 22.257,
-        "longitude": 101.7324,
-        "depth_km": 10,
-        "time_ms": 1795828662716,
-        "place": "74 km NNW of Phôngsali, Laos",
-        "country_code": "CN",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ud3i",
-        "magnitude": 5.3,
-        "latitude": 27.8532,
-        "longitude": 87.9299,
-        "depth_km": 10,
-        "time_ms": 1795483961994,
-        "place": "69 km WNW of Mangan, India",
-        "country_code": "CN",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ucrp",
-        "magnitude": 5,
-        "latitude": 43.4195,
-        "longitude": 87.9841,
-        "depth_km": 10,
-        "time_ms": 1795338507855,
-        "place": "52 km SE of Ürümqi, China",
-        "country_code": "CN",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 3.12
   },
   {
     "country": "",
@@ -1769,6 +1632,119 @@
       }
     ],
     "seismic_hub_risk_score": 2.67
+  },
+  {
+    "country": "",
+    "iso_alpha2": "CN",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 3,
+    "avg_magnitude": 5.27,
+    "strongest_earthquake": {
+      "magnitude": 5.4,
+      "date": "2026-12-13",
+      "depth_km": 10,
+      "latitude": 35.8327,
+      "longitude": 105.3882
+    },
+    "highest_pager_alert": "yellow",
+    "max_felt_reports": 8,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 1,
+    "exposed_airports": [
+      {
+        "name": "Lanzhou Zhongchuan International Airport",
+        "iata_code": "LHW",
+        "latitude": 36.515202,
+        "longitude": 103.620003,
+        "municipality": "Lanzhou (Yongdeng)",
+        "closest_quake_distance_km": 175.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u61t",
+            "magnitude": 5.4,
+            "latitude": 35.8327,
+            "longitude": 105.3882,
+            "depth_km": 10,
+            "time_ms": 1797196400863,
+            "place": "75 km ENE of Dingxi, China",
+            "distance_km": 175.9,
+            "exposure_contribution": 0.59,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.59
+      },
+      {
+        "name": "Xishuangbanna Gasa International Airport",
+        "iata_code": "JHG",
+        "latitude": 21.974648,
+        "longitude": 100.762224,
+        "municipality": "Jinghong (Gasa)",
+        "closest_quake_distance_km": 104.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ue1b",
+            "magnitude": 5.1,
+            "latitude": 22.257,
+            "longitude": 101.7324,
+            "depth_km": 10,
+            "time_ms": 1795828662716,
+            "place": "74 km NNW of Phôngsali, Laos",
+            "distance_km": 104.8,
+            "exposure_contribution": 0.96,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.96
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u61t",
+        "magnitude": 5.4,
+        "latitude": 35.8327,
+        "longitude": 105.3882,
+        "depth_km": 10,
+        "time_ms": 1797196400863,
+        "place": "75 km ENE of Dingxi, China",
+        "country_code": "CN",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ue1b",
+        "magnitude": 5.1,
+        "latitude": 22.257,
+        "longitude": 101.7324,
+        "depth_km": 10,
+        "time_ms": 1795828662716,
+        "place": "74 km NNW of Phôngsali, Laos",
+        "country_code": "CN",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ud3i",
+        "magnitude": 5.3,
+        "latitude": 27.8532,
+        "longitude": 87.9299,
+        "depth_km": 10,
+        "time_ms": 1795483961994,
+        "place": "69 km WNW of Mangan, India",
+        "country_code": "CN",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 1.55
   },
   {
     "country": "",
@@ -2011,8 +1987,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 9,
-    "avg_magnitude": 5.26,
+    "earthquake_count": 10,
+    "avg_magnitude": 5.25,
     "strongest_earthquake": {
       "magnitude": 6.4,
       "date": "2026-12-04",
@@ -2075,6 +2051,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u7y7",
+        "magnitude": 5.2,
+        "latitude": -17.2391,
+        "longitude": -172.1082,
+        "depth_km": 10,
+        "time_ms": 1797970868767,
+        "place": "229 km SE of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u7f6",
         "magnitude": 5.2,
@@ -2280,7 +2267,7 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 6,
-    "avg_magnitude": 5.4,
+    "avg_magnitude": 5.38,
     "strongest_earthquake": {
       "magnitude": 6.5,
       "date": "2026-11-23",
@@ -2288,10 +2275,10 @@
       "latitude": -13.6656,
       "longitude": 172.2494
     },
-    "highest_pager_alert": "green",
+    "highest_pager_alert": null,
     "max_felt_reports": 0,
-    "tsunami_warning_issued": true,
-    "significant_events_count": 1,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 0,
     "exposed_airports": [
       {
         "name": "Bauerfield International Airport",
@@ -2316,19 +2303,19 @@
           },
           {
             "earthquake_id": "us6000uezw",
-            "magnitude": 5.3,
-            "latitude": -18.8952,
-            "longitude": 169.3106,
-            "depth_km": 243.217,
-            "time_ms": 1796191363034,
-            "place": "71 km N of Isangel, Vanuatu",
-            "distance_km": 169.2,
-            "exposure_contribution": 0.2,
+            "magnitude": 5.2,
+            "latitude": -18.9434,
+            "longitude": 169.3666,
+            "depth_km": 237.999,
+            "time_ms": 1796191361759,
+            "place": "66 km N of Isangel, Vanuatu",
+            "distance_km": 177.0,
+            "exposure_contribution": 0.18,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 0.7
+        "exposure_score": 0.68
       }
     ],
     "earthquakes": [
@@ -2345,12 +2332,12 @@
       },
       {
         "id": "us6000uezw",
-        "magnitude": 5.3,
-        "latitude": -18.8952,
-        "longitude": 169.3106,
-        "depth_km": 243.217,
-        "time_ms": 1796191363034,
-        "place": "71 km N of Isangel, Vanuatu",
+        "magnitude": 5.2,
+        "latitude": -18.9434,
+        "longitude": 169.3666,
+        "depth_km": 237.999,
+        "time_ms": 1796191361759,
+        "place": "66 km N of Isangel, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
       },
@@ -2399,7 +2386,7 @@
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 0.7
+    "seismic_hub_risk_score": 0.68
   },
   {
     "country": "",
@@ -2468,11 +2455,11 @@
       {
         "id": "us7000u5za",
         "magnitude": 5.1,
-        "latitude": -10.8235,
-        "longitude": 165.6932,
-        "depth_km": 10,
-        "time_ms": 1797151146191,
-        "place": "15 km SW of Lata, Solomon Islands",
+        "latitude": -10.8048,
+        "longitude": 165.6013,
+        "depth_km": 25.108,
+        "time_ms": 1797151148778,
+        "place": "23 km WSW of Lata, Solomon Islands",
         "country_code": "SB",
         "shakemap_available": false
       },

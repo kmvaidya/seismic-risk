@@ -1,9 +1,9 @@
 # Seismic Risk Report
-Generated: 2026-12-22 13:14 UTC
+Generated: 2026-12-23 12:54 UTC
 
 ## Trend Summary
 
-Based on 89 snapshots (2026-09-22 to 2026-12-22).
+Based on 89 snapshots (2026-09-23 to 2026-12-23).
 
 
 **Top score changes**:
@@ -12,11 +12,11 @@ Based on 89 snapshots (2026-09-22 to 2026-12-22).
 
 **Top airport exposure changes**:
 
+- Yelizovo Airport (PKC, ): +0.0
+- Bauerfield International Airport (VLI, ): -0.0
 - Hollywood Burbank/Bob Hope Airport (BUR, ): 0.0
 - Los Angeles International Airport (LAX, ): 0.0
 - Long Beach International Airport (LGB, ): 0.0
-- Ontario International Airport (ONT, ): 0.0
-- Palm Springs International Airport (PSP, ): 0.0
 
 ## Country Summary
 
@@ -24,16 +24,16 @@ Based on 89 snapshots (2026-09-22 to 2026-12-22).
 |:--------|:----|:-------|------:|:------|--------:|:----------|-------:|---------:|:------|:--------|------------:|
 |  |  |  | 17.9 | ~ | 5.3 | M5.5 (2026-12-21) | 5 | 8 | green | Yes | 3 |
 |  |  |  | 6.3 | ~ | 5.1 | M5.7 (2026-12-16) | 7 | 7 | - | No | 0 |
-|  |  |  | 6.0 | ~ | 5.5 | M7.4 (2026-11-30) | 25 | 1 | yellow | Yes | 3 |
+|  |  |  | 6.0 | ~ | 5.5 | M7.4 (2026-11-30) | 26 | 1 | yellow | Yes | 3 |
 |  |  |  | 5.3 | ~ | 5.5 | M6.8 (2026-11-30) | 6 | 3 | green | Yes | 1 |
-|  |  |  | 4.0 | ~ | 5.3 | M5.9 (2026-12-18) | 22 | 6 | - | No | 0 |
-|  |  |  | 3.1 | ~ | 5.2 | M5.4 (2026-12-13) | 4 | 3 | yellow | No | 1 |
+|  |  |  | 4.0 | ~ | 5.2 | M5.9 (2026-12-18) | 22 | 6 | - | No | 0 |
 |  |  |  | 2.7 | ~ | 5.1 | M5.1 (2026-12-13) | 6 | 1 | - | No | 0 |
+|  |  |  | 1.6 | ~ | 5.3 | M5.4 (2026-12-13) | 3 | 2 | yellow | No | 1 |
 |  |  |  | 1.4 | ~ | 5.3 | M5.5 (2026-12-19) | 3 | 1 | - | No | 0 |
 |  |  |  | 1.1 | ~ | 5.1 | M5.2 (2026-11-28) | 3 | 2 | - | No | 0 |
-|  |  |  | 0.9 | ~ | 5.3 | M6.4 (2026-12-04) | 9 | 2 | green | No | 1 |
+|  |  |  | 0.9 | ~ | 5.2 | M6.4 (2026-12-04) | 10 | 2 | green | No | 1 |
 |  |  |  | 0.9 | ~ | 5.5 | M5.8 (2026-12-19) | 3 | 1 | yellow | No | 1 |
-|  |  |  | 0.7 | ~ | 5.4 | M6.5 (2026-11-23) | 6 | 1 | green | Yes | 1 |
+|  |  |  | 0.7 | ~ | 5.4 | M6.5 (2026-11-23) | 6 | 1 | - | No | 0 |
 |  |  |  | 0.6 | ~ | 5.2 | M5.5 (2026-12-06) | 5 | 1 | - | No | 0 |
 
 ## Airport Details
@@ -55,7 +55,7 @@ Based on 89 snapshots (2026-09-22 to 2026-12-22).
 | New Chitose Airport | CTS | Sapporo |  | 0.5 | ~ | - | 126.1 | 1 |
 | Aomori Airport | AOJ | Aomori |  | 0.4 | ~ | - | 150.6 | 1 |
 | Ibaraki Airport | IBR | Omitama |  | 0.3 | ~ | - | 197.0 | 1 |
-| Yelizovo Airport | PKC | Petropavlovsk-Kamchatsky |  | 6.0 | ~ | 0.0519 | 66.9 | 2 |
+| Yelizovo Airport | PKC | Petropavlovsk-Kamchatsky |  | 6.0 | ~ | 0.0523 | 64.9 | 2 |
 | Bahías de Huatulco International Airport | HUX | Huatulco |  | 2.2 | ~ | - | 57.1 | 1 |
 | Carlos Rovirosa Pérez International Airport | VSA | Villahermosa |  | 1.9 | ~ | - | 190.8 | 1 |
 | Xoxocotlán International Airport | OAX | Oaxaca |  | 1.2 | ~ | - | 87.9 | 1 |
@@ -65,15 +65,14 @@ Based on 89 snapshots (2026-09-22 to 2026-12-22).
 | Denpasar I Gusti Ngurah Rai International Airport | DPS | Kuta, Badung |  | 0.4 | ~ | - | 176.3 | 1 |
 | Yogyakarta International Airport | YIA | Yogyakarta |  | 0.3 | ~ | - | 175.9 | 1 |
 | Juanda International Airport | SUB | Surabaya |  | 0.3 | ~ | - | 147.5 | 2 |
-| Ürümqi Tianshan International Airport | URC | Ürümqi |  | 1.6 | ~ | - | 68.3 | 1 |
+| Nadzab Tomodachi International Airport | LAE | Lae |  | 2.7 | ~ | - | 44.6 | 1 |
 | Xishuangbanna Gasa International Airport | JHG | Jinghong (Gasa) |  | 1.0 | ~ | - | 104.8 | 1 |
 | Lanzhou Zhongchuan International Airport | LHW | Lanzhou (Yongdeng) |  | 0.6 | ~ | - | 175.9 | 1 |
-| Nadzab Tomodachi International Airport | LAE | Lae |  | 2.7 | ~ | - | 44.6 | 1 |
 | La Aurora International Airport | GUA | Guatemala City |  | 1.4 | ~ | - | 159.4 | 3 |
-| Teniente Benjamín Matienzo International Airport | TUC | San Miguel de Tucumán |  | 0.8 | NEW | - | 106.3 | 1 |
-| Martín Miguel de Güemes International Airport | SLA | Salta |  | 0.3 | NEW | - | 177.7 | 1 |
+| Teniente Benjamín Matienzo International Airport | TUC | San Miguel de Tucumán |  | 0.8 | ~ | - | 106.3 | 1 |
+| Martín Miguel de Güemes International Airport | SLA | Salta |  | 0.3 | ~ | - | 177.7 | 1 |
 | Vava'u International Airport | VAV | Vava'u Island |  | 0.5 | ~ | - | 179.6 | 1 |
 | Fua'amotu International Airport | TBU | Nuku'alofa |  | 0.4 | ~ | - | 170.9 | 1 |
-| Esenboğa International Airport | ESB | Ankara |  | 0.9 | NEW | - | 138.1 | 1 |
+| Esenboğa International Airport | ESB | Ankara |  | 0.9 | ~ | - | 138.1 | 1 |
 | Bauerfield International Airport | VLI | Port Vila |  | 0.7 | ~ | - | 157.3 | 2 |
 | Honiara International Airport | HIR | Honiara |  | 0.6 | ~ | - | 126.0 | 1 |
