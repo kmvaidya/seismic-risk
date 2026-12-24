@@ -22,7 +22,7 @@
       "longitude": -174.9995
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 29161,
+    "max_felt_reports": 29162,
     "tsunami_warning_issued": true,
     "significant_events_count": 3,
     "exposed_airports": [
@@ -568,8 +568,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 26,
-    "avg_magnitude": 5.51,
+    "earthquake_count": 27,
+    "avg_magnitude": 5.49,
     "strongest_earthquake": {
       "magnitude": 7.4,
       "date": "2026-11-30",
@@ -772,6 +772,17 @@
         "depth_km": 10,
         "time_ms": 1796192916588,
         "place": "264 km WSW of Adak, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ueu4",
+        "magnitude": 5,
+        "latitude": 52.0219,
+        "longitude": 177.4764,
+        "depth_km": 14.937,
+        "time_ms": 1796140782510,
+        "place": "Rat Islands, Aleutian Islands, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
@@ -1525,13 +1536,13 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 6,
-    "avg_magnitude": 5.07,
+    "avg_magnitude": 5.08,
     "strongest_earthquake": {
       "magnitude": 5.1,
-      "date": "2026-12-13",
+      "date": "2026-12-23",
       "depth_km": 10,
-      "latitude": -6.1878,
-      "longitude": 151.2795
+      "latitude": -5.4651,
+      "longitude": 152.2608
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -1564,6 +1575,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u85u",
+        "magnitude": 5.1,
+        "latitude": -5.4651,
+        "longitude": 152.2608,
+        "depth_km": 10,
+        "time_ms": 1798056735246,
+        "place": "124 km S of Kokopo, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u616",
         "magnitude": 5.1,
@@ -1616,17 +1638,6 @@
         "depth_km": 10,
         "time_ms": 1795554701069,
         "place": "210 km WNW of Panguna, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ucwd",
-        "magnitude": 5,
-        "latitude": -4.8331,
-        "longitude": 153.5953,
-        "depth_km": 115.538,
-        "time_ms": 1795407501163,
-        "place": "156 km ESE of Kokopo, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
       }
@@ -2187,7 +2198,7 @@
       "longitude": 43.7259
     },
     "highest_pager_alert": "yellow",
-    "max_felt_reports": 15,
+    "max_felt_reports": 16,
     "tsunami_warning_issued": false,
     "significant_events_count": 1,
     "exposed_airports": [
@@ -2267,13 +2278,13 @@
     "un_member": false,
     "bordering_countries": [],
     "earthquake_count": 6,
-    "avg_magnitude": 5.38,
+    "avg_magnitude": 5.13,
     "strongest_earthquake": {
-      "magnitude": 6.5,
-      "date": "2026-11-23",
-      "depth_km": 598,
-      "latitude": -13.6656,
-      "longitude": 172.2494
+      "magnitude": 5.3,
+      "date": "2026-12-15",
+      "depth_km": 34.1,
+      "latitude": -15.9244,
+      "longitude": 167.218
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -2319,6 +2330,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u87h",
+        "magnitude": 5,
+        "latitude": -14.7592,
+        "longitude": 167.0599,
+        "depth_km": 76.413,
+        "time_ms": 1798064450416,
+        "place": "31 km N of Port-Olry, Vanuatu",
+        "country_code": "VU",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u6e1",
         "magnitude": 5.3,
@@ -2373,17 +2395,6 @@
         "place": "88 km SSE of Sola, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
-      },
-      {
-        "id": "us6000ucvm",
-        "magnitude": 6.5,
-        "latitude": -13.6656,
-        "longitude": 172.2494,
-        "depth_km": 598,
-        "time_ms": 1795401658268,
-        "place": "Vanuatu region",
-        "country_code": "VU",
-        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 0.68

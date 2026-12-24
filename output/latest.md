@@ -1,9 +1,9 @@
 # Seismic Risk Report
-Generated: 2026-12-23 12:54 UTC
+Generated: 2026-12-24 12:59 UTC
 
 ## Trend Summary
 
-Based on 89 snapshots (2026-09-23 to 2026-12-23).
+Based on 89 snapshots (2026-09-24 to 2026-12-24).
 
 
 **Top score changes**:
@@ -12,11 +12,11 @@ Based on 89 snapshots (2026-09-23 to 2026-12-23).
 
 **Top airport exposure changes**:
 
-- Yelizovo Airport (PKC, ): +0.0
-- Bauerfield International Airport (VLI, ): -0.0
 - Hollywood Burbank/Bob Hope Airport (BUR, ): 0.0
 - Los Angeles International Airport (LAX, ): 0.0
 - Long Beach International Airport (LGB, ): 0.0
+- Ontario International Airport (ONT, ): 0.0
+- Palm Springs International Airport (PSP, ): 0.0
 
 ## Country Summary
 
@@ -24,16 +24,16 @@ Based on 89 snapshots (2026-09-23 to 2026-12-23).
 |:--------|:----|:-------|------:|:------|--------:|:----------|-------:|---------:|:------|:--------|------------:|
 |  |  |  | 17.9 | ~ | 5.3 | M5.5 (2026-12-21) | 5 | 8 | green | Yes | 3 |
 |  |  |  | 6.3 | ~ | 5.1 | M5.7 (2026-12-16) | 7 | 7 | - | No | 0 |
-|  |  |  | 6.0 | ~ | 5.5 | M7.4 (2026-11-30) | 26 | 1 | yellow | Yes | 3 |
+|  |  |  | 6.0 | ~ | 5.5 | M7.4 (2026-11-30) | 27 | 1 | yellow | Yes | 3 |
 |  |  |  | 5.3 | ~ | 5.5 | M6.8 (2026-11-30) | 6 | 3 | green | Yes | 1 |
 |  |  |  | 4.0 | ~ | 5.2 | M5.9 (2026-12-18) | 22 | 6 | - | No | 0 |
-|  |  |  | 2.7 | ~ | 5.1 | M5.1 (2026-12-13) | 6 | 1 | - | No | 0 |
+|  |  |  | 2.7 | ~ | 5.1 | M5.1 (2026-12-23) | 6 | 1 | - | No | 0 |
 |  |  |  | 1.6 | ~ | 5.3 | M5.4 (2026-12-13) | 3 | 2 | yellow | No | 1 |
 |  |  |  | 1.4 | ~ | 5.3 | M5.5 (2026-12-19) | 3 | 1 | - | No | 0 |
 |  |  |  | 1.1 | ~ | 5.1 | M5.2 (2026-11-28) | 3 | 2 | - | No | 0 |
 |  |  |  | 0.9 | ~ | 5.2 | M6.4 (2026-12-04) | 10 | 2 | green | No | 1 |
 |  |  |  | 0.9 | ~ | 5.5 | M5.8 (2026-12-19) | 3 | 1 | yellow | No | 1 |
-|  |  |  | 0.7 | ~ | 5.4 | M6.5 (2026-11-23) | 6 | 1 | - | No | 0 |
+|  |  |  | 0.7 | ~ | 5.1 | M5.3 (2026-12-15) | 6 | 1 | - | No | 0 |
 |  |  |  | 0.6 | ~ | 5.2 | M5.5 (2026-12-06) | 5 | 1 | - | No | 0 |
 
 ## Airport Details
