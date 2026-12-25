@@ -7,7 +7,7 @@ import tempfile
 from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
 from dataclasses import asdict
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Annotated, Any
 
@@ -51,9 +51,9 @@ _EXPORTERS: dict[str, Any] = {
 
 
 @asynccontextmanager
-async def lifespan(application: FastAPI) -> AsyncGenerator[None, None]:
+async def lifespan(application: FastAPI) -> AsyncGenerator[None]:
     """Store startup state for the /health endpoint."""
-    application.state.start_time = datetime.now(tz=timezone.utc)
+    application.state.start_time = datetime.now(tz=UTC)
     application.state.last_run = None
     application.state.run_count = 0
     yield
@@ -92,7 +92,7 @@ def _run_and_export(
 @app.get("/health")
 def health() -> dict[str, Any]:
     """Server health check with uptime, version, and run count."""
-    now = datetime.now(tz=timezone.utc)
+    now = datetime.now(tz=UTC)
     return {
         "status": "ok",
         "version": __version__,
@@ -153,7 +153,7 @@ def get_risk(
             content={"detail": f"Upstream pipeline error: {exc}"},
         )
 
-    app.state.last_run = datetime.now(tz=timezone.utc)
+    app.state.last_run = datetime.now(tz=UTC)
     app.state.run_count += 1
 
     return _run_and_export(results, format)

@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import logging
 from dataclasses import asdict, dataclass, field
-from datetime import date, datetime, timezone
+from datetime import UTC, date, datetime
 from pathlib import Path
 
 from seismic_risk.models import CountryRiskResult
@@ -120,7 +120,7 @@ def save_snapshot(
     Idempotent: overwrites if a file for the same date already exists.
     """
     if snapshot_date is None:
-        snapshot_date = datetime.now(tz=timezone.utc).date()
+        snapshot_date = datetime.now(tz=UTC).date()
 
     history_dir.mkdir(parents=True, exist_ok=True)
 
@@ -237,7 +237,7 @@ def compute_trends(
             previous_airport_map[ap.iata_code] = ap
             previous_airport_country[ap.iata_code] = cs.iso_alpha3
 
-    today = datetime.now(tz=timezone.utc).date().isoformat()
+    today = datetime.now(tz=UTC).date().isoformat()
     current_map = {r.iso_alpha3: r for r in current_results}
 
     country_trends: dict[str, CountryTrend] = {}

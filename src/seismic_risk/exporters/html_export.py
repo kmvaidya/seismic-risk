@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -71,7 +71,7 @@ def _build_geojson_data(results: list[CountryRiskResult]) -> dict[str, Any]:
         # Add all earthquake features
         for eq in result.earthquakes:
             date_str = datetime.fromtimestamp(
-                eq.time_ms / 1000, tz=timezone.utc
+                eq.time_ms / 1000, tz=UTC
             ).strftime("%Y-%m-%d")
             features.append({
                 "type": "Feature",
@@ -974,7 +974,7 @@ def export_html(
 ) -> Path:
     """Export risk results as a standalone HTML file with Leaflet.js map."""
     geojson_data = _build_geojson_data(results)
-    generated_time = datetime.now(tz=timezone.utc).strftime(
+    generated_time = datetime.now(tz=UTC).strftime(
         "%Y-%m-%d %H:%M UTC"
     )
 
