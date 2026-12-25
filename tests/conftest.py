@@ -44,11 +44,6 @@ def sample_airports_csv_path() -> Path:
 
 
 @pytest.fixture
-def sample_countries() -> dict:
-    return json.loads((FIXTURES_DIR / "countries_sample.json").read_text())
-
-
-@pytest.fixture
 def sample_earthquakes() -> list[Earthquake]:
     """Pre-built Earthquake objects for unit tests."""
     return [

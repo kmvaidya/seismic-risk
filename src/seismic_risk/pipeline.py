@@ -7,8 +7,8 @@ from collections import Counter
 from dataclasses import replace
 
 from seismic_risk.config import SeismicRiskConfig
+from seismic_risk.data.countries import get_country
 from seismic_risk.fetchers.airports import fetch_airports
-from seismic_risk.fetchers.countries import fetch_country_metadata
 from seismic_risk.fetchers.shakemap import ShakeMapGrid, fetch_shakemap_grids
 from seismic_risk.fetchers.usgs import fetch_earthquakes, fetch_significant_earthquakes
 from seismic_risk.geo import reverse_geocode_batch
@@ -24,31 +24,6 @@ from seismic_risk.scoring import (
 logger = logging.getLogger(__name__)
 
 
-def _extract_country_metadata(cd: dict) -> dict:
-    """Extract standardized country metadata from REST Countries response."""
-    currencies = [
-        {"code": code, "name": info.get("name", "")}
-        for code, info in cd.get("currencies", {}).items()
-    ]
-    languages = sorted(cd.get("languages", {}).values())
-    capitals = cd.get("capital", [])
-    capital = capitals[0] if capitals else ""
-
-    return {
-        "country": cd.get("name", {}).get("common", ""),
-        "iso_alpha3": cd.get("cca3", ""),
-        "capital": capital,
-        "population": cd.get("population", 0),
-        "area_km2": cd.get("area", 0),
-        "region": cd.get("region", ""),
-        "subregion": cd.get("subregion", ""),
-        "currencies": currencies,
-        "languages": languages,
-        "un_member": cd.get("unMember", False),
-        "bordering_countries": cd.get("borders", []),
-    }
-
-
 def run_pipeline(config: SeismicRiskConfig) -> list[CountryRiskResult]:
     """Execute the full seismic risk assessment pipeline.
 
@@ -58,9 +33,8 @@ def run_pipeline(config: SeismicRiskConfig) -> list[CountryRiskResult]:
     3. Count per country, filter by minimum threshold
     4. Fetch significant earthquakes feed
     5. Fetch airports for qualifying countries
-    6. Fetch REST Countries metadata
-    7. Compute exposure, stats, and score per country
-    8. Sort by risk score descending
+    6. Compute exposure, stats, and score per country
+    7. Sort by risk score descending
     """
     # Create shared HTTP session with retry for all fetchers
     session = create_session()
@@ -147,21 +121,9 @@ def run_pipeline(config: SeismicRiskConfig) -> list[CountryRiskResult]:
     has_airports = set(airports_by_country.keys())
     logger.info("Qualifying countries with airports: %s", sorted(has_airports))
 
-    # Step 6: Fetch REST Countries metadata
-    logger.info("Fetching country metadata...")
-    rest_data = fetch_country_metadata(
-        has_airports, timeout=config.request_timeout, session=session,
-        use_cache=config.cache_enabled,
-    )
-
-    # Step 7: Compute exposure and score for each country
+    # Step 6: Compute exposure and score for each country
     results: list[CountryRiskResult] = []
     for cc in sorted(has_airports):
-        cd = rest_data.get(cc)
-        if not cd:
-            logger.warning("No metadata for %s, skipping", cc)
-            continue
-
         cc_quakes = [eq for eq in earthquakes if eq.country_code == cc]
         cc_airports = airports_by_country[cc]
 
@@ -189,22 +151,10 @@ def run_pipeline(config: SeismicRiskConfig) -> list[CountryRiskResult]:
             exposed_airports=exposed,
         )
 
-        meta = _extract_country_metadata(cd)
-
         results.append(
             CountryRiskResult(
-                country=meta["country"],
+                **get_country(cc),
                 iso_alpha2=cc,
-                iso_alpha3=meta["iso_alpha3"],
-                capital=meta["capital"],
-                population=meta["population"],
-                area_km2=meta["area_km2"],
-                region=meta["region"],
-                subregion=meta["subregion"],
-                currencies=meta["currencies"],
-                languages=meta["languages"],
-                un_member=meta["un_member"],
-                bordering_countries=meta["bordering_countries"],
                 earthquake_count=len(cc_quakes),
                 avg_magnitude=avg_mag,
                 strongest_earthquake=strongest,
@@ -218,7 +168,7 @@ def run_pipeline(config: SeismicRiskConfig) -> list[CountryRiskResult]:
             )
         )
 
-    # Step 8: Sort by risk score descending
+    # Step 7: Sort by risk score descending
     results.sort(key=lambda r: r.seismic_hub_risk_score, reverse=True)
     logger.info("Final qualifying countries: %d", len(results))
 

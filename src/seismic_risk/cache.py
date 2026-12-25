@@ -13,7 +13,6 @@ _CACHE_DIR = Path.home() / ".cache" / "seismic-risk"
 
 # TTLs in seconds
 AIRPORTS_TTL = 86400  # 24 hours
-COUNTRIES_TTL = 604800  # 7 days
 
 
 def get_cache_dir() -> Path:

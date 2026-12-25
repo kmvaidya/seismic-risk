@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from unittest.mock import patch
 
+import pytest
 import responses
 
 from seismic_risk.config import SeismicRiskConfig
@@ -17,7 +18,6 @@ class TestRunPipeline:
         sample_usgs_response,
         sample_significant_response,
         sample_airports_csv_path,
-        sample_countries,
         tmp_path,
     ):
         """Full pipeline run with mocked HTTP and fixture data."""
@@ -36,15 +36,6 @@ class TestRunPipeline:
             json=sample_significant_response,
             status=200,
         )
-
-        # Mock REST Countries for each country in the fixture
-        for cc, data in sample_countries.items():
-            responses.add(
-                responses.GET,
-                f"https://restcountries.com/v3.1/alpha/{cc}",
-                json=[data],
-                status=200,
-            )
 
         # Mock reverse_geocoder: 3 JP + 2 CL (matches fixture order)
         mock_geo = [
@@ -80,8 +71,8 @@ class TestRunPipeline:
             assert r.earthquake_count >= 3
             assert r.seismic_hub_risk_score > 0
             assert len(r.exposed_airports) > 0
-            assert r.iso_alpha2 != ""
-            assert r.iso_alpha3 != ""
+            assert (r.country, r.iso_alpha2, r.iso_alpha3) == ("Japan", "JP", "JPN")
+            assert r.region == "Asia"
             # Enriched data: earthquakes list and per-airport scoring
             assert len(r.earthquakes) >= 3
             for ap in r.exposed_airports:
@@ -141,3 +132,40 @@ class TestRunPipeline:
             results = run_pipeline(config)
 
         assert results == []
+
+    @responses.activate
+    def test_unknown_country_stops_the_run(
+        self,
+        sample_usgs_response,
+        sample_significant_response,
+        sample_airports_csv_path,
+        tmp_path,
+    ):
+        """A country missing from the table is an error, not a blank row."""
+        responses.add(
+            responses.GET,
+            "https://earthquake.usgs.gov/fdsnws/event/1/query",
+            json=sample_usgs_response,
+        )
+        responses.add(
+            responses.GET,
+            "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.geojson",
+            json=sample_significant_response,
+        )
+        mock_geo = [{"cc": "JP"}] * 3 + [{"cc": "CL"}] * 2
+        with (
+            patch("seismic_risk.geo.rg.search", return_value=mock_geo),
+            patch(
+                "seismic_risk.fetchers.airports.OURAIRPORTS_CSV_URL",
+                str(sample_airports_csv_path),
+            ),
+            patch("seismic_risk.data.countries._load_countries", return_value={}),
+            pytest.raises(LookupError, match="'JP'"),
+        ):
+            run_pipeline(
+                SeismicRiskConfig(
+                    min_quakes_per_country=3,
+                    max_airport_distance_km=400.0,
+                    output_file=tmp_path / "out.json",
+                )
+            )

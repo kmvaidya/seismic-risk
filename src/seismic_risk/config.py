@@ -53,7 +53,7 @@ class SeismicRiskConfig(BaseSettings):
         ),
     )
     cache_enabled: bool = Field(
-        default=True, description="Enable disk caching for airports and country data."
+        default=True, description="Enable disk caching for airports and ShakeMap data."
     )
     history_dir: Path | None = Field(
         default=None,

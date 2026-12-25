@@ -24,7 +24,6 @@ def _mock_pipeline_deps(
     usgs: dict,
     significant: dict,
     airports_path: str,
-    countries: dict,
 ) -> None:
     """Register mocked HTTP responses for a full pipeline run."""
     responses.add(
@@ -40,13 +39,6 @@ def _mock_pipeline_deps(
         json=significant,
         status=200,
     )
-    for cc, data in countries.items():
-        responses.add(
-            responses.GET,
-            f"https://restcountries.com/v3.1/alpha/{cc}",
-            json=[data],
-            status=200,
-        )
 
 
 class TestHealthEndpoint:
@@ -68,14 +60,12 @@ class TestRiskEndpoint:
         sample_usgs_response: dict,
         sample_significant_response: dict,
         sample_airports_csv_path: Path,
-        sample_countries: dict,
     ) -> None:
         """GET /risk returns JSON array by default."""
         _mock_pipeline_deps(
             sample_usgs_response,
             sample_significant_response,
             str(sample_airports_csv_path),
-            sample_countries,
         )
         mock_geo = [{"cc": "JP"}] * 3 + [{"cc": "CL"}] * 2
         with (
@@ -104,14 +94,12 @@ class TestRiskEndpoint:
         sample_usgs_response: dict,
         sample_significant_response: dict,
         sample_airports_csv_path: Path,
-        sample_countries: dict,
     ) -> None:
         """GET /risk?format=html returns HTML content."""
         _mock_pipeline_deps(
             sample_usgs_response,
             sample_significant_response,
             str(sample_airports_csv_path),
-            sample_countries,
         )
         mock_geo = [{"cc": "JP"}] * 3 + [{"cc": "CL"}] * 2
         with (
@@ -143,14 +131,12 @@ class TestRiskEndpoint:
         sample_usgs_response: dict,
         sample_significant_response: dict,
         sample_airports_csv_path: Path,
-        sample_countries: dict,
     ) -> None:
         """GET /risk?format=csv returns CSV content."""
         _mock_pipeline_deps(
             sample_usgs_response,
             sample_significant_response,
             str(sample_airports_csv_path),
-            sample_countries,
         )
         mock_geo = [{"cc": "JP"}] * 3 + [{"cc": "CL"}] * 2
         with (

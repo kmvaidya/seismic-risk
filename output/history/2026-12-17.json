@@ -3,8 +3,8 @@
   "scoring_method": "shakemap",
   "countries": [
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "JPN",
+      "country": "Japan",
       "score": 18.44,
       "earthquake_count": 9,
       "exposed_airport_count": 17,
@@ -149,8 +149,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "USA",
+      "country": "United States",
       "score": 17.88,
       "earthquake_count": 4,
       "exposed_airport_count": 8,
@@ -223,8 +223,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "RUS",
+      "country": "Russia",
       "score": 5.97,
       "earthquake_count": 23,
       "exposed_airport_count": 1,
@@ -241,8 +241,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "MEX",
+      "country": "Mexico",
       "score": 5.33,
       "earthquake_count": 5,
       "exposed_airport_count": 3,
@@ -275,8 +275,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PNG",
+      "country": "Papua New Guinea",
       "score": 4.49,
       "earthquake_count": 7,
       "exposed_airport_count": 1,
@@ -293,8 +293,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "IDN",
+      "country": "Indonesia",
       "score": 4.01,
       "earthquake_count": 20,
       "exposed_airport_count": 6,
@@ -351,8 +351,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PER",
+      "country": "Peru",
       "score": 3.74,
       "earthquake_count": 4,
       "exposed_airport_count": 2,
@@ -377,8 +377,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "CHN",
+      "country": "China",
       "score": 3.13,
       "earthquake_count": 5,
       "exposed_airport_count": 3,
@@ -411,8 +411,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "GUM",
+      "country": "Guam",
       "score": 1.45,
       "earthquake_count": 3,
       "exposed_airport_count": 1,
@@ -429,8 +429,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "VUT",
+      "country": "Vanuatu",
       "score": 0.69,
       "earthquake_count": 7,
       "exposed_airport_count": 1,
@@ -447,8 +447,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "SLB",
+      "country": "Solomon Islands",
       "score": 0.6,
       "earthquake_count": 6,
       "exposed_airport_count": 1,
@@ -465,8 +465,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "TON",
+      "country": "Tonga",
       "score": 0.43,
       "earthquake_count": 8,
       "exposed_airport_count": 1,

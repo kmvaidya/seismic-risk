@@ -3,8 +3,8 @@
   "scoring_method": "shakemap",
   "countries": [
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PHL",
+      "country": "Philippines",
       "score": 155.75,
       "earthquake_count": 53,
       "exposed_airport_count": 7,
@@ -69,8 +69,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "VEN",
+      "country": "Venezuela",
       "score": 127.16,
       "earthquake_count": 3,
       "exposed_airport_count": 3,
@@ -103,8 +103,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "JPN",
+      "country": "Japan",
       "score": 31.89,
       "earthquake_count": 10,
       "exposed_airport_count": 7,
@@ -169,8 +169,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "MEX",
+      "country": "Mexico",
       "score": 13.45,
       "earthquake_count": 3,
       "exposed_airport_count": 3,
@@ -203,8 +203,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "RUS",
+      "country": "Russia",
       "score": 6.78,
       "earthquake_count": 13,
       "exposed_airport_count": 1,
@@ -221,8 +221,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "GRC",
+      "country": "Greece",
       "score": 5.03,
       "earthquake_count": 3,
       "exposed_airport_count": 5,
@@ -271,8 +271,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "CHN",
+      "country": "China",
       "score": 3.05,
       "earthquake_count": 10,
       "exposed_airport_count": 2,
@@ -297,8 +297,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "IDN",
+      "country": "Indonesia",
       "score": 1.86,
       "earthquake_count": 16,
       "exposed_airport_count": 3,
@@ -331,8 +331,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "TON",
+      "country": "Tonga",
       "score": 0.68,
       "earthquake_count": 10,
       "exposed_airport_count": 1,
@@ -349,8 +349,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PNG",
+      "country": "Papua New Guinea",
       "score": 0.28,
       "earthquake_count": 4,
       "exposed_airport_count": 1,
@@ -367,8 +367,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "USA",
+      "country": "United States",
       "score": 0.22,
       "earthquake_count": 6,
       "exposed_airport_count": 1,
