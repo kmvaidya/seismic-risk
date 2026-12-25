@@ -1,18 +1,17 @@
 # seismic-risk
 
 [![CI](https://github.com/kmvaidya/seismic-risk/actions/workflows/ci.yml/badge.svg)](https://github.com/kmvaidya/seismic-risk/actions/workflows/ci.yml)
-[![PyPI version](https://img.shields.io/pypi/v/seismic-risk)](https://pypi.org/project/seismic-risk/)
-[![Python versions](https://img.shields.io/pypi/pyversions/seismic-risk)](https://pypi.org/project/seismic-risk/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Real-time seismic risk scoring for global aviation infrastructure. Cross-references live USGS earthquake data with airport databases and country metadata to identify airports exposed to seismic hazards.
 
 ## Quick Start
 
-### Install from PyPI
+### Install from GitHub
 
 ```bash
-pip install seismic-risk
+pip install git+https://github.com/kmvaidya/seismic-risk.git
 ```
 
 ### Install from source
@@ -48,10 +47,10 @@ seismic-risk run -v
 
 ### REST API
 
-Install with the `api` extra, then start the server:
+Install with the `api` extra (the source installs above already include it), then start the server:
 
 ```bash
-pip install "seismic-risk[api]"
+pip install "seismic-risk[api] @ git+https://github.com/kmvaidya/seismic-risk.git"
 uvicorn seismic_risk.api:app --reload
 ```
 
