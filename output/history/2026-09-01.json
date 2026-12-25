@@ -3,8 +3,8 @@
   "scoring_method": "shakemap",
   "countries": [
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "JPN",
+      "country": "Japan",
       "score": 23.35,
       "earthquake_count": 8,
       "exposed_airport_count": 6,
@@ -61,8 +61,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PHL",
+      "country": "Philippines",
       "score": 17.01,
       "earthquake_count": 11,
       "exposed_airport_count": 7,
@@ -127,8 +127,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "IDN",
+      "country": "Indonesia",
       "score": 9.64,
       "earthquake_count": 64,
       "exposed_airport_count": 2,
@@ -153,8 +153,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "RUS",
+      "country": "Russia",
       "score": 2.59,
       "earthquake_count": 7,
       "exposed_airport_count": 1,
@@ -171,8 +171,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "CHN",
+      "country": "China",
       "score": 1.4,
       "earthquake_count": 8,
       "exposed_airport_count": 3,
@@ -205,8 +205,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PER",
+      "country": "Peru",
       "score": 1.35,
       "earthquake_count": 3,
       "exposed_airport_count": 3,
@@ -239,8 +239,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "MEX",
+      "country": "Mexico",
       "score": 0.64,
       "earthquake_count": 5,
       "exposed_airport_count": 1,
@@ -257,8 +257,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PNG",
+      "country": "Papua New Guinea",
       "score": 0.6,
       "earthquake_count": 10,
       "exposed_airport_count": 1,
@@ -275,8 +275,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "VUT",
+      "country": "Vanuatu",
       "score": 0.38,
       "earthquake_count": 3,
       "exposed_airport_count": 1,

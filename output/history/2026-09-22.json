@@ -3,8 +3,8 @@
   "scoring_method": "shakemap",
   "countries": [
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "JPN",
+      "country": "Japan",
       "score": 9.86,
       "earthquake_count": 9,
       "exposed_airport_count": 13,
@@ -117,8 +117,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "TON",
+      "country": "Tonga",
       "score": 8.65,
       "earthquake_count": 8,
       "exposed_airport_count": 1,
@@ -135,8 +135,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PNG",
+      "country": "Papua New Guinea",
       "score": 8.51,
       "earthquake_count": 7,
       "exposed_airport_count": 1,
@@ -153,8 +153,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "IDN",
+      "country": "Indonesia",
       "score": 4.14,
       "earthquake_count": 25,
       "exposed_airport_count": 7,
@@ -219,8 +219,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "NZL",
+      "country": "New Zealand",
       "score": 3.71,
       "earthquake_count": 4,
       "exposed_airport_count": 1,
@@ -237,8 +237,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "CHN",
+      "country": "China",
       "score": 2.89,
       "earthquake_count": 7,
       "exposed_airport_count": 3,
@@ -271,8 +271,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "ARG",
+      "country": "Argentina",
       "score": 2.68,
       "earthquake_count": 3,
       "exposed_airport_count": 2,
@@ -297,8 +297,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "CHL",
+      "country": "Chile",
       "score": 1.44,
       "earthquake_count": 8,
       "exposed_airport_count": 2,
@@ -323,8 +323,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "MNP",
+      "country": "Northern Mariana Islands",
       "score": 0.91,
       "earthquake_count": 3,
       "exposed_airport_count": 1,
@@ -341,8 +341,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "VUT",
+      "country": "Vanuatu",
       "score": 0.39,
       "earthquake_count": 9,
       "exposed_airport_count": 1,
@@ -359,8 +359,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "RUS",
+      "country": "Russia",
       "score": 0.33,
       "earthquake_count": 3,
       "exposed_airport_count": 1,

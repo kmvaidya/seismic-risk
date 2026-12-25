@@ -3,8 +3,8 @@
   "scoring_method": "shakemap",
   "countries": [
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "JPN",
+      "country": "Japan",
       "score": 41.36,
       "earthquake_count": 16,
       "exposed_airport_count": 17,
@@ -149,8 +149,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PER",
+      "country": "Peru",
       "score": 6.17,
       "earthquake_count": 9,
       "exposed_airport_count": 2,
@@ -175,8 +175,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PHL",
+      "country": "Philippines",
       "score": 5.54,
       "earthquake_count": 8,
       "exposed_airport_count": 2,
@@ -201,8 +201,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PNG",
+      "country": "Papua New Guinea",
       "score": 3.67,
       "earthquake_count": 10,
       "exposed_airport_count": 2,
@@ -227,8 +227,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "CHN",
+      "country": "China",
       "score": 2.04,
       "earthquake_count": 7,
       "exposed_airport_count": 1,
@@ -245,8 +245,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "IDN",
+      "country": "Indonesia",
       "score": 1.65,
       "earthquake_count": 19,
       "exposed_airport_count": 3,
@@ -279,8 +279,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "GUM",
+      "country": "Guam",
       "score": 1.43,
       "earthquake_count": 3,
       "exposed_airport_count": 1,
@@ -297,8 +297,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "RUS",
+      "country": "Russia",
       "score": 0.8,
       "earthquake_count": 3,
       "exposed_airport_count": 1,
@@ -315,8 +315,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "CHL",
+      "country": "Chile",
       "score": 0.37,
       "earthquake_count": 6,
       "exposed_airport_count": 1,

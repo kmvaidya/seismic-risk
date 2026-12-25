@@ -3,8 +3,8 @@
   "scoring_method": "shakemap",
   "countries": [
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "JPN",
+      "country": "Japan",
       "score": 8.39,
       "earthquake_count": 4,
       "exposed_airport_count": 4,
@@ -45,8 +45,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "TON",
+      "country": "Tonga",
       "score": 5.69,
       "earthquake_count": 8,
       "exposed_airport_count": 2,
@@ -71,8 +71,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "RUS",
+      "country": "Russia",
       "score": 4.73,
       "earthquake_count": 8,
       "exposed_airport_count": 1,
@@ -89,8 +89,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PHL",
+      "country": "Philippines",
       "score": 3.81,
       "earthquake_count": 3,
       "exposed_airport_count": 2,
@@ -115,8 +115,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "IDN",
+      "country": "Indonesia",
       "score": 3.6,
       "earthquake_count": 14,
       "exposed_airport_count": 3,
@@ -149,8 +149,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "CHN",
+      "country": "China",
       "score": 1.39,
       "earthquake_count": 8,
       "exposed_airport_count": 2,
@@ -175,8 +175,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PNG",
+      "country": "Papua New Guinea",
       "score": 1.07,
       "earthquake_count": 12,
       "exposed_airport_count": 1,
@@ -193,8 +193,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PAN",
+      "country": "Panama",
       "score": 1.05,
       "earthquake_count": 23,
       "exposed_airport_count": 1,
@@ -211,8 +211,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "NZL",
+      "country": "New Zealand",
       "score": 0.15,
       "earthquake_count": 3,
       "exposed_airport_count": 1,

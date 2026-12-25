@@ -3,8 +3,8 @@
   "scoring_method": "shakemap",
   "countries": [
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "VEN",
+      "country": "Venezuela",
       "score": 138.01,
       "earthquake_count": 3,
       "exposed_airport_count": 3,
@@ -37,8 +37,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PHL",
+      "country": "Philippines",
       "score": 35.71,
       "earthquake_count": 18,
       "exposed_airport_count": 5,
@@ -87,8 +87,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "JPN",
+      "country": "Japan",
       "score": 31.77,
       "earthquake_count": 11,
       "exposed_airport_count": 16,
@@ -225,8 +225,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "RUS",
+      "country": "Russia",
       "score": 5.78,
       "earthquake_count": 9,
       "exposed_airport_count": 1,
@@ -243,8 +243,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "GRC",
+      "country": "Greece",
       "score": 4.98,
       "earthquake_count": 3,
       "exposed_airport_count": 4,
@@ -285,8 +285,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "MEX",
+      "country": "Mexico",
       "score": 2.82,
       "earthquake_count": 15,
       "exposed_airport_count": 2,
@@ -311,8 +311,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "NZL",
+      "country": "New Zealand",
       "score": 2.61,
       "earthquake_count": 4,
       "exposed_airport_count": 2,
@@ -337,8 +337,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "CHN",
+      "country": "China",
       "score": 2.34,
       "earthquake_count": 7,
       "exposed_airport_count": 2,
@@ -363,8 +363,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "IDN",
+      "country": "Indonesia",
       "score": 1.36,
       "earthquake_count": 12,
       "exposed_airport_count": 3,
@@ -397,8 +397,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "CHL",
+      "country": "Chile",
       "score": 1.31,
       "earthquake_count": 5,
       "exposed_airport_count": 1,
@@ -415,8 +415,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "PNG",
+      "country": "Papua New Guinea",
       "score": 0.93,
       "earthquake_count": 7,
       "exposed_airport_count": 1,
@@ -433,8 +433,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "TON",
+      "country": "Tonga",
       "score": 0.47,
       "earthquake_count": 14,
       "exposed_airport_count": 1,
@@ -451,8 +451,8 @@
       ]
     },
     {
-      "iso_alpha3": "",
-      "country": "",
+      "iso_alpha3": "USA",
+      "country": "United States",
       "score": 0.22,
       "earthquake_count": 7,
       "exposed_airport_count": 1,
