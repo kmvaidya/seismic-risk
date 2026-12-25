@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -46,7 +46,7 @@ def _make_earthquake_feature(
 ) -> dict[str, Any]:
     """Create a GeoJSON Feature for an earthquake."""
     date_str = datetime.fromtimestamp(
-        earthquake.time_ms / 1000, tz=timezone.utc
+        earthquake.time_ms / 1000, tz=UTC
     ).strftime("%Y-%m-%d")
     return {
         "type": "Feature",
@@ -125,7 +125,7 @@ def export_geojson(
     geojson = {
         "type": "FeatureCollection",
         "metadata": {
-            "generated": datetime.now(tz=timezone.utc).isoformat(),
+            "generated": datetime.now(tz=UTC).isoformat(),
             "source": "seismic-risk",
             "country_count": len(results),
             "airport_count": sum(len(r.exposed_airports) for r in results),

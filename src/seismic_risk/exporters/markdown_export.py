@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from seismic_risk.history import TrendSummary
@@ -40,7 +40,7 @@ def export_markdown(
     trends: TrendSummary | None = None,
 ) -> Path:
     """Export risk results as Markdown with country summary and airport detail tables."""
-    timestamp = datetime.now(tz=timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    timestamp = datetime.now(tz=UTC).strftime("%Y-%m-%d %H:%M UTC")
     lines: list[str] = [
         "# Seismic Risk Report",
         f"Generated: {timestamp}",

@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Real-time seismic risk scoring for global aviation infrastructure"
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.10"
+requires-python = ">=3.13"
 authors = [
     { name = "Kshitij Vaidya" },
 ]
@@ -18,9 +18,6 @@ classifiers = [
     "Intended Audience :: Science/Research",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Topic :: Scientific/Engineering :: GIS",
 ]
@@ -67,7 +64,7 @@ Issues = "https://github.com/KayKv10/seismic-risk/issues"
 packages = ["src/seismic_risk"]
 
 [tool.ruff]
-target-version = "py310"
+target-version = "py313"
 line-length = 100
 src = ["src"]
 
@@ -79,7 +76,7 @@ testpaths = ["tests"]
 pythonpath = ["src", "scripts"]
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.13"
 warn_return_any = true
 warn_unused_configs = true
 

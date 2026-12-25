@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import math
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 from seismic_risk.config import ScoringMethod
 from seismic_risk.fetchers.shakemap import ShakeMapGrid, interpolate_pga
@@ -121,7 +121,7 @@ def compute_seismic_stats(
 
     strongest = max(earthquakes, key=lambda eq: eq.magnitude)
     s_date = datetime.fromtimestamp(
-        strongest.time_ms / 1000, tz=timezone.utc
+        strongest.time_ms / 1000, tz=UTC
     ).strftime("%Y-%m-%d")
 
     return avg_mag, StrongestEarthquake(

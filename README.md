@@ -1,12 +1,14 @@
 # seismic-risk
 
 [![CI](https://github.com/kmvaidya/seismic-risk/actions/workflows/ci.yml/badge.svg)](https://github.com/kmvaidya/seismic-risk/actions/workflows/ci.yml)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
+[![Python 3.13+](https://img.shields.io/badge/python-3.13%2B-blue)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Real-time seismic risk scoring for global aviation infrastructure. Cross-references live USGS earthquake data with airport databases and country metadata to identify airports exposed to seismic hazards.
 
 ## Quick Start
+
+Needs Python 3.13 or newer.
 
 ### Install from GitHub
 

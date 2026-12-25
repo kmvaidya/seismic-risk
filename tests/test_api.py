@@ -14,7 +14,7 @@ from seismic_risk.api import app
 
 
 @pytest.fixture(scope="module")
-def client() -> Generator[TestClient, None, None]:
+def client() -> Generator[TestClient]:
     """TestClient with lifespan entered so app.state is initialised."""
     with TestClient(app) as c:
         yield c
