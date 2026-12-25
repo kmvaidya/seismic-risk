@@ -291,8 +291,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 7,
-    "avg_magnitude": 5.13,
+    "earthquake_count": 8,
+    "avg_magnitude": 5.12,
     "strongest_earthquake": {
       "magnitude": 5.7,
       "date": "2026-12-16",
@@ -306,13 +306,50 @@
     "significant_events_count": 0,
     "exposed_airports": [
       {
+        "name": "Narita International Airport",
+        "iata_code": "NRT",
+        "latitude": 35.76858,
+        "longitude": 140.388714,
+        "municipality": "Narita",
+        "closest_quake_distance_km": 138.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u89g",
+            "magnitude": 5.1,
+            "latitude": 34.6553,
+            "longitude": 141.0788,
+            "depth_km": 42.351,
+            "time_ms": 1798085189632,
+            "place": "88 km SE of Shinmachi, Japan",
+            "distance_km": 138.8,
+            "exposure_contribution": 0.58,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.58
+      },
+      {
         "name": "Ibaraki Airport",
         "iata_code": "IBR",
         "latitude": 36.181456,
         "longitude": 140.414434,
         "municipality": "Omitama",
-        "closest_quake_distance_km": 197.0,
+        "closest_quake_distance_km": 180.1,
         "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u89g",
+            "magnitude": 5.1,
+            "latitude": 34.6553,
+            "longitude": 141.0788,
+            "depth_km": 42.351,
+            "time_ms": 1798085189632,
+            "place": "88 km SE of Shinmachi, Japan",
+            "distance_km": 180.1,
+            "exposure_contribution": 0.39,
+            "pga_g": null,
+            "mmi": null
+          },
           {
             "earthquake_id": "us7000u5ly",
             "magnitude": 5,
@@ -327,7 +364,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 0.3
+        "exposure_score": 0.69
       },
       {
         "name": "New Chitose Airport",
@@ -426,6 +463,30 @@
         "exposure_score": 0.48
       },
       {
+        "name": "Tokyo Haneda International Airport",
+        "iata_code": "HND",
+        "latitude": 35.549678,
+        "longitude": 139.786958,
+        "municipality": "Tokyo",
+        "closest_quake_distance_km": 153.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u89g",
+            "magnitude": 5.1,
+            "latitude": 34.6553,
+            "longitude": 141.0788,
+            "depth_km": 42.351,
+            "time_ms": 1798085189632,
+            "place": "88 km SE of Shinmachi, Japan",
+            "distance_km": 153.9,
+            "exposure_contribution": 0.5,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.5
+      },
+      {
         "name": "Naha International Airport",
         "iata_code": "OKA",
         "latitude": 26.192437,
@@ -475,6 +536,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u89g",
+        "magnitude": 5.1,
+        "latitude": 34.6553,
+        "longitude": 141.0788,
+        "depth_km": 42.351,
+        "time_ms": 1798085189632,
+        "place": "88 km SE of Shinmachi, Japan",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u7pn",
         "magnitude": 5.1,
@@ -553,7 +625,7 @@
         "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 6.34
+    "seismic_hub_risk_score": 7.81
   },
   {
     "country": "",
@@ -605,19 +677,19 @@
           },
           {
             "earthquake_id": "us7000u64g",
-            "magnitude": 5.2,
-            "latitude": 52.29,
-            "longitude": 159.5108,
-            "depth_km": 47.512,
-            "time_ms": 1797260004640,
-            "place": "103 km SE of Vilyuchinsk, Russia",
-            "distance_km": 121.0,
-            "exposure_contribution": 0.78,
+            "magnitude": 5.3,
+            "latitude": 52.3142,
+            "longitude": 159.6102,
+            "depth_km": 58.419,
+            "time_ms": 1797260005733,
+            "place": "106 km SE of Petropavlovsk-Kamchatsky, Russia",
+            "distance_km": 122.9,
+            "exposure_contribution": 0.81,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 6.01
+        "exposure_score": 6.04
       }
     ],
     "earthquakes": [
@@ -689,12 +761,12 @@
       },
       {
         "id": "us7000u64g",
-        "magnitude": 5.2,
-        "latitude": 52.29,
-        "longitude": 159.5108,
-        "depth_km": 47.512,
-        "time_ms": 1797260004640,
-        "place": "103 km SE of Vilyuchinsk, Russia",
+        "magnitude": 5.3,
+        "latitude": 52.3142,
+        "longitude": 159.6102,
+        "depth_km": 58.419,
+        "time_ms": 1797260005733,
+        "place": "106 km SE of Petropavlovsk-Kamchatsky, Russia",
         "country_code": "RU",
         "shakemap_available": false
       },
@@ -919,7 +991,7 @@
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 6.01
+    "seismic_hub_risk_score": 6.04
   },
   {
     "country": "",
@@ -934,8 +1006,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 6,
-    "avg_magnitude": 5.53,
+    "earthquake_count": 5,
+    "avg_magnitude": 5.6,
     "strongest_earthquake": {
       "magnitude": 6.8,
       "date": "2026-11-30",
@@ -1076,17 +1148,6 @@
         "place": "Revilla Gigedo Islands region",
         "country_code": "MX",
         "shakemap_available": true
-      },
-      {
-        "id": "us6000ud6z",
-        "magnitude": 5.2,
-        "latitude": 14.4137,
-        "longitude": -93.1933,
-        "depth_km": 35,
-        "time_ms": 1795521104311,
-        "place": "89 km WSW of Puerto Madero, Mexico",
-        "country_code": "MX",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 5.33
@@ -1104,7 +1165,7 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 22,
+    "earthquake_count": 23,
     "avg_magnitude": 5.25,
     "strongest_earthquake": {
       "magnitude": 5.9,
@@ -1277,6 +1338,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u8bi",
+        "magnitude": 5.2,
+        "latitude": -2.1893,
+        "longitude": 98.8987,
+        "depth_km": 10,
+        "time_ms": 1798122159831,
+        "place": "78 km WSW of Tuapejat, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u7v7",
         "magnitude": 5,
@@ -1539,10 +1611,10 @@
     "avg_magnitude": 5.08,
     "strongest_earthquake": {
       "magnitude": 5.1,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "depth_km": 10,
-      "latitude": -5.4651,
-      "longitude": 152.2608
+      "latitude": -5.5214,
+      "longitude": 152.1982
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -1575,6 +1647,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u8cb",
+        "magnitude": 5.1,
+        "latitude": -5.5214,
+        "longitude": 152.1982,
+        "depth_km": 10,
+        "time_ms": 1798131597192,
+        "place": "130 km S of Kokopo, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u85u",
         "magnitude": 5.1,
@@ -1629,133 +1712,9 @@
         "place": "25 km SSW of Lae, Papua New Guinea",
         "country_code": "PG",
         "shakemap_available": false
-      },
-      {
-        "id": "us6000udbn",
-        "magnitude": 5.1,
-        "latitude": -5.6575,
-        "longitude": 153.7057,
-        "depth_km": 10,
-        "time_ms": 1795554701069,
-        "place": "210 km WNW of Panguna, Papua New Guinea",
-        "country_code": "PG",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 2.67
-  },
-  {
-    "country": "",
-    "iso_alpha2": "CN",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 3,
-    "avg_magnitude": 5.27,
-    "strongest_earthquake": {
-      "magnitude": 5.4,
-      "date": "2026-12-13",
-      "depth_km": 10,
-      "latitude": 35.8327,
-      "longitude": 105.3882
-    },
-    "highest_pager_alert": "yellow",
-    "max_felt_reports": 8,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 1,
-    "exposed_airports": [
-      {
-        "name": "Lanzhou Zhongchuan International Airport",
-        "iata_code": "LHW",
-        "latitude": 36.515202,
-        "longitude": 103.620003,
-        "municipality": "Lanzhou (Yongdeng)",
-        "closest_quake_distance_km": 175.9,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u61t",
-            "magnitude": 5.4,
-            "latitude": 35.8327,
-            "longitude": 105.3882,
-            "depth_km": 10,
-            "time_ms": 1797196400863,
-            "place": "75 km ENE of Dingxi, China",
-            "distance_km": 175.9,
-            "exposure_contribution": 0.59,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.59
-      },
-      {
-        "name": "Xishuangbanna Gasa International Airport",
-        "iata_code": "JHG",
-        "latitude": 21.974648,
-        "longitude": 100.762224,
-        "municipality": "Jinghong (Gasa)",
-        "closest_quake_distance_km": 104.8,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ue1b",
-            "magnitude": 5.1,
-            "latitude": 22.257,
-            "longitude": 101.7324,
-            "depth_km": 10,
-            "time_ms": 1795828662716,
-            "place": "74 km NNW of Phôngsali, Laos",
-            "distance_km": 104.8,
-            "exposure_contribution": 0.96,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.96
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us7000u61t",
-        "magnitude": 5.4,
-        "latitude": 35.8327,
-        "longitude": 105.3882,
-        "depth_km": 10,
-        "time_ms": 1797196400863,
-        "place": "75 km ENE of Dingxi, China",
-        "country_code": "CN",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ue1b",
-        "magnitude": 5.1,
-        "latitude": 22.257,
-        "longitude": 101.7324,
-        "depth_km": 10,
-        "time_ms": 1795828662716,
-        "place": "74 km NNW of Phôngsali, Laos",
-        "country_code": "CN",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ud3i",
-        "magnitude": 5.3,
-        "latitude": 27.8532,
-        "longitude": 87.9299,
-        "depth_km": 10,
-        "time_ms": 1795483961994,
-        "place": "69 km WNW of Mangan, India",
-        "country_code": "CN",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 1.55
   },
   {
     "country": "",
@@ -1871,6 +1830,145 @@
       }
     ],
     "seismic_hub_risk_score": 1.4
+  },
+  {
+    "country": "",
+    "iso_alpha2": "PH",
+    "iso_alpha3": "",
+    "capital": "",
+    "population": 0,
+    "area_km2": 0,
+    "region": "",
+    "subregion": "",
+    "currencies": [],
+    "languages": [],
+    "un_member": false,
+    "bordering_countries": [],
+    "earthquake_count": 3,
+    "avg_magnitude": 5.2,
+    "strongest_earthquake": {
+      "magnitude": 5.3,
+      "date": "2026-12-24",
+      "depth_km": 114.9,
+      "latitude": 5.6923,
+      "longitude": 126.344
+    },
+    "highest_pager_alert": null,
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 0,
+    "exposed_airports": [
+      {
+        "name": "Francisco Bangoy International Airport",
+        "iata_code": "DVO",
+        "latitude": 7.12552,
+        "longitude": 125.646004,
+        "municipality": "Davao",
+        "closest_quake_distance_km": 177.0,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u8bk",
+            "magnitude": 5.3,
+            "latitude": 5.6923,
+            "longitude": 126.344,
+            "depth_km": 114.925,
+            "time_ms": 1798123032397,
+            "place": "76 km SSE of Pondaguitan, Philippines",
+            "distance_km": 177.0,
+            "exposure_contribution": 0.38,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us7000u5u2",
+            "magnitude": 5,
+            "latitude": 5.4958,
+            "longitude": 125.4495,
+            "depth_km": 204.392,
+            "time_ms": 1797067667263,
+            "place": "9 km SSE of Bukid, Philippines",
+            "distance_km": 182.5,
+            "exposure_contribution": 0.16,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.55
+      },
+      {
+        "name": "General Santos International Airport",
+        "iata_code": "GES",
+        "latitude": 6.057208,
+        "longitude": 125.096243,
+        "municipality": "General Santos",
+        "closest_quake_distance_km": 73.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u5u2",
+            "magnitude": 5,
+            "latitude": 5.4958,
+            "longitude": 125.4495,
+            "depth_km": 204.392,
+            "time_ms": 1797067667263,
+            "place": "9 km SSE of Bukid, Philippines",
+            "distance_km": 73.6,
+            "exposure_contribution": 0.26,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us7000u8bk",
+            "magnitude": 5.3,
+            "latitude": 5.6923,
+            "longitude": 126.344,
+            "depth_km": 114.925,
+            "time_ms": 1798123032397,
+            "place": "76 km SSE of Pondaguitan, Philippines",
+            "distance_km": 143.9,
+            "exposure_contribution": 0.49,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.75
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u8bk",
+        "magnitude": 5.3,
+        "latitude": 5.6923,
+        "longitude": 126.344,
+        "depth_km": 114.925,
+        "time_ms": 1798123032397,
+        "place": "76 km SSE of Pondaguitan, Philippines",
+        "country_code": "PH",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u5u2",
+        "magnitude": 5,
+        "latitude": 5.4958,
+        "longitude": 125.4495,
+        "depth_km": 204.392,
+        "time_ms": 1797067667263,
+        "place": "9 km SSE of Bukid, Philippines",
+        "country_code": "PH",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uh77",
+        "magnitude": 5.3,
+        "latitude": 3.8238,
+        "longitude": 122.9091,
+        "depth_km": 544.101,
+        "time_ms": 1796814438213,
+        "place": "268 km SSE of Tabiauan, Philippines",
+        "country_code": "PH",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 1.3
   },
   {
     "country": "",
@@ -1998,8 +2096,8 @@
     "languages": [],
     "un_member": false,
     "bordering_countries": [],
-    "earthquake_count": 10,
-    "avg_magnitude": 5.25,
+    "earthquake_count": 9,
+    "avg_magnitude": 5.26,
     "strongest_earthquake": {
       "magnitude": 6.4,
       "date": "2026-12-04",
@@ -2160,17 +2258,6 @@
         "place": "Kermadec Islands region",
         "country_code": "TO",
         "shakemap_available": false
-      },
-      {
-        "id": "us6000udmc",
-        "magnitude": 5.2,
-        "latitude": -20.5363,
-        "longitude": -177.7629,
-        "depth_km": 493.861,
-        "time_ms": 1795684965352,
-        "place": "265 km WNW of Houma, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 0.88
@@ -2282,9 +2369,9 @@
     "strongest_earthquake": {
       "magnitude": 5.3,
       "date": "2026-12-15",
-      "depth_km": 34.1,
-      "latitude": -15.9244,
-      "longitude": 167.218
+      "depth_km": 37.7,
+      "latitude": -15.8269,
+      "longitude": 167.274
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -2344,11 +2431,11 @@
       {
         "id": "us7000u6e1",
         "magnitude": 5.3,
-        "latitude": -15.9244,
-        "longitude": 167.218,
-        "depth_km": 34.061,
-        "time_ms": 1797361947705,
-        "place": "24 km NW of Norsup, Vanuatu",
+        "latitude": -15.8269,
+        "longitude": 167.274,
+        "depth_km": 37.679,
+        "time_ms": 1797361947679,
+        "place": "29 km NNW of Norsup, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
       },
