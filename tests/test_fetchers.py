@@ -8,7 +8,6 @@ from requests.exceptions import ConnectionError as RequestsConnectionError
 from requests.exceptions import HTTPError
 
 from seismic_risk.fetchers.airports import fetch_airports
-from seismic_risk.fetchers.countries import fetch_country_metadata
 from seismic_risk.fetchers.usgs import fetch_earthquakes, fetch_significant_earthquakes
 
 
@@ -231,61 +230,6 @@ class TestFetchAirports:
             use_cache=False,
         )
         assert result == []
-
-
-class TestFetchCountryMetadata:
-    @responses.activate
-    def test_http_404_omits_country(self):
-        responses.add(
-            responses.GET,
-            "https://restcountries.com/v3.1/alpha/XX",
-            status=404,
-        )
-        responses.add(
-            responses.GET,
-            "https://restcountries.com/v3.1/alpha/JP",
-            json=[{"name": {"common": "Japan"}, "cca3": "JPN"}],
-            status=200,
-        )
-        result = fetch_country_metadata({"XX", "JP"}, use_cache=False)
-        assert "XX" not in result
-        assert "JP" in result
-
-    @responses.activate
-    def test_all_fail_returns_empty(self):
-        responses.add(
-            responses.GET,
-            "https://restcountries.com/v3.1/alpha/XX",
-            status=500,
-        )
-        result = fetch_country_metadata({"XX"}, use_cache=False)
-        assert result == {}
-
-    @responses.activate
-    def test_timeout_gracefully_skipped(self):
-        responses.add(
-            responses.GET,
-            "https://restcountries.com/v3.1/alpha/JP",
-            body=RequestsConnectionError("Timeout"),
-        )
-        result = fetch_country_metadata({"JP"}, use_cache=False)
-        assert result == {}
-
-    @responses.activate
-    def test_valid_response_returns_metadata(self):
-        responses.add(
-            responses.GET,
-            "https://restcountries.com/v3.1/alpha/JP",
-            json=[{"name": {"common": "Japan"}, "cca3": "JPN", "population": 125800000}],
-            status=200,
-        )
-        result = fetch_country_metadata({"JP"}, use_cache=False)
-        assert "JP" in result
-        assert result["JP"]["name"]["common"] == "Japan"
-
-    def test_empty_country_codes_returns_empty(self):
-        result = fetch_country_metadata(set(), use_cache=False)
-        assert result == {}
 
 
 class TestFetchEarthquakesDateOverride:

@@ -101,7 +101,7 @@ curl "http://localhost:8000/risk?min_magnitude=4.0&days=14&format=csv"
 | USGS FDSN | Earthquake events | earthquake.usgs.gov |
 | USGS Feeds | Significant earthquakes (PAGER alerts) | earthquake.usgs.gov |
 | OurAirports | Airport locations & metadata | github.com/davidmegginson/ourairports-data |
-| REST Countries | Country metadata | restcountries.com |
+| REST Countries | Country metadata (bundled in `data/countries.json`, MPL-2.0) | gitlab.com/restcountries/restcountries |
 
 ### Pipeline Steps
 
@@ -110,7 +110,7 @@ curl "http://localhost:8000/risk?min_magnitude=4.0&days=14&format=csv"
 3. Filter countries with >= 3 qualifying earthquakes
 4. Fetch significant earthquake metadata (PAGER alerts)
 5. Download airport data, filter to large airports in qualifying countries
-6. Fetch country metadata (population, region, currencies)
+6. Look up country metadata (population, region, currencies) in the bundled table
 7. Compute Haversine distances between airports and earthquakes
 8. Filter airports within 200km exposure radius
 9. Calculate Seismic Hub Risk Score per country
@@ -219,8 +219,8 @@ src/seismic_risk/
 ├── history.py       # Daily snapshot storage, per-airport exposure tracking & trends
 ├── http.py          # Shared requests.Session with retry/backoff
 ├── cache.py         # File-based disk cache with TTL
-├── fetchers/        # Data fetchers (USGS, ShakeMap, airports, countries)
-├── data/            # Static data (airport movements)
+├── fetchers/        # Data fetchers (USGS, ShakeMap, airports)
+├── data/            # Static data (airport movements, countries)
 └── exporters/       # Output formatters (JSON, GeoJSON, HTML, CSV, Markdown)
 
 scripts/
@@ -263,4 +263,4 @@ uv run pytest --cov=seismic_risk
 
 ## License
 
-MIT
+MIT, except `src/seismic_risk/data/countries.json`, which is under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/).

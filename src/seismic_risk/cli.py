@@ -106,7 +106,7 @@ def run(
     ] = False,
     no_cache: Annotated[
         bool,
-        typer.Option("--no-cache", help="Disable disk caching for airports/country data."),
+        typer.Option("--no-cache", help="Disable disk caching for airports/ShakeMap data."),
     ] = False,
     history_dir: Annotated[
         Path | None,
