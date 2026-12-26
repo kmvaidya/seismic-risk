@@ -1,17 +1,27 @@
 [
   {
-    "country": "",
+    "country": "United States",
     "iso_alpha2": "US",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
+    "iso_alpha3": "USA",
+    "capital": "Washington, D.C.",
+    "population": 340110988,
+    "area_km2": 9525067,
+    "region": "Americas",
+    "subregion": "North America",
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "un_member": true,
+    "bordering_countries": [
+      "CAN",
+      "MEX"
+    ],
     "earthquake_count": 5,
     "avg_magnitude": 5.26,
     "strongest_earthquake": {
@@ -22,7 +32,7 @@
       "longitude": -174.9995
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 29162,
+    "max_felt_reports": 29165,
     "tsunami_warning_issued": true,
     "significant_events_count": 3,
     "exposed_airports": [
@@ -279,17 +289,24 @@
     "seismic_hub_risk_score": 17.88
   },
   {
-    "country": "",
+    "country": "Japan",
     "iso_alpha2": "JP",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
+    "iso_alpha3": "JPN",
+    "capital": "Tokyo",
+    "population": 123210000,
+    "area_km2": 377930,
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "currencies": [
+      {
+        "code": "JPY",
+        "name": "Japanese yen"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "un_member": true,
     "bordering_countries": [],
     "earthquake_count": 8,
     "avg_magnitude": 5.12,
@@ -628,20 +645,42 @@
     "seismic_hub_risk_score": 7.81
   },
   {
-    "country": "",
+    "country": "Russia",
     "iso_alpha2": "RU",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
+    "iso_alpha3": "RUS",
+    "capital": "Moscow",
+    "population": 146028325,
+    "area_km2": 17098246,
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "currencies": [
+      {
+        "code": "RUB",
+        "name": "Russian ruble"
+      }
+    ],
+    "languages": [
+      "Russian"
+    ],
+    "un_member": true,
+    "bordering_countries": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "PRK",
+      "LVA",
+      "LTU",
+      "MNG",
+      "NOR",
+      "POL",
+      "UKR"
+    ],
     "earthquake_count": 27,
-    "avg_magnitude": 5.49,
+    "avg_magnitude": 5.5,
     "strongest_earthquake": {
       "magnitude": 7.4,
       "date": "2026-11-30",
@@ -650,7 +689,7 @@
       "longitude": 176.8881
     },
     "highest_pager_alert": "yellow",
-    "max_felt_reports": 44,
+    "max_felt_reports": 48,
     "tsunami_warning_issued": true,
     "significant_events_count": 3,
     "exposed_airports": [
@@ -893,12 +932,12 @@
       },
       {
         "id": "us6000ueg6",
-        "magnitude": 5.4,
-        "latitude": 52.178,
-        "longitude": 177.278,
+        "magnitude": 5.5,
+        "latitude": 52.2157,
+        "longitude": 177.3035,
         "depth_km": 10,
-        "time_ms": 1796021574844,
-        "place": "287 km ESE of Attu Station, Alaska",
+        "time_ms": 1796021574960,
+        "place": "288 km ESE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
       },
@@ -994,18 +1033,29 @@
     "seismic_hub_risk_score": 6.04
   },
   {
-    "country": "",
+    "country": "Mexico",
     "iso_alpha2": "MX",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
+    "iso_alpha3": "MEX",
+    "capital": "Mexico City",
+    "population": 130575786,
+    "area_km2": 1964375,
+    "region": "Americas",
+    "subregion": "North America",
+    "currencies": [
+      {
+        "code": "MXN",
+        "name": "Mexican peso"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "un_member": true,
+    "bordering_countries": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ],
     "earthquake_count": 5,
     "avg_magnitude": 5.6,
     "strongest_earthquake": {
@@ -1016,7 +1066,7 @@
       "longitude": -93.6344
     },
     "highest_pager_alert": "green",
-    "max_felt_reports": 177,
+    "max_felt_reports": 183,
     "tsunami_warning_issued": true,
     "significant_events_count": 1,
     "exposed_airports": [
@@ -1153,20 +1203,31 @@
     "seismic_hub_risk_score": 5.33
   },
   {
-    "country": "",
+    "country": "Indonesia",
     "iso_alpha2": "ID",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
+    "iso_alpha3": "IDN",
+    "capital": "Jakarta",
+    "population": 284438782,
+    "area_km2": 1904569,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currencies": [
+      {
+        "code": "IDR",
+        "name": "Indonesian rupiah"
+      }
+    ],
+    "languages": [
+      "Indonesian"
+    ],
+    "un_member": true,
+    "bordering_countries": [
+      "TLS",
+      "MYS",
+      "PNG"
+    ],
     "earthquake_count": 23,
-    "avg_magnitude": 5.25,
+    "avg_magnitude": 5.27,
     "strongest_earthquake": {
       "magnitude": 5.9,
       "date": "2026-12-18",
@@ -1338,6 +1399,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u8jv",
+        "magnitude": 5.5,
+        "latitude": 0.8933,
+        "longitude": 119.93,
+        "depth_km": 35,
+        "time_ms": 1798235543612,
+        "place": "199 km N of Palu, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": true
+      },
       {
         "id": "us7000u8bi",
         "magnitude": 5.2,
@@ -1579,34 +1651,34 @@
         "place": "202 km SSE of Taliwang, Indonesia",
         "country_code": "ID",
         "shakemap_available": true
-      },
-      {
-        "id": "us6000udf2",
-        "magnitude": 5.1,
-        "latitude": -0.3577,
-        "longitude": 123.0389,
-        "depth_km": 109.066,
-        "time_ms": 1795608493525,
-        "place": "71 km NNE of Luwuk, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 4.01
   },
   {
-    "country": "",
+    "country": "Papua New Guinea",
     "iso_alpha2": "PG",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
+    "iso_alpha3": "PNG",
+    "capital": "Port Moresby",
+    "population": 11781559,
+    "area_km2": 462840,
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "currencies": [
+      {
+        "code": "PGK",
+        "name": "Papua New Guinean kina"
+      }
+    ],
+    "languages": [
+      "English",
+      "Hiri Motu",
+      "Tok Pisin"
+    ],
+    "un_member": true,
+    "bordering_countries": [
+      "IDN"
+    ],
     "earthquake_count": 6,
     "avg_magnitude": 5.08,
     "strongest_earthquake": {
@@ -1717,18 +1789,254 @@
     "seismic_hub_risk_score": 2.67
   },
   {
-    "country": "",
-    "iso_alpha2": "GT",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
+    "country": "Tonga",
+    "iso_alpha2": "TO",
+    "iso_alpha3": "TON",
+    "capital": "Nuku'alofa",
+    "population": 100179,
+    "area_km2": 747,
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "currencies": [
+      {
+        "code": "TOP",
+        "name": "Tongan paʻanga"
+      }
+    ],
+    "languages": [
+      "English",
+      "Tongan"
+    ],
+    "un_member": true,
     "bordering_countries": [],
+    "earthquake_count": 10,
+    "avg_magnitude": 5.23,
+    "strongest_earthquake": {
+      "magnitude": 6.4,
+      "date": "2026-12-04",
+      "depth_km": 571,
+      "latitude": -21.877,
+      "longitude": -179.6487
+    },
+    "highest_pager_alert": "green",
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 1,
+    "exposed_airports": [
+      {
+        "name": "Fua'amotu International Airport",
+        "iata_code": "TBU",
+        "latitude": -21.241438,
+        "longitude": -175.149164,
+        "municipality": "Nuku'alofa",
+        "closest_quake_distance_km": 170.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000uf5f",
+            "magnitude": 5.1,
+            "latitude": -22.7181,
+            "longitude": -175.6087,
+            "depth_km": 35,
+            "time_ms": 1796238344330,
+            "place": "166 km SSW of ‘Ohonua, Tonga",
+            "distance_km": 170.9,
+            "exposure_contribution": 0.43,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us6000ufuz",
+            "magnitude": 5,
+            "latitude": -20.3631,
+            "longitude": -173.7806,
+            "depth_km": 10,
+            "time_ms": 1796444142061,
+            "place": "85 km SE of Pangai, Tonga",
+            "distance_km": 172.6,
+            "exposure_contribution": 0.39,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.81
+      },
+      {
+        "name": "Vava'u International Airport",
+        "iata_code": "VAV",
+        "latitude": -18.5853,
+        "longitude": -173.962006,
+        "municipality": "Vava'u Island",
+        "closest_quake_distance_km": 179.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u7f6",
+            "magnitude": 5.2,
+            "latitude": -17.6194,
+            "longitude": -172.5998,
+            "depth_km": 10,
+            "time_ms": 1797772165881,
+            "place": "185 km NE of Neiafu, Tonga",
+            "distance_km": 179.6,
+            "exposure_contribution": 0.45,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us6000ufuz",
+            "magnitude": 5,
+            "latitude": -20.3631,
+            "longitude": -173.7806,
+            "depth_km": 10,
+            "time_ms": 1796444142061,
+            "place": "85 km SE of Pangai, Tonga",
+            "distance_km": 198.6,
+            "exposure_contribution": 0.3,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.76
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u7y7",
+        "magnitude": 5.2,
+        "latitude": -17.2391,
+        "longitude": -172.1082,
+        "depth_km": 10,
+        "time_ms": 1797970868767,
+        "place": "229 km SE of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u7f6",
+        "magnitude": 5.2,
+        "latitude": -17.6194,
+        "longitude": -172.5998,
+        "depth_km": 10,
+        "time_ms": 1797772165881,
+        "place": "185 km NE of Neiafu, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u62m",
+        "magnitude": 5.1,
+        "latitude": -15.7518,
+        "longitude": -173.0882,
+        "depth_km": 10,
+        "time_ms": 1797214163586,
+        "place": "79 km ENE of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uhe5",
+        "magnitude": 5.1,
+        "latitude": -15.4948,
+        "longitude": -174.8281,
+        "depth_km": 273.043,
+        "time_ms": 1796868457210,
+        "place": "121 km WNW of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uhdh",
+        "magnitude": 5,
+        "latitude": -30.1991,
+        "longitude": -177.4924,
+        "depth_km": 10,
+        "time_ms": 1796859949493,
+        "place": "Kermadec Islands, New Zealand",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ugx6",
+        "magnitude": 5,
+        "latitude": -17.1496,
+        "longitude": -172.6446,
+        "depth_km": 10,
+        "time_ms": 1796693331251,
+        "place": "180 km SE of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ufuz",
+        "magnitude": 5,
+        "latitude": -20.3631,
+        "longitude": -173.7806,
+        "depth_km": 10,
+        "time_ms": 1796444142061,
+        "place": "85 km SE of Pangai, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ufsm",
+        "magnitude": 6.4,
+        "latitude": -21.877,
+        "longitude": -179.6487,
+        "depth_km": 571,
+        "time_ms": 1796422557511,
+        "place": "Fiji region",
+        "country_code": "TO",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uf5f",
+        "magnitude": 5.1,
+        "latitude": -22.7181,
+        "longitude": -175.6087,
+        "depth_km": 35,
+        "time_ms": 1796238344330,
+        "place": "166 km SSW of ‘Ohonua, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uegc",
+        "magnitude": 5.2,
+        "latitude": -28.0795,
+        "longitude": -177.7308,
+        "depth_km": 10,
+        "time_ms": 1796022732564,
+        "place": "Kermadec Islands region",
+        "country_code": "TO",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 1.57
+  },
+  {
+    "country": "Guatemala",
+    "iso_alpha2": "GT",
+    "iso_alpha3": "GTM",
+    "capital": "Guatemala City",
+    "population": 18079810,
+    "area_km2": 108889,
+    "region": "Americas",
+    "subregion": "Central America",
+    "currencies": [
+      {
+        "code": "GTQ",
+        "name": "Guatemalan quetzal"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "un_member": true,
+    "bordering_countries": [
+      "BLZ",
+      "SLV",
+      "HND",
+      "MEX"
+    ],
     "earthquake_count": 3,
     "avg_magnitude": 5.27,
     "strongest_earthquake": {
@@ -1832,17 +2140,25 @@
     "seismic_hub_risk_score": 1.4
   },
   {
-    "country": "",
+    "country": "Philippines",
     "iso_alpha2": "PH",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
+    "iso_alpha3": "PHL",
+    "capital": "Manila",
+    "population": 114123600,
+    "area_km2": 342353,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "currencies": [
+      {
+        "code": "PHP",
+        "name": "Philippine peso"
+      }
+    ],
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "un_member": true,
     "bordering_countries": [],
     "earthquake_count": 3,
     "avg_magnitude": 5.2,
@@ -1971,18 +2287,32 @@
     "seismic_hub_risk_score": 1.3
   },
   {
-    "country": "",
+    "country": "Argentina",
     "iso_alpha2": "AR",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
+    "iso_alpha3": "ARG",
+    "capital": "Buenos Aires",
+    "population": 46735004,
+    "area_km2": 2780400,
+    "region": "Americas",
+    "subregion": "South America",
+    "currencies": [
+      {
+        "code": "ARS",
+        "name": "Argentine peso"
+      }
+    ],
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "un_member": true,
+    "bordering_countries": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
     "earthquake_count": 3,
     "avg_magnitude": 5.1,
     "strongest_earthquake": {
@@ -2084,197 +2414,34 @@
     "seismic_hub_risk_score": 1.1
   },
   {
-    "country": "",
-    "iso_alpha2": "TO",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
-    "earthquake_count": 9,
-    "avg_magnitude": 5.26,
-    "strongest_earthquake": {
-      "magnitude": 6.4,
-      "date": "2026-12-04",
-      "depth_km": 571,
-      "latitude": -21.877,
-      "longitude": -179.6487
-    },
-    "highest_pager_alert": "green",
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 1,
-    "exposed_airports": [
-      {
-        "name": "Fua'amotu International Airport",
-        "iata_code": "TBU",
-        "latitude": -21.241438,
-        "longitude": -175.149164,
-        "municipality": "Nuku'alofa",
-        "closest_quake_distance_km": 170.9,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000uf5f",
-            "magnitude": 5.1,
-            "latitude": -22.7181,
-            "longitude": -175.6087,
-            "depth_km": 35,
-            "time_ms": 1796238344330,
-            "place": "166 km SSW of ‘Ohonua, Tonga",
-            "distance_km": 170.9,
-            "exposure_contribution": 0.43,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.43
-      },
-      {
-        "name": "Vava'u International Airport",
-        "iata_code": "VAV",
-        "latitude": -18.5853,
-        "longitude": -173.962006,
-        "municipality": "Vava'u Island",
-        "closest_quake_distance_km": 179.6,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u7f6",
-            "magnitude": 5.2,
-            "latitude": -17.6194,
-            "longitude": -172.5998,
-            "depth_km": 10,
-            "time_ms": 1797772165881,
-            "place": "185 km NE of Neiafu, Tonga",
-            "distance_km": 179.6,
-            "exposure_contribution": 0.45,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.45
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us7000u7y7",
-        "magnitude": 5.2,
-        "latitude": -17.2391,
-        "longitude": -172.1082,
-        "depth_km": 10,
-        "time_ms": 1797970868767,
-        "place": "229 km SE of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u7f6",
-        "magnitude": 5.2,
-        "latitude": -17.6194,
-        "longitude": -172.5998,
-        "depth_km": 10,
-        "time_ms": 1797772165881,
-        "place": "185 km NE of Neiafu, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u62m",
-        "magnitude": 5.1,
-        "latitude": -15.7518,
-        "longitude": -173.0882,
-        "depth_km": 10,
-        "time_ms": 1797214163586,
-        "place": "79 km ENE of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uhe5",
-        "magnitude": 5.1,
-        "latitude": -15.4948,
-        "longitude": -174.8281,
-        "depth_km": 273.043,
-        "time_ms": 1796868457210,
-        "place": "121 km WNW of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uhdh",
-        "magnitude": 5,
-        "latitude": -30.1991,
-        "longitude": -177.4924,
-        "depth_km": 10,
-        "time_ms": 1796859949493,
-        "place": "Kermadec Islands, New Zealand",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ugx6",
-        "magnitude": 5,
-        "latitude": -17.1496,
-        "longitude": -172.6446,
-        "depth_km": 10,
-        "time_ms": 1796693331251,
-        "place": "180 km SE of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ufsm",
-        "magnitude": 6.4,
-        "latitude": -21.877,
-        "longitude": -179.6487,
-        "depth_km": 571,
-        "time_ms": 1796422557511,
-        "place": "Fiji region",
-        "country_code": "TO",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uf5f",
-        "magnitude": 5.1,
-        "latitude": -22.7181,
-        "longitude": -175.6087,
-        "depth_km": 35,
-        "time_ms": 1796238344330,
-        "place": "166 km SSW of ‘Ohonua, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uegc",
-        "magnitude": 5.2,
-        "latitude": -28.0795,
-        "longitude": -177.7308,
-        "depth_km": 10,
-        "time_ms": 1796022732564,
-        "place": "Kermadec Islands region",
-        "country_code": "TO",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 0.88
-  },
-  {
-    "country": "",
+    "country": "Turkey",
     "iso_alpha2": "TR",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
-    "bordering_countries": [],
+    "iso_alpha3": "TUR",
+    "capital": "Ankara",
+    "population": 85664944,
+    "area_km2": 783562,
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "currencies": [
+      {
+        "code": "TRY",
+        "name": "Turkish lira"
+      }
+    ],
+    "languages": [
+      "Turkish"
+    ],
+    "un_member": true,
+    "bordering_countries": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ],
     "earthquake_count": 3,
     "avg_magnitude": 5.5,
     "strongest_earthquake": {
@@ -2352,17 +2519,26 @@
     "seismic_hub_risk_score": 0.88
   },
   {
-    "country": "",
+    "country": "Vanuatu",
     "iso_alpha2": "VU",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
+    "iso_alpha3": "VUT",
+    "capital": "Port Vila",
+    "population": 321409,
+    "area_km2": 12189,
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "currencies": [
+      {
+        "code": "VUV",
+        "name": "Vanuatu vatu"
+      }
+    ],
+    "languages": [
+      "Bislama",
+      "English",
+      "French"
+    ],
+    "un_member": true,
     "bordering_countries": [],
     "earthquake_count": 6,
     "avg_magnitude": 5.13,
@@ -2487,20 +2663,27 @@
     "seismic_hub_risk_score": 0.68
   },
   {
-    "country": "",
+    "country": "Solomon Islands",
     "iso_alpha2": "SB",
-    "iso_alpha3": "",
-    "capital": "",
-    "population": 0,
-    "area_km2": 0,
-    "region": "",
-    "subregion": "",
-    "currencies": [],
-    "languages": [],
-    "un_member": false,
+    "iso_alpha3": "SLB",
+    "capital": "Honiara",
+    "population": 750325,
+    "area_km2": 28896,
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "currencies": [
+      {
+        "code": "SBD",
+        "name": "Solomon Islands dollar"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "un_member": true,
     "bordering_countries": [],
-    "earthquake_count": 5,
-    "avg_magnitude": 5.22,
+    "earthquake_count": 6,
+    "avg_magnitude": 5.2,
     "strongest_earthquake": {
       "magnitude": 5.5,
       "date": "2026-12-06",
@@ -2539,6 +2722,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u8fv",
+        "magnitude": 5.1,
+        "latitude": -8.9773,
+        "longitude": 158.1527,
+        "depth_km": 10,
+        "time_ms": 1798190196739,
+        "place": "173 km ESE of Gizo, Solomon Islands",
+        "country_code": "SB",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u639",
         "magnitude": 5.1,
