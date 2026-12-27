@@ -308,8 +308,8 @@
     ],
     "un_member": true,
     "bordering_countries": [],
-    "earthquake_count": 8,
-    "avg_magnitude": 5.12,
+    "earthquake_count": 7,
+    "avg_magnitude": 5.13,
     "strongest_earthquake": {
       "magnitude": 5.7,
       "date": "2026-12-16",
@@ -627,17 +627,6 @@
         "depth_km": 40.735,
         "time_ms": 1795925831948,
         "place": "38 km WNW of Naha, Japan",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000udry",
-        "magnitude": 5.1,
-        "latitude": 28.2341,
-        "longitude": 141.1473,
-        "depth_km": 84.412,
-        "time_ms": 1795721588174,
-        "place": "Bonin Islands, Japan region",
         "country_code": "JP",
         "shakemap_available": false
       }
@@ -1056,8 +1045,8 @@
       "GTM",
       "USA"
     ],
-    "earthquake_count": 5,
-    "avg_magnitude": 5.6,
+    "earthquake_count": 4,
+    "avg_magnitude": 5.58,
     "strongest_earthquake": {
       "magnitude": 6.8,
       "date": "2026-11-30",
@@ -1185,17 +1174,6 @@
         "depth_km": 127,
         "time_ms": 1796045759722,
         "place": "3 km S of Nueva Palestina, Mexico",
-        "country_code": "MX",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000udq5",
-        "magnitude": 5.7,
-        "latitude": 19.7952,
-        "longitude": -109.3733,
-        "depth_km": 10,
-        "time_ms": 1795706803927,
-        "place": "Revilla Gigedo Islands region",
         "country_code": "MX",
         "shakemap_available": true
       }
@@ -1399,6 +1377,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u8pf",
+        "magnitude": 5.5,
+        "latitude": -6.9537,
+        "longitude": 123.4662,
+        "depth_km": 639.433,
+        "time_ms": 1798319317510,
+        "place": "190 km SSE of Baubau, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": true
+      },
       {
         "id": "us7000u8jv",
         "magnitude": 5.5,
@@ -1640,20 +1629,194 @@
         "place": "177 km NW of Tobelo, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
-      },
-      {
-        "id": "us6000udm8",
-        "magnitude": 5.5,
-        "latitude": -10.5365,
-        "longitude": 117.2485,
-        "depth_km": 10,
-        "time_ms": 1795684119929,
-        "place": "202 km SSE of Taliwang, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 4.01
+  },
+  {
+    "country": "China",
+    "iso_alpha2": "CN",
+    "iso_alpha3": "CHN",
+    "capital": "Beijing",
+    "population": 1408280000,
+    "area_km2": 9706961,
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "currencies": [
+      {
+        "code": "CNY",
+        "name": "Chinese yuan"
+      }
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "un_member": true,
+    "bordering_countries": [
+      "AFG",
+      "BTN",
+      "MMR",
+      "HKG",
+      "IND",
+      "KAZ",
+      "NPL",
+      "PRK",
+      "KGZ",
+      "LAO",
+      "MAC",
+      "MNG",
+      "PAK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "earthquake_count": 3,
+    "avg_magnitude": 5.2,
+    "strongest_earthquake": {
+      "magnitude": 5.4,
+      "date": "2026-12-13",
+      "depth_km": 10,
+      "latitude": 35.8327,
+      "longitude": 105.3882
+    },
+    "highest_pager_alert": "yellow",
+    "max_felt_reports": 8,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 1,
+    "exposed_airports": [
+      {
+        "name": "Lanzhou Zhongchuan International Airport",
+        "iata_code": "LHW",
+        "latitude": 36.515202,
+        "longitude": 103.620003,
+        "municipality": "Lanzhou (Yongdeng)",
+        "closest_quake_distance_km": 175.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u61t",
+            "magnitude": 5.4,
+            "latitude": 35.8327,
+            "longitude": 105.3882,
+            "depth_km": 10,
+            "time_ms": 1797196400863,
+            "place": "75 km ENE of Dingxi, China",
+            "distance_km": 175.9,
+            "exposure_contribution": 0.59,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.59
+      },
+      {
+        "name": "Xishuangbanna Gasa International Airport",
+        "iata_code": "JHG",
+        "latitude": 21.974648,
+        "longitude": 100.762224,
+        "municipality": "Jinghong (Gasa)",
+        "closest_quake_distance_km": 104.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ue1b",
+            "magnitude": 5.1,
+            "latitude": 22.257,
+            "longitude": 101.7324,
+            "depth_km": 10,
+            "time_ms": 1795828662716,
+            "place": "74 km NNW of Phôngsali, Laos",
+            "distance_km": 104.8,
+            "exposure_contribution": 0.96,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.96
+      },
+      {
+        "name": "Chongqing Jiangbei International Airport",
+        "iata_code": "CKG",
+        "latitude": 29.712254,
+        "longitude": 106.651895,
+        "municipality": "Chongqing",
+        "closest_quake_distance_km": 120.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u8mq",
+            "magnitude": 5.1,
+            "latitude": 29.0843,
+            "longitude": 105.6369,
+            "depth_km": 10,
+            "time_ms": 1798275487116,
+            "place": "0 km WNW of Yunjin, China",
+            "distance_km": 120.6,
+            "exposure_contribution": 0.77,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.77
+      },
+      {
+        "name": "Chengdu Tianfu International Airport",
+        "iata_code": "TFU",
+        "latitude": 30.31252,
+        "longitude": 104.441284,
+        "municipality": "Chengdu (Jianyang)",
+        "closest_quake_distance_km": 178.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u8mq",
+            "magnitude": 5.1,
+            "latitude": 29.0843,
+            "longitude": 105.6369,
+            "depth_km": 10,
+            "time_ms": 1798275487116,
+            "place": "0 km WNW of Yunjin, China",
+            "distance_km": 178.8,
+            "exposure_contribution": 0.41,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.41
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u8mq",
+        "magnitude": 5.1,
+        "latitude": 29.0843,
+        "longitude": 105.6369,
+        "depth_km": 10,
+        "time_ms": 1798275487116,
+        "place": "0 km WNW of Yunjin, China",
+        "country_code": "CN",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u61t",
+        "magnitude": 5.4,
+        "latitude": 35.8327,
+        "longitude": 105.3882,
+        "depth_km": 10,
+        "time_ms": 1797196400863,
+        "place": "75 km ENE of Dingxi, China",
+        "country_code": "CN",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ue1b",
+        "magnitude": 5.1,
+        "latitude": 22.257,
+        "longitude": 101.7324,
+        "depth_km": 10,
+        "time_ms": 1795828662716,
+        "place": "74 km NNW of Phôngsali, Laos",
+        "country_code": "CN",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 2.73
   },
   {
     "country": "Papua New Guinea",
@@ -1946,10 +2109,10 @@
       {
         "id": "us6000uhdh",
         "magnitude": 5,
-        "latitude": -30.1991,
-        "longitude": -177.4924,
+        "latitude": -30.2078,
+        "longitude": -177.4773,
         "depth_km": 10,
-        "time_ms": 1796859949493,
+        "time_ms": 1796859949331,
         "place": "Kermadec Islands, New Zealand",
         "country_code": "TO",
         "shakemap_available": false
