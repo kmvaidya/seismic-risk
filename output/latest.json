@@ -634,394 +634,6 @@
     "seismic_hub_risk_score": 7.81
   },
   {
-    "country": "Russia",
-    "iso_alpha2": "RU",
-    "iso_alpha3": "RUS",
-    "capital": "Moscow",
-    "population": 146028325,
-    "area_km2": 17098246,
-    "region": "Europe",
-    "subregion": "Eastern Europe",
-    "currencies": [
-      {
-        "code": "RUB",
-        "name": "Russian ruble"
-      }
-    ],
-    "languages": [
-      "Russian"
-    ],
-    "un_member": true,
-    "bordering_countries": [
-      "AZE",
-      "BLR",
-      "CHN",
-      "EST",
-      "FIN",
-      "GEO",
-      "KAZ",
-      "PRK",
-      "LVA",
-      "LTU",
-      "MNG",
-      "NOR",
-      "POL",
-      "UKR"
-    ],
-    "earthquake_count": 27,
-    "avg_magnitude": 5.5,
-    "strongest_earthquake": {
-      "magnitude": 7.4,
-      "date": "2026-11-30",
-      "depth_km": 10,
-      "latitude": 51.8675,
-      "longitude": 176.8881
-    },
-    "highest_pager_alert": "yellow",
-    "max_felt_reports": 48,
-    "tsunami_warning_issued": true,
-    "significant_events_count": 3,
-    "exposed_airports": [
-      {
-        "name": "Yelizovo Airport",
-        "iata_code": "PKC",
-        "latitude": 53.168716,
-        "longitude": 158.451068,
-        "municipality": "Petropavlovsk-Kamchatsky",
-        "closest_quake_distance_km": 64.9,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ue3p",
-            "magnitude": 6.7,
-            "latitude": 53.6813,
-            "longitude": 157.9814,
-            "depth_km": 191,
-            "time_ms": 1795871707416,
-            "place": "60 km NNW of Yelizovo, Russia",
-            "distance_km": 64.9,
-            "exposure_contribution": 5.23,
-            "pga_g": 0.052322,
-            "mmi": 4.2
-          },
-          {
-            "earthquake_id": "us7000u64g",
-            "magnitude": 5.3,
-            "latitude": 52.3142,
-            "longitude": 159.6102,
-            "depth_km": 58.419,
-            "time_ms": 1797260005733,
-            "place": "106 km SE of Petropavlovsk-Kamchatsky, Russia",
-            "distance_km": 122.9,
-            "exposure_contribution": 0.81,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 6.04
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us7000u727",
-        "magnitude": 7.1,
-        "latitude": 44.0264,
-        "longitude": 147.6085,
-        "depth_km": 79.744,
-        "time_ms": 1797598485853,
-        "place": "East of Hokkaido, Japan",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000u6ya",
-        "magnitude": 5.2,
-        "latitude": 59.3649,
-        "longitude": 163.9563,
-        "depth_km": 10,
-        "time_ms": 1797565523218,
-        "place": "52 km ENE of Ossora, Russia",
-        "country_code": "RU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u6y7",
-        "magnitude": 5.2,
-        "latitude": 59.425,
-        "longitude": 164.0558,
-        "depth_km": 10,
-        "time_ms": 1797563481365,
-        "place": "59 km ENE of Ossora, Russia",
-        "country_code": "RU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u6me",
-        "magnitude": 5.7,
-        "latitude": 52.3539,
-        "longitude": 178.2,
-        "depth_km": 146,
-        "time_ms": 1797455582197,
-        "place": "Rat Islands, Aleutian Islands, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000u6ia",
-        "magnitude": 5,
-        "latitude": 48.4697,
-        "longitude": 154.3261,
-        "depth_km": 81.994,
-        "time_ms": 1797414426959,
-        "place": "277 km SSW of Severo-Kuril’sk, Russia",
-        "country_code": "RU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u6a3",
-        "magnitude": 5.3,
-        "latitude": 59.3804,
-        "longitude": 163.9549,
-        "depth_km": 10,
-        "time_ms": 1797315717042,
-        "place": "52 km ENE of Ossora, Russia",
-        "country_code": "RU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u64g",
-        "magnitude": 5.3,
-        "latitude": 52.3142,
-        "longitude": 159.6102,
-        "depth_km": 58.419,
-        "time_ms": 1797260005733,
-        "place": "106 km SE of Petropavlovsk-Kamchatsky, Russia",
-        "country_code": "RU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u63y",
-        "magnitude": 5.7,
-        "latitude": 59.4069,
-        "longitude": 163.8266,
-        "depth_km": 10,
-        "time_ms": 1797242903499,
-        "place": "46 km ENE of Ossora, Russia",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000u61d",
-        "magnitude": 5.4,
-        "latitude": 51.7446,
-        "longitude": 176.6626,
-        "depth_km": 10,
-        "time_ms": 1797191144514,
-        "place": "266 km ESE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000u5lg",
-        "magnitude": 5.1,
-        "latitude": 51.6345,
-        "longitude": 179.9356,
-        "depth_km": 10,
-        "time_ms": 1796995200264,
-        "place": "238 km W of Adak, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uh2w",
-        "magnitude": 5.1,
-        "latitude": 51.4681,
-        "longitude": 176.486,
-        "depth_km": 10,
-        "time_ms": 1796768030548,
-        "place": "272 km SE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ufaf",
-        "magnitude": 5.7,
-        "latitude": 51.1625,
-        "longitude": 179.7645,
-        "depth_km": 17.966,
-        "time_ms": 1796295588966,
-        "place": "262 km WSW of Adak, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uf17",
-        "magnitude": 5.2,
-        "latitude": 50.3692,
-        "longitude": 156.491,
-        "depth_km": 76.608,
-        "time_ms": 1796209650971,
-        "place": "42 km SE of Severo-Kuril’sk, Russia",
-        "country_code": "RU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uf01",
-        "magnitude": 5.1,
-        "latitude": 51.0529,
-        "longitude": 179.7907,
-        "depth_km": 10,
-        "time_ms": 1796192916588,
-        "place": "264 km WSW of Adak, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ueu4",
-        "magnitude": 5,
-        "latitude": 52.0219,
-        "longitude": 177.4764,
-        "depth_km": 14.937,
-        "time_ms": 1796140782510,
-        "place": "Rat Islands, Aleutian Islands, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ueli",
-        "magnitude": 5.2,
-        "latitude": 51.6419,
-        "longitude": 176.6398,
-        "depth_km": 10,
-        "time_ms": 1796070258096,
-        "place": "271 km ESE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uei0",
-        "magnitude": 5,
-        "latitude": 52.1092,
-        "longitude": 177.0976,
-        "depth_km": 10,
-        "time_ms": 1796043599992,
-        "place": "278 km ESE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uehy",
-        "magnitude": 5.2,
-        "latitude": 51.7511,
-        "longitude": 176.7795,
-        "depth_km": 10,
-        "time_ms": 1796043196402,
-        "place": "273 km ESE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ueg6",
-        "magnitude": 5.5,
-        "latitude": 52.2157,
-        "longitude": 177.3035,
-        "depth_km": 10,
-        "time_ms": 1796021574960,
-        "place": "288 km ESE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uefc",
-        "magnitude": 5.3,
-        "latitude": 51.6921,
-        "longitude": 176.9393,
-        "depth_km": 10,
-        "time_ms": 1796016118879,
-        "place": "286 km ESE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "attpauwe",
-        "magnitude": 5.5,
-        "latitude": 50.798,
-        "longitude": 175.409,
-        "depth_km": 31,
-        "time_ms": 1796016110000,
-        "place": "274 km SSE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uef8",
-        "magnitude": 5,
-        "latitude": 51.73,
-        "longitude": 177.2376,
-        "depth_km": 9.372,
-        "time_ms": 1796015905738,
-        "place": "Rat Islands, Aleutian Islands, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ueee",
-        "magnitude": 5.4,
-        "latitude": 51.7961,
-        "longitude": 176.9097,
-        "depth_km": 10,
-        "time_ms": 1796009706298,
-        "place": "279 km ESE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ueea",
-        "magnitude": 5.3,
-        "latitude": 51.7347,
-        "longitude": 176.7695,
-        "depth_km": 10,
-        "time_ms": 1796008690061,
-        "place": "273 km ESE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uee7",
-        "magnitude": 5.8,
-        "latitude": 51.9659,
-        "longitude": 177.0727,
-        "depth_km": 10,
-        "time_ms": 1796008370142,
-        "place": "282 km ESE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uee5",
-        "magnitude": 7.4,
-        "latitude": 51.8675,
-        "longitude": 176.8881,
-        "depth_km": 10,
-        "time_ms": 1796008061209,
-        "place": "274 km ESE of Attu Station, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000ue3p",
-        "magnitude": 6.7,
-        "latitude": 53.6813,
-        "longitude": 157.9814,
-        "depth_km": 191,
-        "time_ms": 1795871707416,
-        "place": "60 km NNW of Yelizovo, Russia",
-        "country_code": "RU",
-        "shakemap_available": true
-      }
-    ],
-    "seismic_hub_risk_score": 6.04
-  },
-  {
     "country": "Mexico",
     "iso_alpha2": "MX",
     "iso_alpha3": "MEX",
@@ -1204,7 +816,7 @@
       "MYS",
       "PNG"
     ],
-    "earthquake_count": 23,
+    "earthquake_count": 25,
     "avg_magnitude": 5.27,
     "strongest_earthquake": {
       "magnitude": 5.9,
@@ -1289,6 +901,30 @@
           }
         ],
         "exposure_score": 0.34
+      },
+      {
+        "name": "Pattimura International Airport",
+        "iata_code": "AMQ",
+        "latitude": -3.71026,
+        "longitude": 128.089005,
+        "municipality": "Ambon",
+        "closest_quake_distance_km": 116.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u8rs",
+            "magnitude": 5.4,
+            "latitude": -3.1129,
+            "longitude": 127.2231,
+            "depth_km": 10,
+            "time_ms": 1798344188377,
+            "place": "124 km WNW of Ambon, Indonesia",
+            "distance_km": 116.8,
+            "exposure_contribution": 1.15,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 1.15
       },
       {
         "name": "Adisoemarmo International Airport",
@@ -1377,6 +1013,28 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u8rs",
+        "magnitude": 5.4,
+        "latitude": -3.1129,
+        "longitude": 127.2231,
+        "depth_km": 10,
+        "time_ms": 1798344188377,
+        "place": "124 km WNW of Ambon, Indonesia",
+        "country_code": "ID",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000u8ra",
+        "magnitude": 5.1,
+        "latitude": 5.326,
+        "longitude": 126.5033,
+        "depth_km": 96.612,
+        "time_ms": 1798338634799,
+        "place": "115 km E of Sarangani, Philippines",
+        "country_code": "ID",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u8pf",
         "magnitude": 5.5,
@@ -1534,10 +1192,10 @@
       {
         "id": "us6000ufaj",
         "magnitude": 5.3,
-        "latitude": -8.3127,
-        "longitude": 121.4202,
+        "latitude": -8.3034,
+        "longitude": 121.4295,
         "depth_km": 10,
-        "time_ms": 1796297528646,
+        "time_ms": 1796297528469,
         "place": "64 km NNW of Ende, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
@@ -1631,7 +1289,395 @@
         "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 4.01
+    "seismic_hub_risk_score": 5.16
+  },
+  {
+    "country": "Russia",
+    "iso_alpha2": "RU",
+    "iso_alpha3": "RUS",
+    "capital": "Moscow",
+    "population": 146028325,
+    "area_km2": 17098246,
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "currencies": [
+      {
+        "code": "RUB",
+        "name": "Russian ruble"
+      }
+    ],
+    "languages": [
+      "Russian"
+    ],
+    "un_member": true,
+    "bordering_countries": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "PRK",
+      "LVA",
+      "LTU",
+      "MNG",
+      "NOR",
+      "POL",
+      "UKR"
+    ],
+    "earthquake_count": 27,
+    "avg_magnitude": 5.5,
+    "strongest_earthquake": {
+      "magnitude": 7.4,
+      "date": "2026-11-30",
+      "depth_km": 10,
+      "latitude": 51.8675,
+      "longitude": 176.8881
+    },
+    "highest_pager_alert": "yellow",
+    "max_felt_reports": 48,
+    "tsunami_warning_issued": true,
+    "significant_events_count": 2,
+    "exposed_airports": [
+      {
+        "name": "Yelizovo Airport",
+        "iata_code": "PKC",
+        "latitude": 53.168716,
+        "longitude": 158.451068,
+        "municipality": "Petropavlovsk-Kamchatsky",
+        "closest_quake_distance_km": 64.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us6000ue3p",
+            "magnitude": 6.7,
+            "latitude": 53.6813,
+            "longitude": 157.9814,
+            "depth_km": 191,
+            "time_ms": 1795871707416,
+            "place": "60 km NNW of Yelizovo, Russia",
+            "distance_km": 64.9,
+            "exposure_contribution": 2.08,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us7000u64g",
+            "magnitude": 5.3,
+            "latitude": 52.3142,
+            "longitude": 159.6102,
+            "depth_km": 58.419,
+            "time_ms": 1797260005733,
+            "place": "106 km SE of Petropavlovsk-Kamchatsky, Russia",
+            "distance_km": 122.9,
+            "exposure_contribution": 0.81,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 2.89
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u727",
+        "magnitude": 7.1,
+        "latitude": 44.0264,
+        "longitude": 147.6085,
+        "depth_km": 79.744,
+        "time_ms": 1797598485853,
+        "place": "East of Hokkaido, Japan",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000u6ya",
+        "magnitude": 5.2,
+        "latitude": 59.3649,
+        "longitude": 163.9563,
+        "depth_km": 10,
+        "time_ms": 1797565523218,
+        "place": "52 km ENE of Ossora, Russia",
+        "country_code": "RU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u6y7",
+        "magnitude": 5.2,
+        "latitude": 59.425,
+        "longitude": 164.0558,
+        "depth_km": 10,
+        "time_ms": 1797563481365,
+        "place": "59 km ENE of Ossora, Russia",
+        "country_code": "RU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u6me",
+        "magnitude": 5.7,
+        "latitude": 52.3539,
+        "longitude": 178.2,
+        "depth_km": 146,
+        "time_ms": 1797455582197,
+        "place": "Rat Islands, Aleutian Islands, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000u6ia",
+        "magnitude": 5,
+        "latitude": 48.4697,
+        "longitude": 154.3261,
+        "depth_km": 81.994,
+        "time_ms": 1797414426959,
+        "place": "277 km SSW of Severo-Kuril’sk, Russia",
+        "country_code": "RU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u6a3",
+        "magnitude": 5.3,
+        "latitude": 59.3804,
+        "longitude": 163.9549,
+        "depth_km": 10,
+        "time_ms": 1797315717042,
+        "place": "52 km ENE of Ossora, Russia",
+        "country_code": "RU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u64g",
+        "magnitude": 5.3,
+        "latitude": 52.3142,
+        "longitude": 159.6102,
+        "depth_km": 58.419,
+        "time_ms": 1797260005733,
+        "place": "106 km SE of Petropavlovsk-Kamchatsky, Russia",
+        "country_code": "RU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u63y",
+        "magnitude": 5.7,
+        "latitude": 59.4069,
+        "longitude": 163.8266,
+        "depth_km": 10,
+        "time_ms": 1797242903499,
+        "place": "46 km ENE of Ossora, Russia",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000u61d",
+        "magnitude": 5.4,
+        "latitude": 51.7446,
+        "longitude": 176.6626,
+        "depth_km": 10,
+        "time_ms": 1797191144514,
+        "place": "266 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000u5lg",
+        "magnitude": 5.1,
+        "latitude": 51.6345,
+        "longitude": 179.9356,
+        "depth_km": 10,
+        "time_ms": 1796995200264,
+        "place": "238 km W of Adak, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uh2w",
+        "magnitude": 5.1,
+        "latitude": 51.4681,
+        "longitude": 176.486,
+        "depth_km": 10,
+        "time_ms": 1796768030548,
+        "place": "272 km SE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ufaf",
+        "magnitude": 5.7,
+        "latitude": 51.0427,
+        "longitude": 179.8409,
+        "depth_km": 10,
+        "time_ms": 1796295586712,
+        "place": "261 km WSW of Adak, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uf17",
+        "magnitude": 5.2,
+        "latitude": 50.3692,
+        "longitude": 156.491,
+        "depth_km": 76.608,
+        "time_ms": 1796209650971,
+        "place": "42 km SE of Severo-Kuril’sk, Russia",
+        "country_code": "RU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uf01",
+        "magnitude": 5.1,
+        "latitude": 51.0529,
+        "longitude": 179.7907,
+        "depth_km": 10,
+        "time_ms": 1796192916588,
+        "place": "264 km WSW of Adak, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ueu4",
+        "magnitude": 5,
+        "latitude": 52.0219,
+        "longitude": 177.4764,
+        "depth_km": 14.937,
+        "time_ms": 1796140782510,
+        "place": "Rat Islands, Aleutian Islands, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ueli",
+        "magnitude": 5.2,
+        "latitude": 51.6419,
+        "longitude": 176.6398,
+        "depth_km": 10,
+        "time_ms": 1796070258096,
+        "place": "271 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uei0",
+        "magnitude": 5,
+        "latitude": 52.1092,
+        "longitude": 177.0976,
+        "depth_km": 10,
+        "time_ms": 1796043599992,
+        "place": "278 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uehy",
+        "magnitude": 5.2,
+        "latitude": 51.7511,
+        "longitude": 176.7795,
+        "depth_km": 10,
+        "time_ms": 1796043196402,
+        "place": "273 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ueg6",
+        "magnitude": 5.5,
+        "latitude": 52.2157,
+        "longitude": 177.3035,
+        "depth_km": 10,
+        "time_ms": 1796021574960,
+        "place": "288 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uefc",
+        "magnitude": 5.3,
+        "latitude": 51.6921,
+        "longitude": 176.9393,
+        "depth_km": 10,
+        "time_ms": 1796016118879,
+        "place": "286 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "attpauwe",
+        "magnitude": 5.5,
+        "latitude": 50.798,
+        "longitude": 175.409,
+        "depth_km": 31,
+        "time_ms": 1796016110000,
+        "place": "274 km SSE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uef8",
+        "magnitude": 5,
+        "latitude": 51.73,
+        "longitude": 177.2376,
+        "depth_km": 9.372,
+        "time_ms": 1796015905738,
+        "place": "Rat Islands, Aleutian Islands, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ueee",
+        "magnitude": 5.4,
+        "latitude": 51.7961,
+        "longitude": 176.9097,
+        "depth_km": 10,
+        "time_ms": 1796009706298,
+        "place": "279 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ueea",
+        "magnitude": 5.3,
+        "latitude": 51.7347,
+        "longitude": 176.7695,
+        "depth_km": 10,
+        "time_ms": 1796008690061,
+        "place": "273 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uee7",
+        "magnitude": 5.8,
+        "latitude": 51.9659,
+        "longitude": 177.0727,
+        "depth_km": 10,
+        "time_ms": 1796008370142,
+        "place": "282 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uee5",
+        "magnitude": 7.4,
+        "latitude": 51.8675,
+        "longitude": 176.8881,
+        "depth_km": 10,
+        "time_ms": 1796008061209,
+        "place": "274 km ESE of Attu Station, Alaska",
+        "country_code": "RU",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000ue3p",
+        "magnitude": 6.7,
+        "latitude": 53.6813,
+        "longitude": 157.9814,
+        "depth_km": 191,
+        "time_ms": 1795871707416,
+        "place": "60 km NNW of Yelizovo, Russia",
+        "country_code": "RU",
+        "shakemap_available": true
+      }
+    ],
+    "seismic_hub_risk_score": 2.89
   },
   {
     "country": "China",
@@ -1842,14 +1888,14 @@
     "bordering_countries": [
       "IDN"
     ],
-    "earthquake_count": 6,
-    "avg_magnitude": 5.08,
+    "earthquake_count": 8,
+    "avg_magnitude": 5.25,
     "strongest_earthquake": {
-      "magnitude": 5.1,
-      "date": "2026-12-24",
+      "magnitude": 5.8,
+      "date": "2026-12-27",
       "depth_km": 10,
-      "latitude": -5.5214,
-      "longitude": 152.1982
+      "latitude": -3.3242,
+      "longitude": 148.7332
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -1882,6 +1928,28 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u8wl",
+        "magnitude": 5.7,
+        "latitude": -3.5039,
+        "longitude": 148.8987,
+        "depth_km": 10,
+        "time_ms": 1798407813640,
+        "place": "234 km WSW of Kavieng, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000u8wj",
+        "magnitude": 5.8,
+        "latitude": -3.3242,
+        "longitude": 148.7332,
+        "depth_km": 10,
+        "time_ms": 1798406959461,
+        "place": "216 km SE of Lorengau, Papua New Guinea",
+        "country_code": "PG",
+        "shakemap_available": true
+      },
       {
         "id": "us7000u8cb",
         "magnitude": 5.1,
@@ -2625,23 +2693,23 @@
         "latitude": 40.128101,
         "longitude": 32.995098,
         "municipality": "Ankara",
-        "closest_quake_distance_km": 138.1,
+        "closest_quake_distance_km": 141.3,
         "nearby_quakes": [
           {
             "earthquake_id": "us6000ufap",
             "magnitude": 5.4,
-            "latitude": 40.9149,
-            "longitude": 34.2592,
+            "latitude": 40.9105,
+            "longitude": 34.3124,
             "depth_km": 10,
-            "time_ms": 1796299301826,
-            "place": "21 km ESE of Tosya, Turkey",
-            "distance_km": 138.1,
-            "exposure_contribution": 0.88,
+            "time_ms": 1796299301396,
+            "place": "23 km NW of İskilip, Turkey",
+            "distance_km": 141.3,
+            "exposure_contribution": 0.85,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 0.88
+        "exposure_score": 0.85
       }
     ],
     "earthquakes": [
@@ -2670,16 +2738,16 @@
       {
         "id": "us6000ufap",
         "magnitude": 5.4,
-        "latitude": 40.9149,
-        "longitude": 34.2592,
+        "latitude": 40.9105,
+        "longitude": 34.3124,
         "depth_km": 10,
-        "time_ms": 1796299301826,
-        "place": "21 km ESE of Tosya, Turkey",
+        "time_ms": 1796299301396,
+        "place": "23 km NW of İskilip, Turkey",
         "country_code": "TR",
         "shakemap_available": true
       }
     ],
-    "seismic_hub_risk_score": 0.88
+    "seismic_hub_risk_score": 0.85
   },
   {
     "country": "Vanuatu",
@@ -2703,8 +2771,8 @@
     ],
     "un_member": true,
     "bordering_countries": [],
-    "earthquake_count": 6,
-    "avg_magnitude": 5.13,
+    "earthquake_count": 5,
+    "avg_magnitude": 5.16,
     "strongest_earthquake": {
       "magnitude": 5.3,
       "date": "2026-12-15",
@@ -2810,148 +2878,8 @@
         "place": "78 km SSW of Lakatoro, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
-      },
-      {
-        "id": "us6000udtu",
-        "magnitude": 5,
-        "latitude": -14.5614,
-        "longitude": 167.9754,
-        "depth_km": 10,
-        "time_ms": 1795745600414,
-        "place": "88 km SSE of Sola, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 0.68
-  },
-  {
-    "country": "Solomon Islands",
-    "iso_alpha2": "SB",
-    "iso_alpha3": "SLB",
-    "capital": "Honiara",
-    "population": 750325,
-    "area_km2": 28896,
-    "region": "Oceania",
-    "subregion": "Melanesia",
-    "currencies": [
-      {
-        "code": "SBD",
-        "name": "Solomon Islands dollar"
-      }
-    ],
-    "languages": [
-      "English"
-    ],
-    "un_member": true,
-    "bordering_countries": [],
-    "earthquake_count": 6,
-    "avg_magnitude": 5.2,
-    "strongest_earthquake": {
-      "magnitude": 5.5,
-      "date": "2026-12-06",
-      "depth_km": 10,
-      "latitude": -9.8637,
-      "longitude": 154.1606
-    },
-    "highest_pager_alert": null,
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 0,
-    "exposed_airports": [
-      {
-        "name": "Honiara International Airport",
-        "iata_code": "HIR",
-        "latitude": -9.428,
-        "longitude": 160.054993,
-        "municipality": "Honiara",
-        "closest_quake_distance_km": 126.0,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000udt9",
-            "magnitude": 5.1,
-            "latitude": -9.6511,
-            "longitude": 161.1819,
-            "depth_km": 65.709,
-            "time_ms": 1795738020208,
-            "place": "111 km SSE of Auki, Solomon Islands",
-            "distance_km": 126.0,
-            "exposure_contribution": 0.6,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.6
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us7000u8fv",
-        "magnitude": 5.1,
-        "latitude": -8.9773,
-        "longitude": 158.1527,
-        "depth_km": 10,
-        "time_ms": 1798190196739,
-        "place": "173 km ESE of Gizo, Solomon Islands",
-        "country_code": "SB",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u639",
-        "magnitude": 5.1,
-        "latitude": -7.5759,
-        "longitude": 156.0153,
-        "depth_km": 95.477,
-        "time_ms": 1797224158474,
-        "place": "108 km WNW of Gizo, Solomon Islands",
-        "country_code": "SB",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u5za",
-        "magnitude": 5.1,
-        "latitude": -10.8048,
-        "longitude": 165.6013,
-        "depth_km": 25.108,
-        "time_ms": 1797151148778,
-        "place": "23 km WSW of Lata, Solomon Islands",
-        "country_code": "SB",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ug3j",
-        "magnitude": 5.5,
-        "latitude": -9.8637,
-        "longitude": 154.1606,
-        "depth_km": 10,
-        "time_ms": 1796559693714,
-        "place": "D'Entrecasteaux Islands region",
-        "country_code": "SB",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uflx",
-        "magnitude": 5.3,
-        "latitude": -10.5212,
-        "longitude": 164.7775,
-        "depth_km": 10,
-        "time_ms": 1796388444141,
-        "place": "113 km WNW of Lata, Solomon Islands",
-        "country_code": "SB",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000udt9",
-        "magnitude": 5.1,
-        "latitude": -9.6511,
-        "longitude": 161.1819,
-        "depth_km": 65.709,
-        "time_ms": 1795738020208,
-        "place": "111 km SSE of Auki, Solomon Islands",
-        "country_code": "SB",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 0.6
   }
 ]
