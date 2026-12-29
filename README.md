@@ -77,20 +77,20 @@ curl "http://localhost:8000/risk?min_magnitude=4.0&days=14&format=csv"
 *Updated daily by [GitHub Actions](https://github.com/kmvaidya/seismic-risk/actions/workflows/daily-report.yml). View the [interactive map](https://kmvaidya.github.io/seismic-risk/latest.html).*
 
 <!-- LATEST_RESULTS_START -->
-*Last updated: 2026-12-28 15:11 UTC*
+*Last updated: 2026-12-29 14:17 UTC*
 
 | # | Country | ISO | Score | Trend | Quakes | Airports | Alert |
 |--:|:--------|:----|------:|:------|-------:|---------:|:------|
-| 1 | United States | USA | 17.9 | ~ | 5 | 8 | green |
-| 2 | Japan | JPN | 7.8 | ~ | 7 | 9 | - |
+| 1 | Japan | JPN | 7.8 | ~ | 7 | 9 | - |
+| 2 | Greece | GRC | 7.3 | NEW | 3 | 4 | - |
 | 3 | Mexico | MEX | 5.3 | ~ | 4 | 3 | green |
-| 4 | Indonesia | IDN | 5.2 | +1.2 | 25 | 7 | - |
-| 5 | Russia | RUS | 2.9 | -3.1 | 27 | 1 | yellow |
-| 6 | China | CHN | 2.7 | ~ | 3 | 4 | yellow |
-| 7 | Papua New Guinea | PNG | 2.7 | ~ | 8 | 1 | - |
-| 8 | Tonga | TON | 1.6 | ~ | 10 | 2 | green |
-| 9 | Guatemala | GTM | 1.4 | ~ | 3 | 1 | - |
-| 10 | Philippines | PHL | 1.3 | ~ | 3 | 2 | - |
+| 4 | Indonesia | IDN | 5.2 | ~ | 23 | 7 | - |
+| 5 | Papua New Guinea | PNG | 2.7 | ~ | 8 | 1 | - |
+| 6 | Tonga | TON | 1.6 | ~ | 10 | 2 | green |
+| 7 | Guatemala | GTM | 1.4 | ~ | 3 | 1 | - |
+| 8 | Philippines | PHL | 1.3 | ~ | 3 | 2 | - |
+| 9 | Turkey | TUR | 0.8 | ~ | 3 | 1 | yellow |
+| 10 | Russia | RUS | 0.8 | -2.1 | 26 | 1 | yellow |
 <!-- LATEST_RESULTS_END -->
 
 ## How It Works
