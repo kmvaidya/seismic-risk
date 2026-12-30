@@ -1,350 +1,5 @@
 [
   {
-    "country": "Japan",
-    "iso_alpha2": "JP",
-    "iso_alpha3": "JPN",
-    "capital": "Tokyo",
-    "population": 123210000,
-    "area_km2": 377930,
-    "region": "Asia",
-    "subregion": "Eastern Asia",
-    "currencies": [
-      {
-        "code": "JPY",
-        "name": "Japanese yen"
-      }
-    ],
-    "languages": [
-      "Japanese"
-    ],
-    "un_member": true,
-    "bordering_countries": [],
-    "earthquake_count": 7,
-    "avg_magnitude": 5.13,
-    "strongest_earthquake": {
-      "magnitude": 5.7,
-      "date": "2026-12-16",
-      "depth_km": 567.1,
-      "latitude": 27.4159,
-      "longitude": 138.92
-    },
-    "highest_pager_alert": null,
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 0,
-    "exposed_airports": [
-      {
-        "name": "Narita International Airport",
-        "iata_code": "NRT",
-        "latitude": 35.76858,
-        "longitude": 140.388714,
-        "municipality": "Narita",
-        "closest_quake_distance_km": 138.8,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u89g",
-            "magnitude": 5.1,
-            "latitude": 34.6553,
-            "longitude": 141.0788,
-            "depth_km": 42.351,
-            "time_ms": 1798085189632,
-            "place": "88 km SE of Shinmachi, Japan",
-            "distance_km": 138.8,
-            "exposure_contribution": 0.58,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.58
-      },
-      {
-        "name": "Ibaraki Airport",
-        "iata_code": "IBR",
-        "latitude": 36.181456,
-        "longitude": 140.414434,
-        "municipality": "Omitama",
-        "closest_quake_distance_km": 180.1,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u89g",
-            "magnitude": 5.1,
-            "latitude": 34.6553,
-            "longitude": 141.0788,
-            "depth_km": 42.351,
-            "time_ms": 1798085189632,
-            "place": "88 km SE of Shinmachi, Japan",
-            "distance_km": 180.1,
-            "exposure_contribution": 0.39,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us7000u5ly",
-            "magnitude": 5,
-            "latitude": 37.2411,
-            "longitude": 142.1856,
-            "depth_km": 29.626,
-            "time_ms": 1797004409259,
-            "place": "104 km E of Tomioka, Japan",
-            "distance_km": 197.0,
-            "exposure_contribution": 0.3,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.69
-      },
-      {
-        "name": "New Chitose Airport",
-        "iata_code": "CTS",
-        "latitude": 42.774753,
-        "longitude": 141.690414,
-        "municipality": "Sapporo",
-        "closest_quake_distance_km": 126.1,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u5ld",
-            "magnitude": 5,
-            "latitude": 41.6642,
-            "longitude": 141.998,
-            "depth_km": 88.951,
-            "time_ms": 1796993902665,
-            "place": "77 km ENE of Mutsu, Japan",
-            "distance_km": 126.1,
-            "exposure_contribution": 0.47,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.47
-      },
-      {
-        "name": "Hakodate Airport",
-        "iata_code": "HKD",
-        "latitude": 41.77,
-        "longitude": 140.822006,
-        "municipality": "Hakodate",
-        "closest_quake_distance_km": 98.3,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u5ld",
-            "magnitude": 5,
-            "latitude": 41.6642,
-            "longitude": 141.998,
-            "depth_km": 88.951,
-            "time_ms": 1796993902665,
-            "place": "77 km ENE of Mutsu, Japan",
-            "distance_km": 98.3,
-            "exposure_contribution": 0.6,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.6
-      },
-      {
-        "name": "Aomori Airport",
-        "iata_code": "AOJ",
-        "latitude": 40.733777,
-        "longitude": 140.689477,
-        "municipality": "Aomori",
-        "closest_quake_distance_km": 150.6,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u5ld",
-            "magnitude": 5,
-            "latitude": 41.6642,
-            "longitude": 141.998,
-            "depth_km": 88.951,
-            "time_ms": 1796993902665,
-            "place": "77 km ENE of Mutsu, Japan",
-            "distance_km": 150.6,
-            "exposure_contribution": 0.38,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.38
-      },
-      {
-        "name": "Sendai Airport",
-        "iata_code": "SDJ",
-        "latitude": 38.139702,
-        "longitude": 140.917007,
-        "municipality": "Natori",
-        "closest_quake_distance_km": 149.8,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u5ly",
-            "magnitude": 5,
-            "latitude": 37.2411,
-            "longitude": 142.1856,
-            "depth_km": 29.626,
-            "time_ms": 1797004409259,
-            "place": "104 km E of Tomioka, Japan",
-            "distance_km": 149.8,
-            "exposure_contribution": 0.48,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.48
-      },
-      {
-        "name": "Tokyo Haneda International Airport",
-        "iata_code": "HND",
-        "latitude": 35.549678,
-        "longitude": 139.786958,
-        "municipality": "Tokyo",
-        "closest_quake_distance_km": 153.9,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u89g",
-            "magnitude": 5.1,
-            "latitude": 34.6553,
-            "longitude": 141.0788,
-            "depth_km": 42.351,
-            "time_ms": 1798085189632,
-            "place": "88 km SE of Shinmachi, Japan",
-            "distance_km": 153.9,
-            "exposure_contribution": 0.5,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.5
-      },
-      {
-        "name": "Naha International Airport",
-        "iata_code": "OKA",
-        "latitude": 26.192437,
-        "longitude": 127.639804,
-        "municipality": "Naha",
-        "closest_quake_distance_km": 35.6,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ue97",
-            "magnitude": 5,
-            "latitude": 26.3555,
-            "longitude": 127.332,
-            "depth_km": 40.735,
-            "time_ms": 1795925831948,
-            "place": "38 km WNW of Naha, Japan",
-            "distance_km": 35.6,
-            "exposure_contribution": 2.19,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 2.19
-      },
-      {
-        "name": "Kadena Air Base",
-        "iata_code": "DNA",
-        "latitude": 26.351667,
-        "longitude": 127.769444,
-        "municipality": "Okinawa",
-        "closest_quake_distance_km": 43.6,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ue97",
-            "magnitude": 5,
-            "latitude": 26.3555,
-            "longitude": 127.332,
-            "depth_km": 40.735,
-            "time_ms": 1795925831948,
-            "place": "38 km WNW of Naha, Japan",
-            "distance_km": 43.6,
-            "exposure_contribution": 1.92,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 1.92
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us7000u89g",
-        "magnitude": 5.1,
-        "latitude": 34.6553,
-        "longitude": 141.0788,
-        "depth_km": 42.351,
-        "time_ms": 1798085189632,
-        "place": "88 km SE of Shinmachi, Japan",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u7pn",
-        "magnitude": 5.1,
-        "latitude": 29.1149,
-        "longitude": 141.4622,
-        "depth_km": 54.115,
-        "time_ms": 1797879331717,
-        "place": "Izu Islands, Japan region",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u6fx",
-        "magnitude": 5.7,
-        "latitude": 27.4159,
-        "longitude": 138.92,
-        "depth_km": 567.115,
-        "time_ms": 1797382848563,
-        "place": "Bonin Islands, Japan region",
-        "country_code": "JP",
-        "shakemap_available": true
-      },
-      {
-        "id": "us7000u5ly",
-        "magnitude": 5,
-        "latitude": 37.2411,
-        "longitude": 142.1856,
-        "depth_km": 29.626,
-        "time_ms": 1797004409259,
-        "place": "104 km E of Tomioka, Japan",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u5ld",
-        "magnitude": 5,
-        "latitude": 41.6642,
-        "longitude": 141.998,
-        "depth_km": 88.951,
-        "time_ms": 1796993902665,
-        "place": "77 km ENE of Mutsu, Japan",
-        "country_code": "JP",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uf0v",
-        "magnitude": 5,
-        "latitude": 45.4046,
-        "longitude": 150.7901,
-        "depth_km": 43.124,
-        "time_ms": 1796205702932,
-        "place": "229 km E of Kuril’sk, Russia",
-        "country_code": "JP",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ue97",
-        "magnitude": 5,
-        "latitude": 26.3555,
-        "longitude": 127.332,
-        "depth_km": 40.735,
-        "time_ms": 1795925831948,
-        "place": "38 km WNW of Naha, Japan",
-        "country_code": "JP",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 7.81
-  },
-  {
     "country": "Greece",
     "iso_alpha2": "GR",
     "iso_alpha3": "GRC",
@@ -804,8 +459,8 @@
       "MYS",
       "PNG"
     ],
-    "earthquake_count": 23,
-    "avg_magnitude": 5.27,
+    "earthquake_count": 21,
+    "avg_magnitude": 5.29,
     "strongest_earthquake": {
       "magnitude": 5.9,
       "date": "2026-12-18",
@@ -1201,12 +856,12 @@
       },
       {
         "id": "us6000uf62",
-        "magnitude": 5.4,
-        "latitude": 2.9808,
-        "longitude": 126.8108,
+        "magnitude": 5.5,
+        "latitude": 2.915,
+        "longitude": 126.6353,
         "depth_km": 10,
-        "time_ms": 1796242030219,
-        "place": "192 km NW of Tobelo, Indonesia",
+        "time_ms": 1796242030611,
+        "place": "201 km NW of Tobelo, Indonesia",
         "country_code": "ID",
         "shakemap_available": true
       },
@@ -1231,31 +886,543 @@
         "place": "22 km W of Pariaman, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
-      },
-      {
-        "id": "us6000ue9f",
-        "magnitude": 5,
-        "latitude": 2.781,
-        "longitude": 126.7689,
-        "depth_km": 35,
-        "time_ms": 1795928064827,
-        "place": "180 km NW of Tobelo, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ue8i",
-        "magnitude": 5.4,
-        "latitude": 2.784,
-        "longitude": 126.7372,
-        "depth_km": 35,
-        "time_ms": 1795915850489,
-        "place": "183 km NW of Tobelo, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 5.16
+  },
+  {
+    "country": "Tonga",
+    "iso_alpha2": "TO",
+    "iso_alpha3": "TON",
+    "capital": "Nuku'alofa",
+    "population": 100179,
+    "area_km2": 747,
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "currencies": [
+      {
+        "code": "TOP",
+        "name": "Tongan paʻanga"
+      }
+    ],
+    "languages": [
+      "English",
+      "Tongan"
+    ],
+    "un_member": true,
+    "bordering_countries": [],
+    "earthquake_count": 11,
+    "avg_magnitude": 5.25,
+    "strongest_earthquake": {
+      "magnitude": 6.4,
+      "date": "2026-12-04",
+      "depth_km": 571,
+      "latitude": -21.877,
+      "longitude": -179.6487
+    },
+    "highest_pager_alert": "green",
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 1,
+    "exposed_airports": [
+      {
+        "name": "Fua'amotu International Airport",
+        "iata_code": "TBU",
+        "latitude": -21.241438,
+        "longitude": -175.149164,
+        "municipality": "Nuku'alofa",
+        "closest_quake_distance_km": 69.5,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u97g",
+            "magnitude": 5.3,
+            "latitude": -21.3759,
+            "longitude": -174.4942,
+            "depth_km": 10,
+            "time_ms": 1798550261976,
+            "place": "48 km E of ‘Ohonua, Tonga",
+            "distance_km": 69.5,
+            "exposure_contribution": 2.17,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us6000uf5f",
+            "magnitude": 5.2,
+            "latitude": -22.7241,
+            "longitude": -175.2822,
+            "depth_km": 10,
+            "time_ms": 1796238338919,
+            "place": "156 km SSW of ‘Ohonua, Tonga",
+            "distance_km": 165.4,
+            "exposure_contribution": 0.52,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us6000ufuz",
+            "magnitude": 5,
+            "latitude": -20.3631,
+            "longitude": -173.7806,
+            "depth_km": 10,
+            "time_ms": 1796444142061,
+            "place": "85 km SE of Pangai, Tonga",
+            "distance_km": 172.6,
+            "exposure_contribution": 0.39,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 3.07
+      },
+      {
+        "name": "Vava'u International Airport",
+        "iata_code": "VAV",
+        "latitude": -18.5853,
+        "longitude": -173.962006,
+        "municipality": "Vava'u Island",
+        "closest_quake_distance_km": 179.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u7f6",
+            "magnitude": 5.2,
+            "latitude": -17.6194,
+            "longitude": -172.5998,
+            "depth_km": 10,
+            "time_ms": 1797772165881,
+            "place": "185 km NE of Neiafu, Tonga",
+            "distance_km": 179.6,
+            "exposure_contribution": 0.45,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us6000ufuz",
+            "magnitude": 5,
+            "latitude": -20.3631,
+            "longitude": -173.7806,
+            "depth_km": 10,
+            "time_ms": 1796444142061,
+            "place": "85 km SE of Pangai, Tonga",
+            "distance_km": 198.6,
+            "exposure_contribution": 0.3,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.76
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u97g",
+        "magnitude": 5.3,
+        "latitude": -21.3759,
+        "longitude": -174.4942,
+        "depth_km": 10,
+        "time_ms": 1798550261976,
+        "place": "48 km E of ‘Ohonua, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u7y7",
+        "magnitude": 5.2,
+        "latitude": -17.2391,
+        "longitude": -172.1082,
+        "depth_km": 10,
+        "time_ms": 1797970868767,
+        "place": "229 km SE of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u7f6",
+        "magnitude": 5.2,
+        "latitude": -17.6194,
+        "longitude": -172.5998,
+        "depth_km": 10,
+        "time_ms": 1797772165881,
+        "place": "185 km NE of Neiafu, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u62m",
+        "magnitude": 5.1,
+        "latitude": -15.7518,
+        "longitude": -173.0882,
+        "depth_km": 10,
+        "time_ms": 1797214163586,
+        "place": "79 km ENE of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uhe5",
+        "magnitude": 5.1,
+        "latitude": -15.4948,
+        "longitude": -174.8281,
+        "depth_km": 273.043,
+        "time_ms": 1796868457210,
+        "place": "121 km WNW of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uhdh",
+        "magnitude": 5,
+        "latitude": -30.2078,
+        "longitude": -177.4773,
+        "depth_km": 10,
+        "time_ms": 1796859949331,
+        "place": "Kermadec Islands, New Zealand",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ugx6",
+        "magnitude": 5,
+        "latitude": -17.1496,
+        "longitude": -172.6446,
+        "depth_km": 10,
+        "time_ms": 1796693331251,
+        "place": "180 km SE of Hihifo, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ufuz",
+        "magnitude": 5,
+        "latitude": -20.3631,
+        "longitude": -173.7806,
+        "depth_km": 10,
+        "time_ms": 1796444142061,
+        "place": "85 km SE of Pangai, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ufsm",
+        "magnitude": 6.4,
+        "latitude": -21.877,
+        "longitude": -179.6487,
+        "depth_km": 571,
+        "time_ms": 1796422557511,
+        "place": "Fiji region",
+        "country_code": "TO",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uf5f",
+        "magnitude": 5.2,
+        "latitude": -22.7241,
+        "longitude": -175.2822,
+        "depth_km": 10,
+        "time_ms": 1796238338919,
+        "place": "156 km SSW of ‘Ohonua, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000uegc",
+        "magnitude": 5.2,
+        "latitude": -28.0795,
+        "longitude": -177.7308,
+        "depth_km": 10,
+        "time_ms": 1796022732564,
+        "place": "Kermadec Islands region",
+        "country_code": "TO",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 3.83
+  },
+  {
+    "country": "Japan",
+    "iso_alpha2": "JP",
+    "iso_alpha3": "JPN",
+    "capital": "Tokyo",
+    "population": 123210000,
+    "area_km2": 377930,
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "currencies": [
+      {
+        "code": "JPY",
+        "name": "Japanese yen"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "un_member": true,
+    "bordering_countries": [],
+    "earthquake_count": 6,
+    "avg_magnitude": 5.15,
+    "strongest_earthquake": {
+      "magnitude": 5.7,
+      "date": "2026-12-16",
+      "depth_km": 567.1,
+      "latitude": 27.4159,
+      "longitude": 138.92
+    },
+    "highest_pager_alert": null,
+    "max_felt_reports": 0,
+    "tsunami_warning_issued": false,
+    "significant_events_count": 0,
+    "exposed_airports": [
+      {
+        "name": "Narita International Airport",
+        "iata_code": "NRT",
+        "latitude": 35.76858,
+        "longitude": 140.388714,
+        "municipality": "Narita",
+        "closest_quake_distance_km": 138.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u89g",
+            "magnitude": 5.1,
+            "latitude": 34.6553,
+            "longitude": 141.0788,
+            "depth_km": 42.351,
+            "time_ms": 1798085189632,
+            "place": "88 km SE of Shinmachi, Japan",
+            "distance_km": 138.8,
+            "exposure_contribution": 0.58,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.58
+      },
+      {
+        "name": "Ibaraki Airport",
+        "iata_code": "IBR",
+        "latitude": 36.181456,
+        "longitude": 140.414434,
+        "municipality": "Omitama",
+        "closest_quake_distance_km": 180.1,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u89g",
+            "magnitude": 5.1,
+            "latitude": 34.6553,
+            "longitude": 141.0788,
+            "depth_km": 42.351,
+            "time_ms": 1798085189632,
+            "place": "88 km SE of Shinmachi, Japan",
+            "distance_km": 180.1,
+            "exposure_contribution": 0.39,
+            "pga_g": null,
+            "mmi": null
+          },
+          {
+            "earthquake_id": "us7000u5ly",
+            "magnitude": 5,
+            "latitude": 37.2411,
+            "longitude": 142.1856,
+            "depth_km": 29.626,
+            "time_ms": 1797004409259,
+            "place": "104 km E of Tomioka, Japan",
+            "distance_km": 197.0,
+            "exposure_contribution": 0.3,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.69
+      },
+      {
+        "name": "New Chitose Airport",
+        "iata_code": "CTS",
+        "latitude": 42.774753,
+        "longitude": 141.690414,
+        "municipality": "Sapporo",
+        "closest_quake_distance_km": 126.1,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u5ld",
+            "magnitude": 5,
+            "latitude": 41.6642,
+            "longitude": 141.998,
+            "depth_km": 88.951,
+            "time_ms": 1796993902665,
+            "place": "77 km ENE of Mutsu, Japan",
+            "distance_km": 126.1,
+            "exposure_contribution": 0.47,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.47
+      },
+      {
+        "name": "Hakodate Airport",
+        "iata_code": "HKD",
+        "latitude": 41.77,
+        "longitude": 140.822006,
+        "municipality": "Hakodate",
+        "closest_quake_distance_km": 98.3,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u5ld",
+            "magnitude": 5,
+            "latitude": 41.6642,
+            "longitude": 141.998,
+            "depth_km": 88.951,
+            "time_ms": 1796993902665,
+            "place": "77 km ENE of Mutsu, Japan",
+            "distance_km": 98.3,
+            "exposure_contribution": 0.6,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.6
+      },
+      {
+        "name": "Aomori Airport",
+        "iata_code": "AOJ",
+        "latitude": 40.733777,
+        "longitude": 140.689477,
+        "municipality": "Aomori",
+        "closest_quake_distance_km": 150.6,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u5ld",
+            "magnitude": 5,
+            "latitude": 41.6642,
+            "longitude": 141.998,
+            "depth_km": 88.951,
+            "time_ms": 1796993902665,
+            "place": "77 km ENE of Mutsu, Japan",
+            "distance_km": 150.6,
+            "exposure_contribution": 0.38,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.38
+      },
+      {
+        "name": "Sendai Airport",
+        "iata_code": "SDJ",
+        "latitude": 38.139702,
+        "longitude": 140.917007,
+        "municipality": "Natori",
+        "closest_quake_distance_km": 149.8,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u5ly",
+            "magnitude": 5,
+            "latitude": 37.2411,
+            "longitude": 142.1856,
+            "depth_km": 29.626,
+            "time_ms": 1797004409259,
+            "place": "104 km E of Tomioka, Japan",
+            "distance_km": 149.8,
+            "exposure_contribution": 0.48,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.48
+      },
+      {
+        "name": "Tokyo Haneda International Airport",
+        "iata_code": "HND",
+        "latitude": 35.549678,
+        "longitude": 139.786958,
+        "municipality": "Tokyo",
+        "closest_quake_distance_km": 153.9,
+        "nearby_quakes": [
+          {
+            "earthquake_id": "us7000u89g",
+            "magnitude": 5.1,
+            "latitude": 34.6553,
+            "longitude": 141.0788,
+            "depth_km": 42.351,
+            "time_ms": 1798085189632,
+            "place": "88 km SE of Shinmachi, Japan",
+            "distance_km": 153.9,
+            "exposure_contribution": 0.5,
+            "pga_g": null,
+            "mmi": null
+          }
+        ],
+        "exposure_score": 0.5
+      }
+    ],
+    "earthquakes": [
+      {
+        "id": "us7000u89g",
+        "magnitude": 5.1,
+        "latitude": 34.6553,
+        "longitude": 141.0788,
+        "depth_km": 42.351,
+        "time_ms": 1798085189632,
+        "place": "88 km SE of Shinmachi, Japan",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u7pn",
+        "magnitude": 5.1,
+        "latitude": 29.1149,
+        "longitude": 141.4622,
+        "depth_km": 54.115,
+        "time_ms": 1797879331717,
+        "place": "Izu Islands, Japan region",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u6fx",
+        "magnitude": 5.7,
+        "latitude": 27.4159,
+        "longitude": 138.92,
+        "depth_km": 567.115,
+        "time_ms": 1797382848563,
+        "place": "Bonin Islands, Japan region",
+        "country_code": "JP",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000u5ly",
+        "magnitude": 5,
+        "latitude": 37.2411,
+        "longitude": 142.1856,
+        "depth_km": 29.626,
+        "time_ms": 1797004409259,
+        "place": "104 km E of Tomioka, Japan",
+        "country_code": "JP",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u5ld",
+        "magnitude": 5,
+        "latitude": 41.6642,
+        "longitude": 141.998,
+        "depth_km": 88.951,
+        "time_ms": 1796993902665,
+        "place": "77 km ENE of Mutsu, Japan",
+        "country_code": "JP",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uf0v",
+        "magnitude": 5,
+        "latitude": 45.4046,
+        "longitude": 150.7901,
+        "depth_km": 43.124,
+        "time_ms": 1796205702932,
+        "place": "229 km E of Kuril’sk, Russia",
+        "country_code": "JP",
+        "shakemap_available": false
+      }
+    ],
+    "seismic_hub_risk_score": 3.7
   },
   {
     "country": "Papua New Guinea",
@@ -1411,230 +1578,6 @@
       }
     ],
     "seismic_hub_risk_score": 2.67
-  },
-  {
-    "country": "Tonga",
-    "iso_alpha2": "TO",
-    "iso_alpha3": "TON",
-    "capital": "Nuku'alofa",
-    "population": 100179,
-    "area_km2": 747,
-    "region": "Oceania",
-    "subregion": "Polynesia",
-    "currencies": [
-      {
-        "code": "TOP",
-        "name": "Tongan paʻanga"
-      }
-    ],
-    "languages": [
-      "English",
-      "Tongan"
-    ],
-    "un_member": true,
-    "bordering_countries": [],
-    "earthquake_count": 10,
-    "avg_magnitude": 5.23,
-    "strongest_earthquake": {
-      "magnitude": 6.4,
-      "date": "2026-12-04",
-      "depth_km": 571,
-      "latitude": -21.877,
-      "longitude": -179.6487
-    },
-    "highest_pager_alert": "green",
-    "max_felt_reports": 0,
-    "tsunami_warning_issued": false,
-    "significant_events_count": 1,
-    "exposed_airports": [
-      {
-        "name": "Fua'amotu International Airport",
-        "iata_code": "TBU",
-        "latitude": -21.241438,
-        "longitude": -175.149164,
-        "municipality": "Nuku'alofa",
-        "closest_quake_distance_km": 170.9,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000uf5f",
-            "magnitude": 5.1,
-            "latitude": -22.7181,
-            "longitude": -175.6087,
-            "depth_km": 35,
-            "time_ms": 1796238344330,
-            "place": "166 km SSW of ‘Ohonua, Tonga",
-            "distance_km": 170.9,
-            "exposure_contribution": 0.43,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000ufuz",
-            "magnitude": 5,
-            "latitude": -20.3631,
-            "longitude": -173.7806,
-            "depth_km": 10,
-            "time_ms": 1796444142061,
-            "place": "85 km SE of Pangai, Tonga",
-            "distance_km": 172.6,
-            "exposure_contribution": 0.39,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.81
-      },
-      {
-        "name": "Vava'u International Airport",
-        "iata_code": "VAV",
-        "latitude": -18.5853,
-        "longitude": -173.962006,
-        "municipality": "Vava'u Island",
-        "closest_quake_distance_km": 179.6,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us7000u7f6",
-            "magnitude": 5.2,
-            "latitude": -17.6194,
-            "longitude": -172.5998,
-            "depth_km": 10,
-            "time_ms": 1797772165881,
-            "place": "185 km NE of Neiafu, Tonga",
-            "distance_km": 179.6,
-            "exposure_contribution": 0.45,
-            "pga_g": null,
-            "mmi": null
-          },
-          {
-            "earthquake_id": "us6000ufuz",
-            "magnitude": 5,
-            "latitude": -20.3631,
-            "longitude": -173.7806,
-            "depth_km": 10,
-            "time_ms": 1796444142061,
-            "place": "85 km SE of Pangai, Tonga",
-            "distance_km": 198.6,
-            "exposure_contribution": 0.3,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.76
-      }
-    ],
-    "earthquakes": [
-      {
-        "id": "us7000u7y7",
-        "magnitude": 5.2,
-        "latitude": -17.2391,
-        "longitude": -172.1082,
-        "depth_km": 10,
-        "time_ms": 1797970868767,
-        "place": "229 km SE of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u7f6",
-        "magnitude": 5.2,
-        "latitude": -17.6194,
-        "longitude": -172.5998,
-        "depth_km": 10,
-        "time_ms": 1797772165881,
-        "place": "185 km NE of Neiafu, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us7000u62m",
-        "magnitude": 5.1,
-        "latitude": -15.7518,
-        "longitude": -173.0882,
-        "depth_km": 10,
-        "time_ms": 1797214163586,
-        "place": "79 km ENE of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uhe5",
-        "magnitude": 5.1,
-        "latitude": -15.4948,
-        "longitude": -174.8281,
-        "depth_km": 273.043,
-        "time_ms": 1796868457210,
-        "place": "121 km WNW of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uhdh",
-        "magnitude": 5,
-        "latitude": -30.2078,
-        "longitude": -177.4773,
-        "depth_km": 10,
-        "time_ms": 1796859949331,
-        "place": "Kermadec Islands, New Zealand",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ugx6",
-        "magnitude": 5,
-        "latitude": -17.1496,
-        "longitude": -172.6446,
-        "depth_km": 10,
-        "time_ms": 1796693331251,
-        "place": "180 km SE of Hihifo, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ufuz",
-        "magnitude": 5,
-        "latitude": -20.3631,
-        "longitude": -173.7806,
-        "depth_km": 10,
-        "time_ms": 1796444142061,
-        "place": "85 km SE of Pangai, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ufsm",
-        "magnitude": 6.4,
-        "latitude": -21.877,
-        "longitude": -179.6487,
-        "depth_km": 571,
-        "time_ms": 1796422557511,
-        "place": "Fiji region",
-        "country_code": "TO",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uf5f",
-        "magnitude": 5.1,
-        "latitude": -22.7181,
-        "longitude": -175.6087,
-        "depth_km": 35,
-        "time_ms": 1796238344330,
-        "place": "166 km SSW of ‘Ohonua, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uegc",
-        "magnitude": 5.2,
-        "latitude": -28.0795,
-        "longitude": -177.7308,
-        "depth_km": 10,
-        "time_ms": 1796022732564,
-        "place": "Kermadec Islands region",
-        "country_code": "TO",
-        "shakemap_available": false
-      }
-    ],
-    "seismic_hub_risk_score": 1.57
   },
   {
     "country": "Guatemala",
@@ -2060,9 +2003,9 @@
       "longitude": 176.8881
     },
     "highest_pager_alert": "yellow",
-    "max_felt_reports": 48,
+    "max_felt_reports": 55,
     "tsunami_warning_issued": true,
-    "significant_events_count": 2,
+    "significant_events_count": 1,
     "exposed_airports": [
       {
         "name": "Yelizovo Airport",
@@ -2203,10 +2146,10 @@
       {
         "id": "us6000uh2w",
         "magnitude": 5.1,
-        "latitude": 51.4681,
-        "longitude": 176.486,
+        "latitude": 51.4697,
+        "longitude": 176.4836,
         "depth_km": 10,
-        "time_ms": 1796768030548,
+        "time_ms": 1796768030559,
         "place": "272 km SE of Attu Station, Alaska",
         "country_code": "RU",
         "shakemap_available": true
@@ -2401,8 +2344,8 @@
     ],
     "un_member": true,
     "bordering_countries": [],
-    "earthquake_count": 5,
-    "avg_magnitude": 5.16,
+    "earthquake_count": 3,
+    "avg_magnitude": 5.17,
     "strongest_earthquake": {
       "magnitude": 5.3,
       "date": "2026-12-15",
@@ -2421,21 +2364,8 @@
         "latitude": -17.699301,
         "longitude": 168.320007,
         "municipality": "Port Vila",
-        "closest_quake_distance_km": 157.3,
+        "closest_quake_distance_km": 177.0,
         "nearby_quakes": [
-          {
-            "earthquake_id": "us6000ue96",
-            "magnitude": 5.1,
-            "latitude": -16.7739,
-            "longitude": 167.1995,
-            "depth_km": 10,
-            "time_ms": 1795925649637,
-            "place": "78 km SSW of Lakatoro, Vanuatu",
-            "distance_km": 157.3,
-            "exposure_contribution": 0.51,
-            "pga_g": null,
-            "mmi": null
-          },
           {
             "earthquake_id": "us6000uezw",
             "magnitude": 5.2,
@@ -2450,7 +2380,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 0.68
+        "exposure_score": 0.18
       }
     ],
     "earthquakes": [
@@ -2486,30 +2416,8 @@
         "place": "66 km N of Isangel, Vanuatu",
         "country_code": "VU",
         "shakemap_available": false
-      },
-      {
-        "id": "us6000uecw",
-        "magnitude": 5.2,
-        "latitude": -12.86,
-        "longitude": 166.3358,
-        "depth_km": 10,
-        "time_ms": 1795984147845,
-        "place": "173 km NW of Sola, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000ue96",
-        "magnitude": 5.1,
-        "latitude": -16.7739,
-        "longitude": 167.1995,
-        "depth_km": 10,
-        "time_ms": 1795925649637,
-        "place": "78 km SSW of Lakatoro, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 0.68
+    "seismic_hub_risk_score": 0.18
   }
 ]
