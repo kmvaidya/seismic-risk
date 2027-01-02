@@ -19,8 +19,8 @@
     ],
     "un_member": true,
     "bordering_countries": [],
-    "earthquake_count": 7,
-    "avg_magnitude": 5.14,
+    "earthquake_count": 6,
+    "avg_magnitude": 5.17,
     "strongest_earthquake": {
       "magnitude": 5.7,
       "date": "2026-12-16",
@@ -294,17 +294,6 @@
         "place": "77 km ENE of Mutsu, Japan",
         "country_code": "JP",
         "shakemap_available": true
-      },
-      {
-        "id": "us6000uf0v",
-        "magnitude": 5,
-        "latitude": 45.4046,
-        "longitude": 150.7901,
-        "depth_km": 43.124,
-        "time_ms": 1796205702932,
-        "place": "229 km E of Kuril’sk, Russia",
-        "country_code": "JP",
-        "shakemap_available": false
       }
     ],
     "seismic_hub_risk_score": 16.28
@@ -610,8 +599,8 @@
       "MYS",
       "PNG"
     ],
-    "earthquake_count": 22,
-    "avg_magnitude": 5.32,
+    "earthquake_count": 19,
+    "avg_magnitude": 5.33,
     "strongest_earthquake": {
       "magnitude": 6,
       "date": "2026-12-31",
@@ -630,23 +619,23 @@
         "latitude": -8.748409,
         "longitude": 115.167123,
         "municipality": "Kuta, Badung",
-        "closest_quake_distance_km": 176.3,
+        "closest_quake_distance_km": 170.6,
         "nearby_quakes": [
           {
             "earthquake_id": "us6000ugww",
             "magnitude": 5,
-            "latitude": -8.3377,
-            "longitude": 116.7154,
+            "latitude": -8.28,
+            "longitude": 116.6445,
             "depth_km": 10,
-            "time_ms": 1796691825602,
-            "place": "18 km NNE of Labuan Lombok, Indonesia",
-            "distance_km": 176.3,
-            "exposure_contribution": 0.37,
+            "time_ms": 1796691825127,
+            "place": "24 km N of Labuan Lombok, Indonesia",
+            "distance_km": 170.6,
+            "exposure_contribution": 0.39,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 0.37
+        "exposure_score": 0.39
       },
       {
         "name": "Lombok International Airport",
@@ -654,23 +643,23 @@
         "latitude": -8.759962,
         "longitude": 116.278169,
         "municipality": "Mataram (Pujut, Lombok Tengah)",
-        "closest_quake_distance_km": 67.2,
+        "closest_quake_distance_km": 66.9,
         "nearby_quakes": [
           {
             "earthquake_id": "us6000ugww",
             "magnitude": 5,
-            "latitude": -8.3377,
-            "longitude": 116.7154,
+            "latitude": -8.28,
+            "longitude": 116.6445,
             "depth_km": 10,
-            "time_ms": 1796691825602,
-            "place": "18 km NNE of Labuan Lombok, Indonesia",
-            "distance_km": 67.2,
-            "exposure_contribution": 1.6,
+            "time_ms": 1796691825127,
+            "place": "24 km N of Labuan Lombok, Indonesia",
+            "distance_km": 66.9,
+            "exposure_contribution": 1.62,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 1.6
+        "exposure_score": 1.62
       },
       {
         "name": "Yogyakarta International Airport",
@@ -780,30 +769,6 @@
           }
         ],
         "exposure_score": 0.33
-      },
-      {
-        "name": "Minangkabau International Airport",
-        "iata_code": "PDG",
-        "latitude": -0.785964,
-        "longitude": 100.280384,
-        "municipality": "Padang (Katapiang)",
-        "closest_quake_distance_km": 44.9,
-        "nearby_quakes": [
-          {
-            "earthquake_id": "us6000uf1n",
-            "magnitude": 5,
-            "latitude": -0.6022,
-            "longitude": 99.9207,
-            "depth_km": 89.57,
-            "time_ms": 1796217465778,
-            "place": "22 km W of Pariaman, Indonesia",
-            "distance_km": 44.9,
-            "exposure_contribution": 0.92,
-            "pga_g": null,
-            "mmi": null
-          }
-        ],
-        "exposure_score": 0.92
       }
     ],
     "earthquakes": [
@@ -975,11 +940,11 @@
       {
         "id": "us6000ugww",
         "magnitude": 5,
-        "latitude": -8.3377,
-        "longitude": 116.7154,
+        "latitude": -8.28,
+        "longitude": 116.6445,
         "depth_km": 10,
-        "time_ms": 1796691825602,
-        "place": "18 km NNE of Labuan Lombok, Indonesia",
+        "time_ms": 1796691825127,
+        "place": "24 km N of Labuan Lombok, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
       },
@@ -1015,42 +980,9 @@
         "place": "64 km NNW of Ende, Indonesia",
         "country_code": "ID",
         "shakemap_available": false
-      },
-      {
-        "id": "us6000uf62",
-        "magnitude": 5.5,
-        "latitude": 2.915,
-        "longitude": 126.6353,
-        "depth_km": 10,
-        "time_ms": 1796242030611,
-        "place": "201 km NW of Tobelo, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": true
-      },
-      {
-        "id": "us6000uf3p",
-        "magnitude": 5.3,
-        "latitude": 2.9758,
-        "longitude": 126.7499,
-        "depth_km": 35,
-        "time_ms": 1796227177568,
-        "place": "196 km NW of Tobelo, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uf1n",
-        "magnitude": 5,
-        "latitude": -0.6022,
-        "longitude": 99.9207,
-        "depth_km": 89.57,
-        "time_ms": 1796217465778,
-        "place": "22 km W of Pariaman, Indonesia",
-        "country_code": "ID",
-        "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 5.16
+    "seismic_hub_risk_score": 4.28
   },
   {
     "country": "Tonga",
@@ -1109,15 +1041,15 @@
             "mmi": null
           },
           {
-            "earthquake_id": "us6000uf5f",
+            "earthquake_id": "us7000u9t0",
             "magnitude": 5.2,
-            "latitude": -22.7241,
-            "longitude": -175.2822,
+            "latitude": -20.7776,
+            "longitude": -173.8909,
             "depth_km": 10,
-            "time_ms": 1796238338919,
-            "place": "156 km SSW of ‘Ohonua, Tonga",
-            "distance_km": 165.4,
-            "exposure_contribution": 0.52,
+            "time_ms": 1798835732406,
+            "place": "117 km SSE of Pangai, Tonga",
+            "distance_km": 140.4,
+            "exposure_contribution": 0.68,
             "pga_g": null,
             "mmi": null
           },
@@ -1135,7 +1067,7 @@
             "mmi": null
           }
         ],
-        "exposure_score": 3.0
+        "exposure_score": 3.16
       },
       {
         "name": "Vava'u International Airport",
@@ -1176,6 +1108,17 @@
       }
     ],
     "earthquakes": [
+      {
+        "id": "us7000u9t0",
+        "magnitude": 5.2,
+        "latitude": -20.7776,
+        "longitude": -173.8909,
+        "depth_km": 10,
+        "time_ms": 1798835732406,
+        "place": "117 km SSE of Pangai, Tonga",
+        "country_code": "TO",
+        "shakemap_available": false
+      },
       {
         "id": "us7000u9f6",
         "magnitude": 5.4,
@@ -1285,20 +1228,9 @@
         "place": "Fiji region",
         "country_code": "TO",
         "shakemap_available": true
-      },
-      {
-        "id": "us6000uf5f",
-        "magnitude": 5.2,
-        "latitude": -22.7241,
-        "longitude": -175.2822,
-        "depth_km": 10,
-        "time_ms": 1796238338919,
-        "place": "156 km SSW of ‘Ohonua, Tonga",
-        "country_code": "TO",
-        "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 3.76
+    "seismic_hub_risk_score": 3.92
   },
   {
     "country": "Mexico",
@@ -2144,8 +2076,8 @@
       "POL",
       "UKR"
     ],
-    "earthquake_count": 14,
-    "avg_magnitude": 5.44,
+    "earthquake_count": 12,
+    "avg_magnitude": 5.48,
     "strongest_earthquake": {
       "magnitude": 7.1,
       "date": "2026-12-18",
@@ -2315,62 +2247,38 @@
         "place": "261 km WSW of Adak, Alaska",
         "country_code": "RU",
         "shakemap_available": true
-      },
-      {
-        "id": "us6000uf17",
-        "magnitude": 5.2,
-        "latitude": 50.3692,
-        "longitude": 156.491,
-        "depth_km": 76.608,
-        "time_ms": 1796209650971,
-        "place": "42 km SE of Severo-Kuril’sk, Russia",
-        "country_code": "RU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uf01",
-        "magnitude": 5.1,
-        "latitude": 51.0529,
-        "longitude": 179.7907,
-        "depth_km": 10,
-        "time_ms": 1796192916588,
-        "place": "264 km WSW of Adak, Alaska",
-        "country_code": "RU",
-        "shakemap_available": true
       }
     ],
     "seismic_hub_risk_score": 0.81
   },
   {
-    "country": "Vanuatu",
-    "iso_alpha2": "VU",
-    "iso_alpha3": "VUT",
-    "capital": "Port Vila",
-    "population": 321409,
-    "area_km2": 12189,
+    "country": "Solomon Islands",
+    "iso_alpha2": "SB",
+    "iso_alpha3": "SLB",
+    "capital": "Honiara",
+    "population": 750325,
+    "area_km2": 28896,
     "region": "Oceania",
     "subregion": "Melanesia",
     "currencies": [
       {
-        "code": "VUV",
-        "name": "Vanuatu vatu"
+        "code": "SBD",
+        "name": "Solomon Islands dollar"
       }
     ],
     "languages": [
-      "Bislama",
-      "English",
-      "French"
+      "English"
     ],
     "un_member": true,
     "bordering_countries": [],
-    "earthquake_count": 3,
-    "avg_magnitude": 5.17,
+    "earthquake_count": 8,
+    "avg_magnitude": 5.2,
     "strongest_earthquake": {
-      "magnitude": 5.3,
-      "date": "2026-12-15",
-      "depth_km": 37.7,
-      "latitude": -15.8269,
-      "longitude": 167.274
+      "magnitude": 5.5,
+      "date": "2026-12-06",
+      "depth_km": 10,
+      "latitude": -9.8637,
+      "longitude": 154.1606
     },
     "highest_pager_alert": null,
     "max_felt_reports": 0,
@@ -2378,65 +2286,120 @@
     "significant_events_count": 0,
     "exposed_airports": [
       {
-        "name": "Bauerfield International Airport",
-        "iata_code": "VLI",
-        "latitude": -17.699301,
-        "longitude": 168.320007,
-        "municipality": "Port Vila",
-        "closest_quake_distance_km": 177.0,
+        "name": "Honiara International Airport",
+        "iata_code": "HIR",
+        "latitude": -9.428,
+        "longitude": 160.054993,
+        "municipality": "Honiara",
+        "closest_quake_distance_km": 156.4,
         "nearby_quakes": [
           {
-            "earthquake_id": "us6000uezw",
-            "magnitude": 5.2,
-            "latitude": -18.9434,
-            "longitude": 169.3666,
-            "depth_km": 237.999,
-            "time_ms": 1796191361759,
-            "place": "66 km N of Isangel, Vanuatu",
-            "distance_km": 177.0,
-            "exposure_contribution": 0.18,
+            "earthquake_id": "us7000u9tn",
+            "magnitude": 5.4,
+            "latitude": -10.2383,
+            "longitude": 161.2215,
+            "depth_km": 48.88,
+            "time_ms": 1798843413385,
+            "place": "80 km WNW of Kirakira, Solomon Islands",
+            "distance_km": 156.4,
+            "exposure_contribution": 0.67,
             "pga_g": null,
             "mmi": null
           }
         ],
-        "exposure_score": 0.18
+        "exposure_score": 0.67
       }
     ],
     "earthquakes": [
       {
-        "id": "us7000u87h",
+        "id": "us7000u9tn",
+        "magnitude": 5.4,
+        "latitude": -10.2383,
+        "longitude": 161.2215,
+        "depth_km": 48.88,
+        "time_ms": 1798843413385,
+        "place": "80 km WNW of Kirakira, Solomon Islands",
+        "country_code": "SB",
+        "shakemap_available": true
+      },
+      {
+        "id": "us7000u9ay",
+        "magnitude": 5.1,
+        "latitude": -11.523,
+        "longitude": 165.6935,
+        "depth_km": 10,
+        "time_ms": 1798604567732,
+        "place": "88 km S of Lata, Solomon Islands",
+        "country_code": "SB",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u983",
         "magnitude": 5,
-        "latitude": -14.7592,
-        "longitude": 167.0599,
-        "depth_km": 76.413,
-        "time_ms": 1798064450416,
-        "place": "31 km N of Port-Olry, Vanuatu",
-        "country_code": "VU",
+        "latitude": -10.6589,
+        "longitude": 164.8563,
+        "depth_km": 77.242,
+        "time_ms": 1798563713715,
+        "place": "103 km W of Lata, Solomon Islands",
+        "country_code": "SB",
         "shakemap_available": false
       },
       {
-        "id": "us7000u6e1",
+        "id": "us7000u8fv",
+        "magnitude": 5.1,
+        "latitude": -8.9773,
+        "longitude": 158.1527,
+        "depth_km": 10,
+        "time_ms": 1798190196739,
+        "place": "173 km ESE of Gizo, Solomon Islands",
+        "country_code": "SB",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u639",
+        "magnitude": 5.1,
+        "latitude": -7.5759,
+        "longitude": 156.0153,
+        "depth_km": 95.477,
+        "time_ms": 1797224158474,
+        "place": "108 km WNW of Gizo, Solomon Islands",
+        "country_code": "SB",
+        "shakemap_available": false
+      },
+      {
+        "id": "us7000u5za",
+        "magnitude": 5.1,
+        "latitude": -10.8048,
+        "longitude": 165.6013,
+        "depth_km": 25.108,
+        "time_ms": 1797151148778,
+        "place": "23 km WSW of Lata, Solomon Islands",
+        "country_code": "SB",
+        "shakemap_available": false
+      },
+      {
+        "id": "us6000ug3j",
+        "magnitude": 5.5,
+        "latitude": -9.8637,
+        "longitude": 154.1606,
+        "depth_km": 10,
+        "time_ms": 1796559693714,
+        "place": "D'Entrecasteaux Islands region",
+        "country_code": "SB",
+        "shakemap_available": true
+      },
+      {
+        "id": "us6000uflx",
         "magnitude": 5.3,
-        "latitude": -15.8269,
-        "longitude": 167.274,
-        "depth_km": 37.679,
-        "time_ms": 1797361947679,
-        "place": "29 km NNW of Norsup, Vanuatu",
-        "country_code": "VU",
-        "shakemap_available": false
-      },
-      {
-        "id": "us6000uezw",
-        "magnitude": 5.2,
-        "latitude": -18.9434,
-        "longitude": 169.3666,
-        "depth_km": 237.999,
-        "time_ms": 1796191361759,
-        "place": "66 km N of Isangel, Vanuatu",
-        "country_code": "VU",
+        "latitude": -10.546,
+        "longitude": 164.73,
+        "depth_km": 69.594,
+        "time_ms": 1796388451307,
+        "place": "118 km W of Lata, Solomon Islands",
+        "country_code": "SB",
         "shakemap_available": false
       }
     ],
-    "seismic_hub_risk_score": 0.18
+    "seismic_hub_risk_score": 0.67
   }
 ]
